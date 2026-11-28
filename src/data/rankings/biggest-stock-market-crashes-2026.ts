@@ -17,11 +17,11 @@ export const biggestStockMarketCrashes2026: RankingArticle = {
     "No. 1 isn't 1929, 2008 or 2020. It's Black Monday 1987: −22.61% in one day. The 10 biggest one-day crashes, ranked.",
 
   eyebrow: "Money",
-  title: "The 10 Biggest Stock Market Crashes in History",
+  title: "The 10 Biggest One-Day Stock Market Crashes in History",
   dek: "Ranked by the Dow's biggest one-day percentage falls. The worst day ever wasn't in 1929, 2008 or 2020: it was Black Monday, October 19, 1987, when the Dow lost 22.61% in a single session.",
   publishedDate: "November 28, 2026",
   lastUpdated: "November 28, 2026",
-  dataPeriod: "Dow Jones Industrial Average closing prices, October 1928 to November 27, 2026",
+  dataPeriod: "Dow Jones Industrial Average closing prices, October 1928 to November 2026",
   heroImage: {
     src: "/heroes/biggest-stock-market-crashes-2026.webp",
     ogSrc: "/heroes/biggest-stock-market-crashes-2026-og.png",
@@ -29,9 +29,9 @@ export const biggestStockMarketCrashes2026: RankingArticle = {
   },
 
   quickAnswer:
-    "The biggest one-day stock market crash in history was Black Monday, October 19, 1987, when the Dow Jones Industrial Average fell 22.61%, from 2,246.74 to 1,738.74. That is almost twice the next-worst day, March 16, 2020 (−12.93%), at the start of the COVID-19 pandemic. The worst days of the 1929 crash, October 28 and 29, rank third and fourth. In Canada, the TSX's worst day on record was March 12, 2020 (−12.34%).",
+    "The biggest one-day stock market crash in history was Black Monday, October 19, 1987, when the Dow Jones Industrial Average fell 22.61%, from 2,246.74 to 1,738.74. That is almost twice the next-worst day, March 16, 2020 (−12.93%), at the start of the COVID-19 pandemic. The worst days of the 1929 crash, October 28 and 29, rank third and fourth. In Canada, the S&P/TSX Composite fell 12.34% on March 12, 2020, its biggest one-day decline since May 1940, according to the Globe and Mail.",
   introParagraph:
-    "Stock market crashes are usually remembered by their year, 1929, 2008, 2020, but the single worst day is not the one most people guess. This ranking measures the 10 biggest one-day percentage falls of the Dow Jones Industrial Average, comparing each day's closing level with the previous trading day's close. It covers the modern 30-stock Dow, which began on October 1, 1928, so every day is measured on the same kind of index. Percentages matter more than points: a 2,000-point fall today is a much smaller share of a much bigger index than a 38-point fall in 1929.",
+    "Stock market crashes are usually remembered by their year, 1929, 2008, 2020, but the single worst day is not the one most people guess. This ranking measures the 10 biggest one-day percentage falls of the Dow Jones Industrial Average, comparing each day's closing level with the previous trading day's close. It starts on October 1, 1928, when the Dow expanded to 30 stocks. The companies in it have changed many times since, but the ranking uses the 30-stock index throughout. Percentages matter more than points: a 2,000-point fall today is a much smaller share of a much bigger index than a 38-point fall in 1929.",
   calloutBox: {
     label: "The 1914 \"crash\" that never happened",
     body: "Some lists put December 12, 1914 at No. 1, with a fall of 24.39%. It never happened. The New York Stock Exchange closed in July 1914 when World War I broke out and reopened on December 12. In 1916, the Dow was rebuilt from 12 to 20 stocks and recalculated back to December 1914, so that day's \"fall\" compares a July close on the old 12-stock index with a December close on the new 20-stock one. On the index actually in use that day, the Dow rose 4.40% when trading resumed.",
@@ -119,8 +119,8 @@ export const biggestStockMarketCrashes2026: RankingArticle = {
       rank: 2, name: "Mar 16, 2020 (COVID-19)", earnings: "−12.93%", category: "COVID-19 crash",
       origin: "23,185.62 → 20,188.52 (−2,997.10 points)",
       blurb: "An emergency Sunday cut in interest rates to near zero by the Federal Reserve failed to calm fears that the coronavirus would push the economy into recession.",
-      standoutFact: "It is the biggest one-day point fall in Dow history, and trading was halted by a circuit breaker minutes after the open.",
-      sourceTag: "S&P Dow Jones Indices (via FRED); Associated Press",
+      standoutFact: "It is the biggest one-day point fall in Dow history. A market-wide circuit breaker halted US stock trading as the market opened, when the S&P 500 fell more than its 7% limit.",
+      sourceTag: "S&P Dow Jones Indices (via FRED); Associated Press; TechCrunch",
       image: { src: `${P}/2020-financial-district.webp`, width: 1200, height: 801, alt: "An almost empty street in New York's Financial District with one person walking", author: "Billie Grace Ward", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Solitude_(50073346382).jpg", caption: "An empty Financial District street in New York, March 29, 2020." },
     },
     {
@@ -142,15 +142,18 @@ export const biggestStockMarketCrashes2026: RankingArticle = {
   },
 
   sourceNote: {
-    dataPeriod: "Dow Jones Industrial Average closing prices, October 1, 1928 to November 27, 2026",
+    dataPeriod: "Dow Jones Industrial Average closing prices, October 1, 1928 to November 2026 (FRED data checked November 28, 2026)",
     lastUpdated: "November 28, 2026",
     sources:
-      "Closing levels: S&P Dow Jones Indices, the index provider, as published by the Wall Street Journal and, for 2016 onward, by the Federal Reserve Bank of St. Louis (FRED); 2008 figures cross-checked with Fox Business and CNN Money. Causes and context: Federal Reserve History essays on the 1929 and 1987 crashes, the Associated Press, NPR and CNN Money. TSX: the Globe and Mail and Baystreet.ca (2020).",
+      "Closing levels: S&P Dow Jones Indices, the index provider, as published by the Wall Street Journal and, for 2016 onward, by the Federal Reserve Bank of St. Louis (FRED); 2008 figures cross-checked with Fox Business and CNN Money. Causes and context: Federal Reserve History essays on the 1929 and 1987 crashes, the Associated Press, NPR and CNN Money. TSX: the Globe and Mail and Baystreet.ca (2020); CBC, citing the Toronto Star (1987). The 1914 artifact: S&P Dow Jones Indices.",
     methodology:
-      "Days are ranked by the percentage change in the Dow Jones Industrial Average's closing level from the previous trading day's close. Intraday moves are not counted: during the May 6, 2010 \"flash crash\", the Dow was down 9.16% at one point but closed down 3.20%. The ranking covers the 30-stock Dow, from October 1, 1928. Two earlier days would also make an all-time list, December 18, 1899 (−8.72%) and March 14, 1907 (−8.29%), but they were falls in a 12-stock average and are not included. December 12, 1914 is excluded because the reported \"fall\" is a data artifact (see above). Points falls are shown for reference but do not decide the order: the biggest point falls are mostly recent, because the index is so much higher, and the two March 2020 days (−2,997.10 and −2,352.60 points) are the only ones in both top 10s. Percentages were recomputed from the published closes.",
+      "Days are ranked by the percentage change in the Dow Jones Industrial Average's closing level from the previous trading day's close. Intraday moves are not counted: during the May 6, 2010 \"flash crash\", the Dow was down 9.16% at one point but closed down 3.20%. The ranking covers the 30-stock Dow, from October 1, 1928. Two earlier days would also make an all-time list, December 18, 1899 (−8.72%) and March 14, 1907 (−8.29%), but they were falls in a 12-stock average and are not included. December 12, 1914 is excluded because the reported \"fall\" is a data artifact, as S&P Dow Jones Indices itself explains (see above). Points falls are shown for reference but do not decide the order: the biggest point falls are mostly recent, because the index is so much higher, and the two March 2020 days (−2,997.10 and −2,352.60 points) are the only ones in both top 10s. Percentages were recomputed from the published closes.",
     sourceLinks: [
       { label: "Federal Reserve History: Stock Market Crash of 1987", href: "https://www.federalreservehistory.org/essays/stock-market-crash-of-1987" },
       { label: "Federal Reserve History: Stock Market Crash of 1929", href: "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929" },
+      { label: "S&P Dow Jones Indices: The Dow Turns 120 (PDF, explains the 1914 artifact)", href: "https://www.spglobal.com/spdji/en/documents/research/spdji-the-dow-turns-120.pdf" },
+      { label: "TechCrunch: Trading halted as markets open (March 16, 2020)", href: "https://techcrunch.com/2020/03/16/stock-markets-halted-for-third-time-as-heavy-selling-trips-circuit-breakers-due-to-coronavirus-scare" },
+      { label: "CBC: In 1987, a triple-digit-point drop was huge (TSE 300 on Black Monday)", href: "https://www.cbc.ca/1.5501630" },
       { label: "FRED: Dow Jones Industrial Average (DJIA)", href: "https://fred.stlouisfed.org/series/DJIA" },
       { label: "Fox Business: Biggest one-day declines for the Dow", href: "https://www.foxbusiness.com/markets/biggest-one-day-declines-for-the-dow-jones-industrial-average" },
       { label: "CNN Money: October 15, 2008", href: "https://money.cnn.com/galleries/2008/news/0812/gallery.8_days_to_remember/2.html" },
@@ -180,7 +183,7 @@ export const biggestStockMarketCrashes2026: RankingArticle = {
     {
       question: "What was the TSX's worst day?",
       answer:
-        "March 12, 2020, when the S&P/TSX Composite fell 12.34% (1,761.64 points) to 12,508.45, its biggest one-day fall since the index began in 1977. On Black Monday 1987, the index, then called the TSE 300, fell 11.32%.",
+        "On March 12, 2020, the S&P/TSX Composite fell 12.34% (1,761.64 points) to 12,508.45. The Globe and Mail called it the biggest one-day decline since May 1940, in a longer historical series than the modern index, which began in 1977. On Black Monday 1987, the index, then called the TSE 300, fell 407 points, or 11.32%.",
     },
     {
       question: "Why are stock market crashes in the news now?",
