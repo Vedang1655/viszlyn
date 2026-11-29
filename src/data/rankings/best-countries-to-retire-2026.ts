@@ -18,7 +18,7 @@ export const bestCountriesToRetire2026: RankingArticle = {
 
   eyebrow: "World",
   title: "The 10 Best Countries to Retire In (2026)",
-  dek: "Norway offers the most secure retirement in the world for the second year in a row, and nine of the top 10 are in Europe. Canada slips one place to 21st, held back by its weakest score: material wellbeing.",
+  dek: "Norway ranks first for retirement security for the second year in a row, and nine of the top 10 are in Europe. Canada slips one place to 21st, held back by its weakest score: material wellbeing.",
   publishedDate: "November 29, 2026",
   lastUpdated: "November 29, 2026",
   dataPeriod: "2026 Global Retirement Index, Natixis Investment Managers with CoreData Research (released September 22, 2026)",
@@ -31,7 +31,7 @@ export const bestCountriesToRetire2026: RankingArticle = {
   quickAnswer:
     "Norway is the best country to retire in, according to the 2026 Global Retirement Index by Natixis Investment Managers, with an overall score of 83%. It is No. 1 for the second year in a row. Ireland is second (81%), followed by the Netherlands and Switzerland (both 79%) and Denmark (78%). Canada ranks 21st with 69%, and the United States 24th with 68%.",
   introParagraph:
-    "This ranking uses the Global Retirement Index (GRI), published every year by Natixis Investment Managers with CoreData Research. The 2026 edition, its 14th, scores 44 countries: the IMF's advanced economies, members of the OECD, and Brazil, Russia, India and China. Each country gets a score from 0% to 100% built from 18 indicators in four groups, called sub-indices: Health, Material Wellbeing, Finances in Retirement and Quality of Life. The index measures how well a country's own system supports the people who retire there. It is not a guide to the cheapest places to move to when you retire.",
+    "This ranking uses the Global Retirement Index (GRI), published every year by Natixis Investment Managers with CoreData Research. The 2026 edition, its 14th, scores 44 countries: the IMF's advanced economies, members of the OECD, and Brazil, Russia, India and China. Each country gets a score from 0% to 100% built from 18 indicators in four groups, called sub-indices: Health, Material Wellbeing, Finances in Retirement and Quality of Life. The index compares the economic, health, financial and environmental conditions that contribute to retirement security within each country. It is not a guide to the cheapest places to move to when you retire. The percentages are comparative index scores, not the share of a country's population that can retire securely or the probability that an individual will have a successful retirement.",
   calloutBox: {
     label: "Where does Canada rank?",
     body: "Canada is 21st of 44 with an overall score of 69%, down one place from 20th in 2025. Health is its strongest area: Canada scores 86% and climbs four places to 13th in the Health sub-index. Its weakest is Material Wellbeing (income per person, income equality and unemployment), where it scores 54% and ranks 30th. Canada also slipped four places to 15th in Finances in Retirement, with a score of 68%.",
@@ -212,7 +212,7 @@ export const bestCountriesToRetire2026: RankingArticle = {
     sources:
       "Natixis Investment Managers and CoreData Research, 2026 Global Retirement Index report (Appendix B full rankings; year-on-year trends table; country report for Canada); cross-checked against Natixis's launch release and coverage by European Pensions, IPE, Wealth Professional and Switzerland Global Enterprise",
     methodology:
-      "Countries are ranked by their overall 2026 Global Retirement Index score, in the order Natixis publishes. The index covers 44 countries (IMF advanced economies, OECD members and the BRIC countries) and combines 18 indicators into four sub-indices: Health (life expectancy, health spending per person, and the share of health costs not covered by insurance), Material Wellbeing (income per person, income equality and unemployment), Finances in Retirement (seven indicators including inflation, interest rates, tax pressure, government debt and the old-age dependency ratio) and Quality of Life (happiness, air quality, water and sanitation, biodiversity and environmental factors). Each sub-index is the geometric mean of its indicators, and the overall score is the geometric mean of the four sub-indices. Natixis publishes scores as whole percentages, so some countries share the same score; where they do, the order shown is Natixis's own ranking. 2025 ranks come from the trends table in the 2026 report. Score gaps quoted in the entries are our own calculations from the published scores.",
+      "Countries are ranked by their overall 2026 Global Retirement Index score, in the order Natixis publishes. The index covers 44 countries (IMF advanced economies, OECD members and the BRIC countries) and combines 18 indicators into four sub-indices: Health (life expectancy, health spending per person, and the share of health costs not covered by insurance), Material Wellbeing (income per person, income equality and unemployment), Finances in Retirement (seven indicators including inflation, interest rates, tax pressure, government debt and the old-age dependency ratio) and Quality of Life (happiness, air quality, water and sanitation, biodiversity and environmental factors). Health, Material Wellbeing and Quality of Life are calculated using geometric means of their component indicators. Finances in Retirement is the arithmetic mean of an institutional-strength score and an investment-environment score; the latter combines six indicators using a geometric mean. The overall GRI is the geometric mean of the four sub-indices. Natixis publishes scores as whole percentages, so some countries share the same score; where they do, the order shown is Natixis's own ranking. 2025 ranks come from the trends table in the 2026 report. Score gaps quoted in the entries are our own calculations from the published scores.",
     sourceLinks: [
       { label: "Natixis IM: 2026 Global Retirement Index", href: "https://im.natixis.com/en-intl/insights/investor-sentiment/2026/global-retirement-index" },
       { label: "2026 Global Retirement Index full report (PDF, hosted by Georgetown University's Center for Retirement Initiatives)", href: "https://cri.georgetown.edu/wp-content/uploads/2026/10/2026-natixis-global-retirement-index.pdf" },
@@ -247,7 +247,7 @@ export const bestCountriesToRetire2026: RankingArticle = {
     {
       question: "Is this a list of the cheapest countries to retire abroad?",
       answer:
-        "No. The index measures how well each country's system supports its own retirees, through health care, income, public finances and the environment. It does not measure cost of living for foreign retirees or visa rules.",
+        "No. The index compares the economic, health, financial and environmental conditions that contribute to retirement security within each country. It does not measure cost of living for foreign retirees or visa rules.",
     },
   ],
 
