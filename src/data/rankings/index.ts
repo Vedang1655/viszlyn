@@ -53,6 +53,7 @@ import { longestServingTechCeos2026 } from "./longest-serving-tech-ceos-2026";
 import { biggestIposOfAllTime2026 } from "./biggest-ipos-of-all-time-2026";
 import { biggestStockMarketCrashes2026 } from "./biggest-stock-market-crashes-2026";
 import { bestCountriesToRetire2026 } from "./best-countries-to-retire-2026";
+import { mostValuableBanks2026 } from "./most-valuable-banks-2026";
 import { RankingArticle } from "./types";
 import { highestMinimumWageByCountry2026 } from "./highest-minimum-wage-by-country-2026";
 import { bigMacIndexMostExpensiveCountries2026 } from "./big-mac-index-most-expensive-countries-2026";
@@ -73,6 +74,7 @@ import { richestCountriesGdpPerCapita2026 } from "./richest-countries-gdp-per-ca
 import { highestRentBurdenCountries2026 } from "./highest-rent-burden-countries-2026";
 
 export const ALL_RANKING_ARTICLES: RankingArticle[] = [
+  mostValuableBanks2026,
   bestCountriesToRetire2026,
   biggestStockMarketCrashes2026,
   biggestIposOfAllTime2026,
