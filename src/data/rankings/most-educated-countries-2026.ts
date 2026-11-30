@@ -18,7 +18,7 @@ export const mostEducatedCountries2026: RankingArticle = {
 
   eyebrow: "World",
   title: "The 10 Most Educated Countries in the World (2026)",
-  dek: "Canada has the highest share of adults with a college or university qualification of any country in the OECD's data, at 63.9%. Its lead rests on college diplomas: no other country has as many adults whose highest qualification is a short college program.",
+  dek: "Canada has the highest share of adults with a college or university qualification of any country in the OECD's data, at 63.9%. Its lead rests on college diplomas: 24.6% of Canadian adults have a short college program as their highest qualification, the largest share of any country.",
   publishedDate: "November 30, 2026",
   lastUpdated: "November 30, 2026",
   dataPeriod: "OECD Education at a Glance 2026, 2025 data",
@@ -79,7 +79,7 @@ export const mostEducatedCountries2026: RankingArticle = {
         "51.2% of Israeli adults have a tertiary qualification, well above the OECD average of 42.6%.",
       standoutFact:
         "Israel is the only country in the top 10 where young adults are less likely to have a tertiary qualification than adults overall: 46.1% of 25 to 34 year-olds, against 51.2% of 25 to 64 year-olds.",
-      sourceTag: SRC + "; Table A1.3",
+      sourceTag: SRC + "; Table A1.2",
       countries: [{ name: "Israel", flagCode: "il" }],
       image: { src: `${IMG}/israel.webp`, width: 1200, height: 899, alt: "Aerial view of the Tel Aviv University campus", author: "Chezki Mozes", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Tel_Aviv_University_1.jpg", caption: "Tel Aviv University, Israel." },
     },
@@ -93,7 +93,7 @@ export const mostEducatedCountries2026: RankingArticle = {
         "52.2% of American adults have a tertiary qualification, 11.7 points behind Canada.",
       standoutFact:
         "Apart from Israel, the US has the smallest gain between generations in the top 10: 52.8% of 25 to 34 year-olds have a tertiary qualification, only 0.6 points more than adults overall.",
-      sourceTag: SRC + "; Table A1.3",
+      sourceTag: SRC + "; Table A1.2",
       countries: [{ name: "United States", flagCode: "us" }],
       image: { src: `${IMG}/usa.webp`, width: 1200, height: 772, alt: "Widener Library at Harvard University, Cambridge, Massachusetts", author: "Kenneth C. Zirkel", license: "CC BY 4.0", licenseUrl: "https://creativecommons.org/licenses/by/4.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Widener_Library,_Harvard_University.jpg", caption: "Widener Library, Harvard University." },
     },
@@ -122,7 +122,7 @@ export const mostEducatedCountries2026: RankingArticle = {
         "54.8% of UK adults have a tertiary qualification, the same as Luxembourg when rounded to one decimal place.",
       standoutFact:
         "Younger Britons pull the figure up: 61.2% of 25 to 34 year-olds have a tertiary qualification, 6.4 points above the rate for all adults.",
-      sourceTag: SRC + "; Table A1.3",
+      sourceTag: SRC + "; Table A1.2",
       countries: [{ name: "United Kingdom", flagCode: "gb" }],
       image: { src: `${IMG}/uk.webp`, width: 1200, height: 668, alt: "Aerial view of the Radcliffe Camera and the surrounding colleges, University of Oxford", author: "Julian Herzog", license: "CC BY 4.0", licenseUrl: "https://creativecommons.org/licenses/by/4.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Radcliffe_Camera_Oxford_2018_02.jpg", caption: "The Radcliffe Camera, University of Oxford." },
     },
@@ -165,7 +165,7 @@ export const mostEducatedCountries2026: RankingArticle = {
         "58.2% of South Korean adults have a tertiary qualification. It has the highest share of adults with a bachelor's degree as their top qualification in the top 10 (37.7%).",
       standoutFact:
         "South Korea leads the OECD for young adults: 71.1% of 25 to 34 year-olds have a tertiary qualification, the highest share of any country.",
-      sourceTag: SRC + "; Table A1.3",
+      sourceTag: SRC + "; Table A1.2",
       countries: [{ name: "South Korea", flagCode: "kr" }],
       image: { src: `${IMG}/korea.webp`, width: 1200, height: 676, alt: "The sunken glass Ewha Campus Complex at Ewha Womans University, Seoul", author: "Ken Eckert", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Ewha_Campus_Complex.jpg", caption: "Ewha Campus Complex, Ewha Womans University, Seoul." },
     },
@@ -179,7 +179,7 @@ export const mostEducatedCountries2026: RankingArticle = {
         "58.7% of Irish adults have a tertiary qualification, and 66.8% of 25 to 34 year-olds.",
       standoutFact:
         "Ireland is Canada's opposite: almost all of its total comes from university degrees. Only 2.2% of Irish adults have a short-cycle qualification as their highest level, compared with 24.6% in Canada.",
-      sourceTag: SRC + "; Table A1.3",
+      sourceTag: SRC + "; Table A1.2",
       countries: [{ name: "Ireland", flagCode: "ie" }],
       image: { src: `${IMG}/ireland.webp`, width: 1200, height: 800, alt: "Parliament Square at Trinity College Dublin", author: "J.-H. Janßen", license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Dublin_Trinity_College_Parliament_Square_02.JPG", caption: "Parliament Square, Trinity College Dublin." },
     },
@@ -204,16 +204,16 @@ export const mostEducatedCountries2026: RankingArticle = {
     label: "Share of Canadian adults (25 to 64) with a college or university qualification, the highest in the OECD's data",
     comparisonStat: "42.6%",
     comparisonLabel: "OECD average",
-    note: "The order changes for young adults. Among 25 to 34 year-olds, South Korea leads with 71.1%, followed by Canada and Japan (about 68% each) and Ireland (66.8%). The OECD also finds that around 18% of adults with low measured skills hold tertiary qualifications, a reminder that this ranking counts qualifications, not skills.",
+    note: "The order changes for young adults. Among 25 to 34 year-olds, South Korea leads with 71.1%, followed by Canada (67.7%), Ireland (66.8%) and Japan (66.0%). The OECD also finds that around 18% of adults with low measured skills hold tertiary qualifications, a reminder that this ranking counts qualifications, not skills.",
   },
 
   sourceNote: {
     dataPeriod: "OECD Education at a Glance 2026 (published 2026), 2025 data for every country in the top 10",
     lastUpdated: "November 30, 2026",
     sources:
-      "OECD, Education at a Glance 2026, Indicator A1 \"To what level have adults studied?\": Table A1.1 (25-64 year-olds by level) and Table A1.3 (25-34 year-olds); OECD Education at a Glance 2026 country note for Canada",
+      "OECD, Education at a Glance 2026, Indicator A1 \"To what level have adults studied?\": Table A1.1 (25-64 year-olds by level) and Table A1.2 (25-34 year-olds); OECD Education at a Glance 2026 country note for Canada",
     methodology:
-      "Countries are ranked by the share of 25 to 64 year-olds whose highest completed qualification is tertiary education (ISCED 2011 levels 5 to 8), from Table A1.1 of the OECD's Education at a Glance 2026, using 2025 data. Figures are shown to one decimal place from the OECD's data tables; the report itself prints whole numbers. Luxembourg and the United Kingdom both round to 54.8% and are shown as joint 5th (unrounded, Luxembourg is 0.02 points ahead). The breakdown by level shows each country's highest qualification; components may differ from the total by 0.1 point because of rounding. The OECD reports Canada's and South Korea's doctorates within master's, and Japan's master's and doctorates within bachelor's. Canada's bachelor's-or-higher share (39.4%) is our sum of the OECD's bachelor's and master's columns. The 25 to 34 figures come from the same edition. The ranking covers OECD member and partner countries with data; no partner country comes close to the top 10 (the highest, Bulgaria, is at 35.7%). India's figure (15.9%) uses an older classification and is not compared here. This ranking measures qualifications completed, not education quality or test scores.",
+      "Countries are ranked by the share of 25 to 64 year-olds whose highest completed qualification is tertiary education (ISCED 2011 levels 5 to 8), from Table A1.1 of the OECD's Education at a Glance 2026, using 2025 data. Figures are shown to one decimal place from the OECD's data tables; the report itself prints whole numbers. Luxembourg and the United Kingdom both round to 54.8% and are shown as joint 5th (unrounded, Luxembourg is 0.02 points ahead). The breakdown by level shows each country's highest qualification; components may differ from the total by 0.1 point because of rounding. The OECD reports Canada's and South Korea's doctorates within master's, and Japan's master's and doctorates within bachelor's. Canada's bachelor's-or-higher share (39.4%) is our sum of the OECD's bachelor's and master's columns. The 25 to 34 figures come from Table A1.2 of the same edition (for Japan, Table A1.3 gives a slightly different total, 67.5%, because some of its level data are missing; we use Table A1.2 for every country). The ranking covers OECD member and partner countries with data; no partner country comes close to the top 10 (the highest, Bulgaria, is at 35.7%). India's figure (15.9%) uses an older classification and is not compared here. This ranking measures qualifications completed, not education quality or test scores.",
     sourceLinks: [
       { label: "OECD: Education at a Glance 2026, Indicator A1: To what level have adults studied?", href: "https://www.oecd.org/en/publications/education-at-a-glance-2026_b4968bbc-en/full-report/to-what-level-have-adults-studied_b5466dac.html" },
       { label: "OECD: Education at a Glance 2026, Chapter A data tables (Excel)", href: "https://stat.link/tcxh4j" },
@@ -235,7 +235,7 @@ export const mostEducatedCountries2026: RankingArticle = {
     {
       question: "Which country has the most educated young people?",
       answer:
-        "South Korea. 71.1% of South Koreans aged 25 to 34 have a tertiary qualification, the highest share in the OECD's data. Canada and Japan follow at about 68%.",
+        "South Korea. 71.1% of South Koreans aged 25 to 34 have a tertiary qualification, the highest share in the OECD's data. Canada follows at 67.7% and Ireland at 66.8%.",
     },
     {
       question: "Where does the United States rank?",
