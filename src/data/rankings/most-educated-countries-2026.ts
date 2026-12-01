@@ -251,7 +251,7 @@ export const mostEducatedCountries2026: RankingArticle = {
 
   relatedLinks: [
     { title: "The 10 Best Countries to Retire In (2026)", href: "/rankings/best-countries-to-retire-2026" },
-    { title: "The 10 Best Countries to Live In (2026)", href: "/rankings/best-countries-to-live-in-2026", comingSoon: true },
+    { title: "The 10 Best Countries to Live In (2026)", href: "/rankings/best-countries-to-live-in-2026" },
     { title: "The 15 Countries Where People Live the Longest", href: "/rankings/longest-life-expectancy-countries-2026" },
     { title: "The 20 Countries with the Highest GDP Per Capita in 2026", href: "/rankings/richest-countries-gdp-per-capita-2026" },
   ],
