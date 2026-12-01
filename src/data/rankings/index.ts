@@ -55,6 +55,7 @@ import { biggestStockMarketCrashes2026 } from "./biggest-stock-market-crashes-20
 import { bestCountriesToRetire2026 } from "./best-countries-to-retire-2026";
 import { mostValuableBanks2026 } from "./most-valuable-banks-2026";
 import { mostEducatedCountries2026 } from "./most-educated-countries-2026";
+import { bestCountriesToLiveIn2026 } from "./best-countries-to-live-in-2026";
 import { RankingArticle } from "./types";
 import { highestMinimumWageByCountry2026 } from "./highest-minimum-wage-by-country-2026";
 import { bigMacIndexMostExpensiveCountries2026 } from "./big-mac-index-most-expensive-countries-2026";
@@ -75,6 +76,7 @@ import { richestCountriesGdpPerCapita2026 } from "./richest-countries-gdp-per-ca
 import { highestRentBurdenCountries2026 } from "./highest-rent-burden-countries-2026";
 
 export const ALL_RANKING_ARTICLES: RankingArticle[] = [
+  bestCountriesToLiveIn2026,
   mostEducatedCountries2026,
   mostValuableBanks2026,
   bestCountriesToRetire2026,
