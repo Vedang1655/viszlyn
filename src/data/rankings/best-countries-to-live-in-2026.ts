@@ -69,7 +69,7 @@ export const bestCountriesToLiveIn2026: RankingArticle = {
         "Ireland was 11th in last year's report. It now shares No. 10 with Belgium, and its income per person (98,207 in 2021 PPP dollars) is the second-highest in the top 10, after Norway.",
       sourceTag: SRC,
       countries: [{ name: "Ireland", flagCode: "ie" }],
-      image: { src: `${IMG}/ireland.webp`, width: 1200, height: 585, alt: "The River Liffey in Dublin at dusk, with the harp-shaped Samuel Beckett Bridge and a tall ship moored on the quay", author: "DXR", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Panoramic_View_of_River_Liffey_and_Samuel_Beckett_Bridge,_Dublin_20150807_1.jpg", caption: "The River Liffey and Samuel Beckett Bridge, Dublin (cropped from a panorama)." },
+      image: { src: `${IMG}/ireland.webp`, width: 1200, height: 585, alt: "The River Liffey in Dublin at dusk, with the harp-shaped Samuel Beckett Bridge and a tall ship moored on the quay", author: "Daniel Vorndran / DXR", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Panoramic_View_of_River_Liffey_and_Samuel_Beckett_Bridge,_Dublin_20150807_1.jpg", caption: "The River Liffey and Samuel Beckett Bridge, Dublin (cropped from a panorama)." },
     },
     {
       rank: 10,
