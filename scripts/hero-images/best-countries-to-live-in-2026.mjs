@@ -26,7 +26,7 @@ const houses = (await Promise.all(ROWS.map(async ([n, c, r, v], i) => {
 const body = `<div class="wrap"><div class="sun"></div>
   <div class="head"><div class="eyebrow"><span class="v">V</span>Ranked · UN Human Development Index 2026</div>
   <h1>The Best Countries<br>to <em>Live In</em></h1></div>
-  <div class="ca"><img src="${await flag("ca")}"/><div><b>Canada: 19th</b><span>HDI 0.938</span></div></div>
+  <div class="ca"><img src="${await flag("ca")}"/><div><b>Canada: =19th</b><span>HDI 0.938</span></div></div>
   ${houses}<div class="ground"></div>
   <div class="foot"><span>HDI score (0 to 1): life expectancy, schooling and income. UNDP Human Development Report 2026, 2025 data. Hong Kong is a territory of China.</span><span class="site">viszlyn.io</span></div></div>`;
 

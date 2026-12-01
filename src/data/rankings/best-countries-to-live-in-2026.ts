@@ -12,30 +12,30 @@ export const bestCountriesToLiveIn2026: RankingArticle = {
     "Iceland ranks first on the UN Human Development Index 2026, ahead of Norway and Switzerland. The 10 best countries to live in, by HDI, with life expectancy, schooling and income for each.",
   ogTitle: "The 10 Best Countries to Live In (2026)",
   ogDescription:
-    "Iceland is No. 1 on the UN Human Development Index. Canada is 19th, one place behind the US. The 2026 ranking, with life expectancy, schooling and income for each country.",
+    "Iceland is No. 1 on the UN Human Development Index. Canada is joint 19th, one place behind the US. The 2026 ranking, with life expectancy, schooling and income for each country.",
   twitterTitle: "The 10 Best Countries to Live In (2026, UN HDI)",
   twitterDescription:
     "Iceland No. 1. Norway No. 2. Switzerland No. 3. The UN HDI top 10 for 2026, ranked.",
 
   eyebrow: "World",
   title: "The 10 Best Countries to Live In (2026)",
-  dek: "By the UN Human Development Index, a measure of health, education and income, Iceland is the best country to live in. The top 10 is separated by just 0.019 points, Ireland joins it in a tie with Belgium, and Canada is 19th.",
+  dek: "By the UN Human Development Index, Iceland ranks first for human development, ahead of Norway and Switzerland. The top 10 is separated by just 0.019 points, Ireland joins it in a tie with Belgium, and Canada ranks joint 19th.",
   publishedDate: "December 1, 2026",
   lastUpdated: "December 1, 2026",
   dataPeriod: "UNDP Human Development Report 2026, Statistical Annex Table 1 (HDI values for 2025)",
   heroImage: {
     src: "/heroes/best-countries-to-live-in-2026.webp",
     ogSrc: "/heroes/best-countries-to-live-in-2026-og.png",
-    alt: "A street of houses, one for each of the top 10 countries on the UN Human Development Index 2026: Iceland 0.975, Norway 0.973, Switzerland 0.971, Hong Kong 0.970, Denmark 0.964, Germany 0.963, Sweden 0.962, Australia 0.961, Netherlands 0.960, and Belgium and Ireland tied at 0.956. Canada is 19th at 0.938.",
+    alt: "A street of houses, one for each of the top 10 countries on the UN Human Development Index 2026: Iceland 0.975, Norway 0.973, Switzerland 0.971, Hong Kong 0.970, Denmark 0.964, Germany 0.963, Sweden 0.962, Australia 0.961, Netherlands 0.960, and Belgium and Ireland tied at 0.956. Canada is joint 19th at 0.938.",
   },
 
   quickAnswer:
-    "By the UN Human Development Index, the best country to live in is Iceland, with an HDI of 0.975 in the 2026 Human Development Report (data year 2025). Norway and Switzerland follow at 0.973 and 0.971. Canada ranks 19th at 0.938. HDI measures life expectancy, schooling and income — it does not measure happiness or cost of living.",
+    "By the UN Human Development Index, the best country to live in is Iceland, with an HDI of 0.975 in the 2026 Human Development Report (data year 2025). Norway and Switzerland follow at 0.973 and 0.971. Canada ranks joint 19th at 0.938, tied with Luxembourg. HDI measures life expectancy, schooling and income — it does not measure happiness or cost of living.",
   introParagraph:
-    "The Human Development Index is the UN Development Programme's summary measure of a country's health, education and standard of living, published every year in the Human Development Report. This ranking takes the 2026 report's HDI table exactly as UNDP prints it, shared ranks included: where two countries tie, both keep the same rank. The HDI combines life expectancy, schooling and income per person into a score from 0 to 1; it does not measure happiness, safety or cost of living. This year the top of the table barely moved: Germany slips one place to No. 6, and Ireland and Belgium tie at No. 10, so 11 countries fill the ten ranks. Hong Kong, China (SAR), a special administrative region of China rather than a sovereign country, is counted at No. 4 exactly as UNDP lists it. Globally, the HDI rose by just 0.001 in 2025, compared with about 0.005 a year before the COVID-19 pandemic.",
+    "The Human Development Index is the UN Development Programme's summary measure of a country's health, education and standard of living, published every year in the Human Development Report. This ranking takes the 2026 report's HDI table exactly as UNDP prints it, shared ranks included: where two countries tie, both keep the same rank. The HDI combines life expectancy, schooling and income per person into a score from 0 to 1; it does not measure happiness, safety or cost of living. This year the top of the table barely moved: Germany slips one place to No. 6, and Ireland and Belgium tie at No. 10, so 11 countries and territories occupy the top 10 rank positions. The ranking follows UNDP's published table of countries and territories: Hong Kong, China (SAR) is included at No. 4 as listed by UNDP, although it is not a sovereign country. Globally, the HDI rose by just 0.001 in 2025, compared with an average annual increase of about 0.005 between 1999 and 2019.",
   calloutBox: {
     label: "Where does Canada rank?",
-    body: "Canada is 19th of 193 countries and territories, with an HDI of 0.938, up one place from 20th on the report's recalculated 2024 basis. Canadians can expect to live 82.9 years, and income per person is $55,704 (2021 PPP dollars). The United States is one place ahead at 18th (0.940), mainly because of higher income, but Americans live 3.3 fewer years (79.6). Adjust for inequality and the order flips: Canada is 16th on UNDP's inequality-adjusted HDI and the US 32nd.",
+    body: "Canada is joint 19th of 193 countries and territories (tied with Luxembourg), with an HDI of 0.938, up one place from 20th on the report's recalculated 2024 basis. Canadians can expect to live 82.9 years, and income per person is $55,704 (2021 PPP dollars). The United States is one place ahead at 18th (0.940), mainly because of higher income ($76,815) and slightly more schooling, but Americans live 3.3 fewer years (79.6). Adjust for inequality and the order flips: Canada is 16th on UNDP's inequality-adjusted HDI and the US 32nd.",
   },
 
   chartTitle: "Human Development Index, 2026 report (UNDP Table 1)",
@@ -208,7 +208,7 @@ export const bestCountriesToLiveIn2026: RankingArticle = {
     label: "Iceland's HDI, the highest in the 2026 report",
     comparisonStat: "0.019",
     comparisonLabel: "The gap between No. 1 Iceland (0.975) and No. 10 Belgium and Ireland (0.956)",
-    note: "Eleven countries share the ten ranks this year — Belgium and Ireland tie at No. 10 — and the whole top 10 spans just 0.019. The top of the HDI is dominated by small, rich European countries plus Australia; Hong Kong, China (SAR) sits at No. 4 as a special administrative region, not a sovereign country. Canada is 19th at 0.938.",
+    note: "Eleven countries and territories occupy the top 10 rank positions this year — Belgium and Ireland tie at No. 10 — and the whole top 10 spans just 0.019. The top of the HDI is dominated by small, rich European countries plus Australia; Hong Kong, China (SAR) sits at No. 4 as a special administrative region, not a sovereign country. Canada is joint 19th at 0.938.",
   },
 
   sourceNote: {
@@ -221,6 +221,7 @@ export const bestCountriesToLiveIn2026: RankingArticle = {
     sourceLinks: [
       { label: "UNDP Human Development Report 2026", href: "https://hdr.undp.org/content/human-development-report-2026" },
       { label: "UNDP HDR 2026 Statistical Annex, Tables 1–7 (xlsx)", href: "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_Tables_1-7.xlsx" },
+      { label: "UNDP: Human Development Reports, documentation and downloads (individual statistical tables)", href: "https://hdr.undp.org/data-center/documentation-and-downloads" },
       { label: "Business Standard: India breaks into high human development league for the first time", href: "https://www.business-standard.com/india-news/india-breaks-into-high-human-development-league-for-the-first-time-126120101256_1.html" },
     ],
   },
@@ -239,12 +240,12 @@ export const bestCountriesToLiveIn2026: RankingArticle = {
     {
       question: "Where does Canada rank on the HDI?",
       answer:
-        "Canada ranks 19th with an HDI of 0.938 in the 2026 report (life expectancy 82.9 years, GNI per capita 55,704 in 2021 PPP $). That is one place higher than its recalculated 2024 rank of 20th.",
+        "Canada ranks joint 19th (tied with Luxembourg) with an HDI of 0.938 in the 2026 report (life expectancy 82.9 years, GNI per capita 55,704 in 2021 PPP $). That is one place higher than its recalculated 2024 rank of 20th.",
     },
     {
       question: "Where do the United States and the United Kingdom rank?",
       answer:
-        "The United States ranks 18th (0.940) and the United Kingdom joint 15th (0.948, tied with South Korea) in the 2026 report. Canada is 19th (0.938).",
+        "The United States ranks 18th (0.940) and the United Kingdom joint 15th (0.948, tied with South Korea) in the 2026 report. Canada is joint 19th (0.938).",
     },
     {
       question: "Where does India rank on the HDI?",
