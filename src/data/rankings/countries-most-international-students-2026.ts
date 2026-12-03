@@ -8,7 +8,7 @@ export const countriesMostInternationalStudents2026: RankingArticle = {
 
   metaTitle: "The 10 Countries With the Most International Students (2026) | Viszlyn",
   metaDescription:
-    "The US hosts the most international university students (956,923), followed by the UK, Australia and Canada (480,645). Plus the countries students come from: China and India send the most.",
+    "The US hosts the most international tertiary students, followed by the UK, Australia and Canada. China and India are the world's biggest sources of students studying abroad.",
   ogTitle: "The 10 Countries With the Most International Students (2026)",
   ogDescription:
     "Canada is No. 4, and about 4 in 10 of its international students are from India. India sends 953,177 students abroad but hosts only 45,700. UNESCO's data, ranked.",
@@ -18,7 +18,7 @@ export const countriesMostInternationalStudents2026: RankingArticle = {
 
   eyebrow: "World",
   title: "The 10 Countries With the Most International Students (2026)",
-  dek: "The United States hosts the most international university students, followed by the UK, Australia and Canada. On the other side, China and India together send more than 2 million students abroad.",
+  dek: "The United States hosts the most international tertiary students, followed by the UK, Australia and Canada. Meanwhile, China and India together send an estimated 2.1 million students abroad.",
   publishedDate: "December 2, 2026",
   lastUpdated: "December 2, 2026",
   dataPeriod: "UNESCO Institute for Statistics, November 2026 data release (latest year per country, 2023 to 2025)",
@@ -29,9 +29,9 @@ export const countriesMostInternationalStudents2026: RankingArticle = {
   },
 
   quickAnswer:
-    "The United States hosts the most international university students: 956,923 in 2023, according to the UNESCO Institute for Statistics. The United Kingdom is second (721,041 in 2024), Australia third (580,287) and Canada fourth (480,645). The biggest senders are China, with an estimated 1,142,554 students abroad, and India, with 953,177.",
+    "The United States hosts the most international university students: 956,923 in 2023, according to the UNESCO Institute for Statistics. The United Kingdom is second (721,041 in 2024), Australia third (580,287) and Canada fourth (480,645). The biggest senders are China, with an estimated 1,142,554 students abroad, and India, with an estimated 953,177.",
   introParagraph:
-    "This ranking uses UNESCO's count of internationally mobile students: people who crossed a border to study at a university or college (tertiary education). It is the main international measure, and the OECD uses the same national data. Countries report on different schedules, so we use each country's latest year, from 2023 to 2025, shown in each entry. A few countries, including the United States, Canada and Türkiye, report foreign students by citizenship instead, which UNESCO includes in the same table.",
+    "This ranking uses UNESCO's measure of internationally mobile tertiary students (university and college level, ISCED levels 5 to 8). The measure is designed to count students who move across an international border to study. Countries do not all report mobility in the same way, however: the United States, Canada and Türkiye report foreign students by citizenship, and those figures may include people who are not internationally mobile in the strict sense, so comparisons should be treated with some caution. These are also the latest figures in UNESCO's November 2026 release, not a snapshot of one common year: each entry shows its year, from 2023 to 2025.",
   calloutBox: {
     label: "How many international students does Canada have?",
     body: "On UNESCO's measure, Canada hosts 480,645 international university and college students, No. 4 in the world and about 1 in 4 of its tertiary students (24.68%). Students from India are the largest group, at 189,018. Canada's government counts a different, bigger number: 996,375 people held a study permit on December 31, 2024 (IRCC). That includes school and language-program students, so it can't be compared with the UNESCO figure, and IRCC's own reports give slightly different totals.",
@@ -90,9 +90,9 @@ export const countriesMostInternationalStudents2026: RankingArticle = {
       category: "Europe",
       origin: "2024 · 9.89% of tertiary students",
       blurb:
-        "France hosts 284,865 international university students who came to France to study for a degree.",
+        "France hosts 284,865 internationally mobile tertiary students on UNESCO's measure.",
       standoutFact:
-        "French official counts of \"international students\" are higher, at around 430,000, because they also include students who aren't on a full degree course. UNESCO counts degree students only.",
+        "France's broader official count is around 430,000. It uses a different definition and coverage from UNESCO's internationally mobile tertiary-student series, so the two figures are not directly comparable.",
       sourceTag: SRC,
       countries: [{ name: "France", flagCode: "fr" }],
       image: { src: `${IMG}/france.webp`, width: 1200, height: 800, alt: "The facade and clock of the Sorbonne chapel in Paris", author: "Dietmar Rabich", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Paris,_Sainte-Ursule_de_la_Sorbonne_--_2014_--_1660.jpg", caption: "The Sorbonne, Paris." },
@@ -120,7 +120,7 @@ export const countriesMostInternationalStudents2026: RankingArticle = {
       blurb:
         "Russia hosts 401,861 international university students, on UNESCO's latest figure for 2025.",
       standoutFact:
-        "UNESCO has no 2024 figure for Russia; its 2023 count was 336,453.",
+        "The 2025 figure is the latest UNESCO observation for Russia; there is no 2024 figure, and its 2023 count was 336,453.",
       sourceTag: SRC,
       countries: [{ name: "Russia", flagCode: "ru" }],
       image: { src: `${IMG}/russia.webp`, width: 1200, height: 800, alt: "The main building of Moscow State University", author: "Suicasmo", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Main_building_of_Moscow_State_University_20190430-2.jpg", caption: "Moscow State University." },
@@ -134,7 +134,7 @@ export const countriesMostInternationalStudents2026: RankingArticle = {
       blurb:
         "Germany hosts 438,260 international university students, the most in continental Europe.",
       standoutFact:
-        "Germany's number has risen every year since 2019, when it was 333,233. Indian students are its largest group, according to the OECD.",
+        "Germany's number is up from 333,233 in 2019. Indian students are its largest group, according to the OECD.",
       sourceTag: SRC,
       countries: [{ name: "Germany", flagCode: "de" }],
       image: { src: `${IMG}/germany.webp`, width: 1200, height: 801, alt: "The main building of LMU Munich in winter snow", author: "Flocci Nivis", license: "CC BY 4.0", licenseUrl: "https://creativecommons.org/licenses/by/4.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:20230122_Hauptgeb%C3%A4ude_der_Ludwig-Maximilians-Universit%C3%A4t_M%C3%BCnchen.jpg", caption: "Ludwig-Maximilians-Universität (LMU) Munich." },
@@ -162,7 +162,7 @@ export const countriesMostInternationalStudents2026: RankingArticle = {
       blurb:
         "Australia hosts 580,287 international university students.",
       standoutFact:
-        "Almost 1 in 3 tertiary students in Australia (31.63%) is international, the highest share among the big English-speaking hosts.",
+        "Almost 1 in 3 tertiary students in Australia (31.63%) is international, the highest share among the four big English-speaking hosts (the US, UK, Canada and Australia).",
       sourceTag: SRC,
       countries: [{ name: "Australia", flagCode: "au" }],
       image: { src: `${IMG}/australia.webp`, width: 1200, height: 797, alt: "The Old Arts Building clock tower at the University of Melbourne", author: "Donaldytong", license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:The_Old_Arts_Building.jpg", caption: "Old Arts Building, University of Melbourne." },
@@ -202,7 +202,7 @@ export const countriesMostInternationalStudents2026: RankingArticle = {
     label: "Indian students studying abroad (2024, UNESCO estimate), second only to China (1,142,554)",
     comparisonStat: "45,700",
     comparisonLabel: "International students hosted by India (2023)",
-    note: "India sends about 21 times as many students abroad as it hosts. Its students' top destinations are the United States (223,117), Canada (189,018), the United Kingdom (164,378) and Australia (110,651). After China and India, the biggest senders are Pakistan (142,512), Nigeria (141,436) and Nepal (139,043).",
+    note: "By our calculation, India sends about 21 times as many students abroad as it hosts (comparing its 2024 outbound estimate with its 2023 inbound figure). Its students' top destinations are the United States (223,117), Canada (189,018), the United Kingdom (164,378) and Australia (110,651). After China and India, the biggest senders are Pakistan (142,512), Nigeria (141,436) and Nepal (139,043).",
   },
 
   sourceNote: {
@@ -211,7 +211,7 @@ export const countriesMostInternationalStudents2026: RankingArticle = {
     sources:
       "UNESCO Institute for Statistics (UIS): total inbound internationally mobile tertiary students, inbound mobility rate, outbound mobile students (UIS estimates) and students from India by host country; cross-checked against OECD Education at a Glance 2026 (Indicator B4) and, for the United States, IIE Open Doors. Canada's study permit figure: IRCC open data.",
     methodology:
-      "Countries are ranked by the number of internationally mobile students in tertiary education (ISCED levels 5 to 8) they host, from UNESCO's November 2026 data release, using each country's latest available year because UNESCO has no single recent year for all of them: the United States' latest figure is for 2023, while Russia, the UAE and China report 2025. Most countries count students who moved across a border to study; the United States, Canada and Türkiye report foreign students by citizenship. The OECD, which uses the same data, dates Canada's figure to 2023 rather than 2024. The share of tertiary students is UNESCO's inbound mobility rate for the same year. Senders are UNESCO's estimates of each country's students studying abroad. Other counts differ by design: IIE Open Doors counts about 1.18 million international students in the US for 2024/25 because it includes graduates on work training (OPT); France's broader official count is about 430,000; and Canada's IRCC counts all study permit holders at every level. Singapore is not ranked because UNESCO publishes no total for it. India's ratio of students sent to students hosted (about 21 times) is our calculation and compares a 2024 figure with a 2023 figure.",
+      "Countries are ranked by the number of inbound internationally mobile tertiary students (ISCED levels 5 to 8) in UNESCO's November 2026 data release. Because countries report in different years, the ranking uses each country's latest available observation, ranging from 2023 to 2025: it is a comparison of the latest published figures, not a same-year snapshot. UNESCO's measure is designed to count students who cross an international border to study; however, the United States, Canada and Türkiye report foreign students by citizenship rather than using the standard measure of mobility, so their figures may include people who are not internationally mobile in the strict sense. The OECD, which uses the same national data, dates Canada's figure to 2023 rather than 2024, and reports a 2024 US figure (about 1.01 million) that is not in UNESCO's release; we use UNESCO's figures throughout. The share of tertiary students is UNESCO's inbound mobility rate for the same country and year. Outbound figures are UNESCO estimates based on student counts reported by destination countries; students in destinations that do not report data may not be fully covered. Other national counts are not interchangeable with this ranking: IIE Open Doors counts about 1.18 million international students in the US for 2024/25 because it includes graduates on Optional Practical Training (OPT); France's broader national count (about 430,000) uses different coverage; and Canada's IRCC total of study permit holders includes students at all levels. Singapore is not ranked because UNESCO's release has no total for it. India's ratio of students sent to students hosted (about 21 times) is our calculation and compares a 2024 figure with a 2023 figure.",
     sourceLinks: [
       { label: "UNESCO Institute for Statistics: data browser", href: "https://data.uis.unesco.org" },
       { label: "UNESCO UIS bulk data, Other Policy Relevant Indicators (November 2026 release, zip)", href: "https://download.uis.unesco.org/bdds/202611/OPRI.zip" },
@@ -234,7 +234,7 @@ export const countriesMostInternationalStudents2026: RankingArticle = {
     {
       question: "Which country sends the most students abroad?",
       answer:
-        "China, with an estimated 1,142,554 students studying abroad, followed by India with 953,177. No other country sends more than about 143,000.",
+        "China, with an estimated 1,142,554 students studying abroad, followed by India with an estimated 953,177. No other country sends more than about 143,000. These are UNESCO estimates built from destination countries' data.",
     },
     {
       question: "Where do Indian students go to study abroad?",
