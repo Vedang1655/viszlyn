@@ -6,7 +6,7 @@ const IMG = "/rankings/most-expensive-mobile-data-2026";
 export const mostExpensiveMobileData2026: RankingArticle = {
   slug: "most-expensive-mobile-data-2026",
 
-  metaTitle: "The 10 Most Expensive Countries for Mobile Data (2026) | Viszlyn",
+  metaTitle: "The 10 Most Expensive Places for Mobile Data (2026) | Viszlyn",
   metaDescription:
     "1 GB of mobile data costs a median $11.06 on Saba and $9.28 in Turkmenistan, but $0.85 in Canada and $0.06 in India. The 10 most expensive places for mobile data in 2026.",
   ogTitle: "The 10 Most Expensive Countries for Mobile Data (2026)",
@@ -31,10 +31,10 @@ export const mostExpensiveMobileData2026: RankingArticle = {
   quickAnswer:
     "The most expensive place in the world for mobile data is Saba, a Caribbean island that is part of the Netherlands, where 1 GB costs a median $11.06. Turkmenistan is the most expensive sovereign country, at $9.28 per GB. In Canada, 1 GB costs a median $0.85 (129th of 234), compared with $0.60 in the United States and $0.06 in India. The cheapest is Syria, at $0.01.",
   introParagraph:
-    "This ranking uses Broadband Genie's Global Mobile Data Price League 2026, which compared 3,446 SIM-only mobile plans in 234 countries, nations and territories between July 6 and 10, 2026, and converted every price to US dollars on July 14. For each place, it works out the price of 1 GB of data on each plan and ranks by the median: the middle value, so a few unusually cheap or expensive plans don't skew the result. The publisher's page calls this the \"average\" cost, but its data file shows the figures are medians. Half of this top 10 are territories rather than independent countries, and several rest on only a handful of plans, so treat small differences with care.",
+    "This ranking uses Broadband Genie's Global Mobile Data Price League 2026, which compared 3,446 SIM-only mobile plans in 234 countries, nations and territories between July 6 and 10, 2026, and converted every price to US dollars on July 14. For each place, the study calculates the price of 1 GB on each eligible plan and ranks the results by their median: the middle value when the prices are ordered from lowest to highest. This reduces the influence of unusually cheap or expensive plans. The publisher's page calls this the \"average\" cost, but its data file shows the figures are medians. Half of this top 10 are territories rather than independent countries, and several rest on only a handful of plans. These are nominal prices, not affordability scores: the study does not adjust for local incomes, purchasing power or how much people typically spend on mobile service.",
   calloutBox: {
     label: "How much does mobile data cost in Canada?",
-    body: "A median of $0.85 per GB (C$1.20 in Canadian dollars), based on 19 SIM-only plans. That ranks Canada 129th of 234: more expensive than more than half of the countries and territories in the study, and above the middle of the table (about $0.75). Canadians pay about 1.4 times the US price ($0.60, 94th) and about 14 times India's ($0.06, 7th cheapest). The UK is much cheaper, at $0.27 (46th).",
+    body: "A median of $0.85 per GB (C$1.20 in Canadian dollars), based on 19 SIM-only plans. That ranks Canada 129th of 234: more expensive than more than half of the countries and territories in the study, and above the median of all 234 published prices (about $0.75). Canadians pay about 1.4 times the US price ($0.60, 94th) and about 14 times India's ($0.06, 7th cheapest). The UK is much cheaper, at $0.27 (46th).",
   },
 
   chartTitle: "Median price of 1 GB of mobile data, July 2026 (US$)",
@@ -190,7 +190,7 @@ export const mostExpensiveMobileData2026: RankingArticle = {
       blurb:
         "Saba, a tiny Caribbean island that is part of the Netherlands, has the most expensive mobile data in the world: a median of $11.06 per GB.",
       standoutFact:
-        "That is about 13 times Canada's price ($0.85) and more than 1,100 times the cheapest, Syria ($0.01).",
+        "That is about 13 times Canada's published median price ($0.85) and more than 1,100 times Syria's ($0.01), the lowest in the study.",
       sourceTag: SRC,
       countries: [{ name: "Saba", flagCode: "nl" }],
       image: { src: `${IMG}/saba.webp`, width: 1200, height: 793, alt: "The village of Windwardside below Mount Scenery on Saba", author: "Mike Roberts", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:View_over_Windwardside_and_Mt_Scenery,_Saba.jpg", caption: "Windwardside and Mount Scenery, Saba." },
@@ -202,7 +202,7 @@ export const mostExpensiveMobileData2026: RankingArticle = {
     label: "Median price of 1 GB of mobile data on Saba, the most expensive in the world",
     comparisonStat: "$0.01",
     comparisonLabel: "The price in Syria, the cheapest of 234 countries and territories",
-    note: "The five cheapest places are Syria ($0.01), Israel ($0.02), Singapore ($0.03), Iran ($0.04) and Kyrgyzstan ($0.05); India is 7th cheapest at $0.06. Canada ($0.85) sits just above the middle of the table, which is about $0.75 per GB.",
+    note: "The five lowest prices in the publisher's order are Syria ($0.01), Israel ($0.02), Singapore ($0.03), Iran ($0.04) and Kyrgyzstan ($0.05). Italy follows in sixth, also showing $0.05 after rounding, and India is seventh at $0.06. Canada ($0.85) is just above the median of all 234 published prices, about $0.75 per GB (our calculation).",
   },
 
   sourceNote: {
@@ -211,7 +211,7 @@ export const mostExpensiveMobileData2026: RankingArticle = {
     sources:
       "Broadband Genie (broadband.co.uk), Global Mobile Data Price League 2026, study page and full downloadable dataset; cross-checked against ISPreview's coverage of the study (September 2026)",
     methodology:
-      "Places are ranked by the median price of 1 GB of mobile data on SIM-only plans, in US dollars, as published by Broadband Genie: 3,446 plans in 234 countries, nations and territories, collected July 6-10, 2026 from network operators and comparison sites in each country, and converted to US dollars on July 14, 2026. Unlimited plans are measured at the provider's fair-usage cap. The publisher labels the figure an average on its page, but its dataset gives medians, so we call it the median. Places with fewer than two eligible plans were excluded by the publisher. Several entries in the top 10 rest on very small samples (as few as 3 plans), so small differences are not meaningful. The Bahamas and Sint Eustatius share the same published price ($5.00) and are shown in the publisher's order. Comparisons between countries (such as Canada at about 14 times India's price) are our own calculations from the published figures, which are rounded to the cent. The middle-of-the-table figure ($0.75) is our calculation from the dataset; the publisher does not give a global average for 2026. This edition is not comparable with older Cable.co.uk studies, which used a different method.",
+      "Places are ranked by the median price of 1 GB of mobile data on SIM-only plans, in US dollars, as published by Broadband Genie: 3,446 plans in 234 countries, nations and territories, collected July 6-10, 2026 from network operators and comparison sites in each country, and converted to US dollars on July 14, 2026. Unlimited plans are measured at the provider's fair-usage cap. Plans are not identical: they can differ in included call minutes, network technology and fair-usage limits, so the ranking compares the calculated price per GB, not equivalent service quality or network performance. The figures are nominal prices and are not adjusted for incomes or purchasing power. The publisher labels the figure an average on its page, but its dataset gives medians, so we call it the median. Places with fewer than two eligible plans were excluded by the publisher. Some entries are based on only three or four plans. These small samples make the figures less representative of the wider market, so their exact positions should be treated with caution. The Bahamas and Sint Eustatius share the same published price ($5.00) and are shown in the publisher's order. Comparisons between countries (such as Canada at about 14 times India's price) are our own calculations from the published figures, which are rounded to the cent. The median of the 234 published prices (about $0.75) is our calculation from the dataset; the publisher does not give a global average for 2026. This edition is not comparable with older Cable.co.uk studies, which used a different method.",
     sourceLinks: [
       { label: "Broadband Genie: Global Mobile Data Price League 2026", href: "https://www.broadband.co.uk/mobile-data-price-league" },
       { label: "Broadband Genie: full 2026 dataset (Google Sheets)", href: "https://docs.google.com/spreadsheets/d/1fpPatKFmOV4Zl9HIOcvGDGLo93kGU7bXb2rWHgyTtmQ" },
@@ -239,6 +239,11 @@ export const mostExpensiveMobileData2026: RankingArticle = {
       question: "How much does 1 GB of mobile data cost in India?",
       answer:
         "A median of $0.06 per GB, based on 21 plans, which makes India the 7th cheapest of 234 countries and territories.",
+    },
+    {
+      question: "Does this ranking show where mobile data is least affordable?",
+      answer:
+        "No. It compares the nominal price of 1 GB across available SIM-only plans. It does not adjust for income, purchasing power or household spending, so a low price does not necessarily mean mobile data is affordable for everyone in that country.",
     },
     {
       question: "Why are so many small islands on this list?",
