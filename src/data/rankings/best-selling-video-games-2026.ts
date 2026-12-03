@@ -6,9 +6,9 @@ const NIN = "Nintendo, Top Selling Title Sales Units (IR financial data)";
 export const bestSellingVideoGames2026: RankingArticle = {
   slug: "best-selling-video-games-2026",
 
-  metaTitle: "The 10 Best-Selling Video Games of All Time (2026) | Viszlyn",
+  metaTitle: "Best-Selling Video Games of All Time (2026): Minecraft Tops 425M | Viszlyn",
   metaDescription:
-    "Minecraft leads with over 425 million copies, ahead of GTA V (over 230 million shipped) and Red Dead Redemption 2. See the 10 best-selling video games, with each publisher's official figures.",
+    "The most sold video games ever, updated for 2026: Minecraft (425M+), GTA V (230M+ shipped), Red Dead Redemption 2 and more. The top 10, with each publisher's official sales figures.",
   ogTitle: "The Best-Selling Video Games of All Time",
   ogDescription:
     "Minecraft, GTA V, Red Dead Redemption 2 and Wii Sports lead the list. Every figure is the publisher's own, with sold and shipped counts labelled.",

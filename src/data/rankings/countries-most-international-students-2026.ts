@@ -251,5 +251,6 @@ export const countriesMostInternationalStudents2026: RankingArticle = {
   relatedLinks: [
     { title: "The 10 Most Educated Countries in the World (2026)", href: "/rankings/most-educated-countries-2026" },
     { title: "The 10 Best Countries to Live In (2026)", href: "/rankings/best-countries-to-live-in-2026" },
+    { title: "The 10 Most Expensive Countries and Territories for Mobile Data (2026)", href: "/rankings/most-expensive-mobile-data-2026" },
   ],
 };
