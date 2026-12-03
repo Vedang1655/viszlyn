@@ -3,7 +3,7 @@ import { RankingArticle } from "./types";
 export const canadaLargestCities2026: RankingArticle = {
   slug: "canada-largest-cities-2026",
 
-  metaTitle: "Largest Cities in Canada by Population: Top 20 Metro Areas (2026) | Viszlyn",
+  metaTitle: "Largest Cities in Canada 2026: Top 20 by Population (Toronto 7.1M) | Viszlyn",
   metaDescription:
     "Toronto is Canada's largest metro area with 7.1 million people, ahead of Montréal and Vancouver. See the top 20 from Statistics Canada's latest estimates, and why Toronto's population just stopped growing.",
   ogTitle: "Canada's 20 Largest Cities by Population",

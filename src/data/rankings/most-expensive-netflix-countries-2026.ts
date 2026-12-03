@@ -273,6 +273,7 @@ export const mostExpensiveNetflixCountries2026: RankingArticle = {
   ],
 
   relatedLinks: [
+    { title: "The 10 Most Expensive Countries and Territories for Mobile Data (2026)", href: "/rankings/most-expensive-mobile-data-2026" },
     { title: "The iPhone 18 Pro Price in 10 Countries, Ranked", href: "/rankings/iphone-18-pro-price-by-country-2026" },
     { title: "The 10 Countries Where a Big Mac Costs the Most in 2026", href: "/rankings/big-mac-index-most-expensive-countries-2026" },
     { title: "The 10 Costliest Cities in the World in 2026", href: "/rankings/costliest-cities-world-2026" },
