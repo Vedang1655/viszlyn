@@ -6,19 +6,19 @@ const DIR = "/rankings/best-selling-video-games-of-2026";
 export const bestSellingVideoGamesOf2026: RankingArticle = {
   slug: "best-selling-video-games-of-2026",
 
-  metaTitle: "Best-Selling Video Games of 2026 So Far: The US Top 10 | Viszlyn",
+  metaTitle: "Best-Selling Video Games in the US (2026 So Far): Top 10 | Viszlyn",
   metaDescription:
     "NBA 2K27 is the best-selling game of 2026 in the US so far, ahead of Resident Evil: Requiem and 007 First Light. The top 10 from Circana's chart, with each publisher's official sales figures.",
   ogTitle: "The 10 Best-Selling Video Games of 2026 (So Far)",
   ogDescription:
-    "NBA 2K27 is No. 1, a 2012 Call of Duty is No. 6, and this year's new Call of Duty isn't in the top 10. The year's US best-sellers, before GTA VI.",
+    "NBA 2K27 is No. 1, a 2012 Call of Duty is No. 6, and this year's new Call of Duty sits at No. 11. The US sales chart through October, before GTA VI.",
   twitterTitle: "Ranked: The Best-Selling Video Games of 2026 So Far",
   twitterDescription:
     "1. NBA 2K27. 2. Resident Evil: Requiem. 3. 007 First Light. The US top 10 for January to October 2026.",
 
   eyebrow: "Tech",
-  title: "The 10 Best-Selling Video Games of 2026 (So Far)",
-  dek: "NBA 2K27 is the best-selling game of 2026 in the US so far, ahead of Resident Evil: Requiem and 007 First Light. The chart runs to the end of October, so it doesn't yet include Grand Theft Auto VI, released November 19.",
+  title: "The 10 Best-Selling Video Games in the US (2026 So Far)",
+  dek: "NBA 2K27 leads Circana's US video game sales chart for January to October 2026, ahead of Resident Evil: Requiem and 007 First Light. The ranking measures dollar sales, not copies, and ends before Grand Theft Auto VI launched in November.",
   publishedDate: "December 3, 2026",
   lastUpdated: "December 3, 2026",
   dataPeriod: "Circana US year-to-date chart, January 4 to October 31, 2026 (published November 19, 2026)",
@@ -31,13 +31,13 @@ export const bestSellingVideoGamesOf2026: RankingArticle = {
   quickAnswer:
     "NBA 2K27 is the best-selling video game of 2026 in the US so far, according to Circana's chart of dollar sales from January 4 to October 31, 2026. Resident Evil: Requiem is second and 007 First Light third. The chart does not include Grand Theft Auto VI, which came out on November 19, after the chart closed.",
   introParagraph:
-    "This ranking is Circana's year-to-date chart of the best-selling video games in the US, the most widely used measure of game sales. It ranks games by money spent, not copies, on boxed and full-game digital sales, and leaves out mobile games and in-game purchases. Circana publishes the order only, not sales figures, so where a publisher has announced its own worldwide sales, we show that too. Those figures are not like-for-like: some count copies shipped to stores, some copies bought by players, and one counts players.",
+    "This ranking follows Circana's year-to-date chart of the best-selling video games in the US. It measures dollar sales, not copies sold, combining physical game sales with full-game digital sales; mobile games and in-game purchases are excluded. Circana's chart also distinguishes between actual digital sales data and projected digital sales: some games include estimates where complete digital data is not available. Circana publishes the ranking order but not each game's sales total. Where publishers have announced worldwide sales or player milestones, we include them separately; those figures use different definitions and reporting periods, so they should not be compared with one another or with the US ranking.",
   calloutBox: {
     label: "What about Canada?",
-    body: "There's no year-to-date chart for Canada, but Circana and the Entertainment Software Association of Canada publish a monthly Canadian top 10. Several of these games topped it: Resident Evil: Requiem was No. 1 in February and March, and Forza Horizon 6 was No. 1 in May and June, ahead of LEGO Batman and 007 First Light. Canada's charts leave out digital sales for Nintendo games, and for some other publishers, so they lean towards boxed copies.",
+    body: "There's no year-to-date chart for Canada, but Circana and the Entertainment Software Association of Canada publish a monthly Canadian top 10. Several of these games topped it: Resident Evil: Requiem was No. 1 in February and March, and Forza Horizon 6 was No. 1 in May and June. Canada's monthly charts are a useful comparison, but their coverage differs from the US rankings: digital sales are excluded for Nintendo games, and digital coverage can vary by publisher, so the Canadian and US charts aren't directly comparable.",
   },
 
-  chartTitle: "Best-selling video games of 2026 in the US, January to October (rank)",
+  chartTitle: "Top 10 video games by US dollar sales, January 4 to October 31, 2026 (rank)",
   chartSource: "Circana, US year-to-date top 10, ranked by dollar sales",
   chartTapNote: "Tap any game to see its details and official sales figures below.",
   entryValueLabel: "US rank, 2026 so far:",
@@ -89,7 +89,7 @@ export const bestSellingVideoGamesOf2026: RankingArticle = {
       blurb:
         "Tomodachi Life: Living the Dream, a life simulator for the original Switch, is No. 8 in the US.",
       standoutFact:
-        "Nintendo reported 8.81 million copies sold to stores and online worldwide by September 30, 2026. Its US digital sales in this chart are Circana estimates, because Nintendo doesn't share that data.",
+        "Nintendo's financial results report 8.81 million units sold worldwide by September 30, 2026. Its US digital sales in this chart are Circana projections, because Nintendo doesn't share that data.",
       sourceTag: SRC,
       image: { src: `${DIR}/tomodachi-life-nintendo-hq-kyoto.webp`, width: 1200, height: 800, alt: "Nintendo's white headquarters building in Kyoto, Japan", author: "Insightwm", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Nintendo_Headquarters_in_Kyoto.jpg", caption: "Nintendo headquarters, Kyoto." },
     },
@@ -111,9 +111,9 @@ export const bestSellingVideoGamesOf2026: RankingArticle = {
       name: "Call of Duty: Black Ops II",
       earnings: "No. 6 in the US",
       category: "Microsoft",
-      origin: "2026 port released Jul 9, 2026 · PS4, PS5",
+      origin: "Re-released Jul 9, 2026 · PS4, PS5",
       blurb:
-        "The 2012 shooter Call of Duty: Black Ops II is No. 6, thanks to a $39.99 port for PlayStation released in July.",
+        "The 2012 shooter Call of Duty: Black Ops II returned on PlayStation 4 and PlayStation 5 in July, launching at US$39.99. Its re-release helped put it at No. 6 in Circana's 2026 US year-to-date ranking.",
       standoutFact:
         "It is the only Call of Duty in the year-to-date top 10. This year's new game, Modern Warfare 4, was the US No. 1 in October but is No. 11 for the year so far, according to Circana's Mat Piscatella.",
       sourceTag: SRC,
@@ -166,7 +166,7 @@ export const bestSellingVideoGamesOf2026: RankingArticle = {
       blurb:
         "Resident Evil: Requiem is No. 2 for the year so far, and was Canada's No. 1 game in February and March.",
       standoutFact:
-        "It is the fastest-selling Resident Evil ever: Capcom reported 5 million copies in its first five days and 8.5 million worldwide by September 30, 2026.",
+        "Capcom reported 8.5 million units sold worldwide by September 30, 2026.",
       sourceTag: SRC,
       image: { src: `${DIR}/resident-evil-requiem-capcom-hq-osaka.webp`, width: 1200, height: 1605, alt: "Capcom's headquarters building in Osaka, Japan", author: "Tokumeigakarinoaoshima", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:CAPCOM_CO.%2C_LTD._headquarters.jpg", caption: "Capcom headquarters, Osaka." },
     },
@@ -190,19 +190,18 @@ export const bestSellingVideoGamesOf2026: RankingArticle = {
     label: "Call of Duty: Modern Warfare 4's position for 2026 so far, despite being October's best-selling game",
     comparisonStat: "No. 6",
     comparisonLabel: "Call of Duty: Black Ops II, a 2012 game re-released for PlayStation in July 2026",
-    note: "The chart closed on October 31, so it doesn't include Grand Theft Auto VI, released on November 19, or the November Switch 2 remake of The Legend of Zelda: Ocarina of Time. Circana's November chart is due in mid-December. In Japan, the only game from this list among the year's top physical sellers is Tomodachi Life: Living the Dream.",
+    note: "The chart closed on October 31, so it doesn't include Grand Theft Auto VI, released on November 19, or the November Switch 2 version of The Legend of Zelda: Ocarina of Time. Circana's November sales report is expected later in December, and this ranking will be updated once it is published.",
   },
 
   sourceNote: {
     dataPeriod: "Circana US year-to-date chart, January 4 to October 31, 2026, published November 19, 2026",
     lastUpdated: "December 3, 2026",
     sources:
-      "Circana, YTD 2026 U.S. Top 10 Best-Selling Video Games (physical and full-game digital dollar sales), as published by Circana's Mat Piscatella and reported by GamesBeat; publishers' own sales announcements (Take-Two, Capcom, IO Interactive, Pearl Abyss, Nintendo, Microsoft); Circana and the Entertainment Software Association of Canada monthly Canadian charts, as reported by MobileSyrup",
+      "Circana, YTD 2026 U.S. Top 10 Best-Selling Video Games (physical and full-game digital dollar sales), as published by Circana's Mat Piscatella and reported by GamesBeat on November 19, 2026; publishers' own sales announcements (Take-Two, Capcom, IO Interactive, Pearl Abyss, Nintendo, Microsoft); Circana and the Entertainment Software Association of Canada monthly Canadian charts, as reported by MobileSyrup",
     methodology:
-      "Games are ranked in the order of Circana's US year-to-date chart for January 4 to October 31, 2026, which ranks games by dollar sales of boxed copies and full-game digital downloads, excluding mobile games and add-on content. Circana does not publish sales figures for the chart, so none are shown for the ranking. Some publishers share actual digital sales with Circana; for others, including Nintendo, Microsoft, IO Interactive, Pearl Abyss, Electronic Arts and Sony's MLB: The Show, Circana includes its own estimates of digital sales. Worldwide sales figures in the entries are each publisher's own announcement and use different measures: Take-Two, Capcom and Nintendo count copies sold to stores and online (sell-in), Pearl Abyss and IO Interactive count copies sold to players, and Microsoft's Forza Horizon 6 figure counts players, including Game Pass. They are not comparable with each other. Analyst estimates are not used. The chart predates November 2026 releases, including Grand Theft Auto VI.",
+      "Games are ranked in the order of Circana's US year-to-date chart for January 4 to October 31, 2026, which ranks games by dollar sales of physical copies and full-game digital downloads, excluding mobile games and digital add-on content. Circana marks titles that include actual digital point-of-sale data and titles that include projected digital sales; some games include both, so digital coverage is not identical across every title. On this chart, NBA 2K27, Resident Evil: Requiem and LEGO Batman include actual digital data; 007 First Light, Crimson Desert, Call of Duty: Black Ops II, Forza Horizon 6, Tomodachi Life and Madden NFL 27 include projections; MLB: The Show 26 includes both. Circana does not publish individual sales totals in this chart, so no US sales figures are shown. Publisher-reported worldwide milestones are additional context only: they cover different reporting periods and measures, including copies or units sold and player counts, and are not directly comparable with Circana's US dollar-sales ranking or with one another. Forza Horizon 6's milestone counts players, including Game Pass, and is not a sales figure. Analyst estimates are not used. The chart ends on October 31, before Grand Theft Auto VI launched on November 19, 2026. It is a US ranking, not a worldwide sales chart.",
     sourceLinks: [
       { label: "GamesBeat: Call of Duty topped October sales, but didn't make 2026's top sellers (Circana)", href: "https://gamesbeat.com/?p=339671" },
-      { label: "Circana: top 10 video games", href: "https://www.circana.com/post/top-10-video-games" },
       { label: "Take-Two Q2 fiscal 2027 earnings call (NBA 2K27)", href: "https://www.fool.com/earnings/call-transcripts/2026/11/10/take-two-ttwo-q2-2027-earnings-call-transcript/" },
       { label: "Capcom Platinum Titles, as of September 30, 2026 (via Gematsu)", href: "https://www.gematsu.com/2026/11/capcom-platinum-titles-sales-update-as-of-september-30-2026" },
       { label: "Pearl Abyss: Crimson Desert surpasses 6 million copies sold", href: "https://mailchi.mp/pearlabyss/crimson-desert-surpasses-6-million-copies-sold-worldwide" },
@@ -221,7 +220,7 @@ export const bestSellingVideoGamesOf2026: RankingArticle = {
     {
       question: "Is GTA 6 the best-selling game of 2026?",
       answer:
-        "It isn't on this chart yet. Grand Theft Auto VI came out on November 19, 2026, after Circana's latest year-to-date chart closed on October 31. Circana's November chart is due in mid-December.",
+        "It isn't on this chart yet. Grand Theft Auto VI came out on November 19, 2026, after Circana's latest year-to-date chart closed on October 31. Circana's November sales report is expected later in December.",
     },
     {
       question: "Why isn't the new Call of Duty in the top 10?",
@@ -236,7 +235,7 @@ export const bestSellingVideoGamesOf2026: RankingArticle = {
     {
       question: "How many copies has Resident Evil: Requiem sold?",
       answer:
-        "8.5 million worldwide by September 30, 2026, according to Capcom, making it the fastest-selling Resident Evil ever.",
+        "8.5 million units worldwide by September 30, 2026, according to Capcom.",
     },
   ],
 
