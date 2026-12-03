@@ -24,7 +24,7 @@ const rows = (await Promise.all(ROWS.map(async ([r, n, c, v], i) => {
 }))).join("");
 
 const body = `<div class="wrap">
-  <div class="head"><div class="eyebrow"><span class="play">▶</span>Ranked · Netflix Standard plan, per month</div>
+  <div class="head"><div class="eyebrow"><span class="play">▶</span>25 countries compared · Netflix Standard, per month</div>
   <h1>Where Netflix <em>Costs the Most</em></h1></div>
   <div class="sep" style="top:${Y0 + 12 * RH + 2}px"></div>
   ${rows}
