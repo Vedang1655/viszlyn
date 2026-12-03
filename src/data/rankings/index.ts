@@ -57,6 +57,7 @@ import { mostValuableBanks2026 } from "./most-valuable-banks-2026";
 import { mostEducatedCountries2026 } from "./most-educated-countries-2026";
 import { bestCountriesToLiveIn2026 } from "./best-countries-to-live-in-2026";
 import { mostExpensiveNetflixCountries2026 } from "./most-expensive-netflix-countries-2026";
+import { countriesMostInternationalStudents2026 } from "./countries-most-international-students-2026";
 import { mostExpensiveMobileData2026 } from "./most-expensive-mobile-data-2026";
 import { RankingArticle } from "./types";
 import { highestMinimumWageByCountry2026 } from "./highest-minimum-wage-by-country-2026";
@@ -79,6 +80,7 @@ import { highestRentBurdenCountries2026 } from "./highest-rent-burden-countries-
 
 export const ALL_RANKING_ARTICLES: RankingArticle[] = [
   mostExpensiveNetflixCountries2026,
+  countriesMostInternationalStudents2026,
   mostExpensiveMobileData2026,
   bestCountriesToLiveIn2026,
   mostEducatedCountries2026,
