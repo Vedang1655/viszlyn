@@ -3,9 +3,9 @@ import { RankingArticle } from "./types";
 export const mostExpensiveNetflixCountries2026: RankingArticle = {
   slug: "most-expensive-netflix-countries-2026",
 
-  metaTitle: "Where Netflix Costs the Most: Standard Plan Prices by Country (2026) | Viszlyn",
+  metaTitle: "Where Netflix Standard Costs the Most: 25 Countries Ranked (2026) | Viszlyn",
   metaDescription:
-    "Netflix Standard costs $26.95 a month in Switzerland and Liechtenstein, $19.99 in the US, $13.32 in Canada (C$18.99) and $5.37 in India. The most expensive countries for Netflix, from Netflix's own price pages.",
+    "Netflix Standard costs $26.95 a month in Switzerland and Liechtenstein, $19.99 in the US, $13.32 in Canada and $5.37 in India. Prices compared across 25 countries, from Netflix's own pages.",
   ogTitle: "The Most Expensive Countries for Netflix (2026)",
   ogDescription:
     "Americans pay about 50% more than Canadians for Netflix Standard, and the Swiss pay about 5 times as much as Indians. Netflix's own prices, compared.",
@@ -14,7 +14,7 @@ export const mostExpensiveNetflixCountries2026: RankingArticle = {
     "Switzerland $26.95. Denmark $21.64. Ireland $20.62. US $19.99. Canada $13.32. India $5.37. Netflix Standard, per month.",
 
   eyebrow: "Tech",
-  title: "The Most Expensive Countries for Netflix (2026)",
+  title: "The Most Expensive Countries for Netflix: 25 Countries Compared (2026)",
   dek: "Netflix's Standard plan costs CHF 22.90, about $26.95 a month, in Switzerland and Liechtenstein. Americans pay $19.99, about 50% more than Canadians (C$18.99, or $13.32), and India's ₹499 works out to just $5.37.",
   publishedDate: "December 2, 2026",
   lastUpdated: "December 2, 2026",
@@ -28,7 +28,7 @@ export const mostExpensiveNetflixCountries2026: RankingArticle = {
   quickAnswer:
     "Netflix is most expensive in Switzerland and Liechtenstein, where the Standard plan costs CHF 22.90 a month (about $26.95). Denmark is third ($21.64), Ireland fourth ($20.62) and the United States fifth ($19.99). In Canada, Standard costs C$18.99 (about $13.32), and in India ₹499 (about $5.37).",
   introParagraph:
-    "We compared the monthly price of Netflix's Standard plan, its middle plan without ads, in 25 countries, using the pricing page Netflix publishes for each country in its Help Center. We checked the countries that comparison sites usually list as the most expensive, plus Canada, India and other large markets, and converted every price to US dollars at the European Central Bank's exchange rates for the same day. Netflix's pages say that taxes may be charged on top depending on where you live, so the price you actually pay can be higher than the listed price.",
+    "We compared the monthly price of Netflix's Standard plan, the ad-free option with two-device viewing in Full HD, in 25 countries, using the pricing page Netflix publishes for each country in its Help Center. This is a comparison of 25 selected markets, not every country where Netflix is available, so positions such as Canada's No. 20 refer only to the countries in our sample. We checked the countries that comparison sites usually list as the most expensive, plus Canada, India and other large markets, and converted every price to US dollars at the European Central Bank's exchange rates for the same day. Netflix's pages say that taxes may be charged on top depending on where you live, so the price you actually pay can be higher than the listed price. The comparison does not adjust for local incomes or purchasing power.",
   calloutBox: {
     label: "How much does Netflix cost in Canada?",
     body: "Standard costs C$18.99 a month in Canada (about $13.32), Standard with ads C$7.99 and Premium C$23.99, before any sales tax. That puts Canada 20th of the 25 countries we compared. Americans pay $19.99 for the same plan, about 50% more than Canadians, and the Swiss pay about twice the Canadian price.",
@@ -128,7 +128,7 @@ export const mostExpensiveNetflixCountries2026: RankingArticle = {
       blurb:
         "Netflix Standard costs £13.99 a month in the UK, or $18.21.",
       standoutFact:
-        "Premium costs £20.99 in the UK, about $27.33, more than Premium in the United States ($26.99).",
+        "On the Premium plan (not the Standard plan ranked here), the UK charges £20.99, about $27.33, which is more than US Premium ($26.99).",
       sourceTag: "Netflix Help Center, Plans and Pricing (United Kingdom), Dec 2, 2026; ECB rates",
       countries: [{ name: "United Kingdom", flagCode: "gb" }],
     },
@@ -226,7 +226,7 @@ export const mostExpensiveNetflixCountries2026: RankingArticle = {
     sources:
       "Netflix Help Center, \"Plans and Pricing\", country versions for each country listed (saved copies kept for the top 10, Canada and India); European Central Bank euro foreign exchange reference rates, December 2, 2026; UAE and Saudi prices converted at their fixed US dollar pegs; TechCrunch for the March 2026 US price change",
     methodology:
-      "Countries are ranked by the monthly price of Netflix's Standard plan (no ads) as listed on the country's own version of Netflix's Help Center \"Plans and Pricing\" page on December 2, 2026, converted to US dollars at the ECB reference rates for that day (UAE dirham and Saudi riyal at their fixed dollar pegs). We compared 25 countries, chosen to include every country that comparison sites list among the most expensive, plus large markets such as Canada, India, Australia and France; comparison sites were used only to choose countries, never for prices. Countries charging the same price share a rank: Switzerland and Liechtenstein (=1), and the Netherlands, Germany, Finland and Austria (=9), so 12 countries fill the top 10 places. Netflix says taxes may be added depending on where you live, so prices are shown as listed and actual bills may be higher. Some cheaper markets (Pakistan, Egypt, Nigeria and Kenya) were checked but not ranked, because the ECB publishes no reference rate for their currencies. Exchange rates move daily, so the order of countries with close prices can change. Comparisons such as \"about 50% more\" are our calculations.",
+      "Countries are ranked by the monthly local-currency price of Netflix's Standard plan (ad-free, two-device viewing in Full HD), as listed on each country's Netflix Help Center pricing page on December 2, 2026, converted to US dollars using the European Central Bank's reference rates for the same date (UAE dirham and Saudi riyal prices at their fixed US dollar pegs). The comparison covers 25 selected countries, not every market where Netflix is available: it includes countries that price-comparison publications identify as potentially expensive (such as Geonode's and PricingRank's Netflix price comparisons), alongside large markets such as Canada, India, Australia and France. Those publications informed the choice of countries, never the prices used. Canada's No. 20, for example, is within this 25-country sample. Countries charging the same converted price share a rank: Switzerland and Liechtenstein tie at No. 1, and the Netherlands, Germany, Finland and Austria at No. 9, so 12 countries occupy the top 10 places. Prices are shown as listed by Netflix; depending on the country, taxes may be charged in addition. The comparison does not adjust for local income, purchasing power or affordability. Exchange rates change, so the US dollar values and the order of countries with close prices can change even when Netflix does not change its local price. Pakistan, Egypt, Nigeria and Kenya were checked but are excluded because this article's exchange-rate method uses ECB reference rates, and the ECB publishes none for their currencies. Comparisons such as the US paying about 50% more than Canada are Viszlyn calculations based on the converted prices.",
     sourceLinks: [
       { label: "Netflix Help Center: Plans and Pricing (Switzerland)", href: "https://help.netflix.com/en/node/24926/ch" },
       { label: "Netflix Help Center: Plans and Pricing (Denmark)", href: "https://help.netflix.com/en/node/24926/dk" },
@@ -254,6 +254,11 @@ export const mostExpensiveNetflixCountries2026: RankingArticle = {
       question: "How much is Netflix in India?",
       answer:
         "Netflix India has four plans: Mobile ₹149, Basic ₹199, Standard ₹499 and Premium ₹649 a month. Standard works out to about $5.37, the cheapest of the 25 countries we converted.",
+    },
+    {
+      question: "What does Netflix Standard cost in all 25 countries?",
+      answer:
+        "In US dollars, per month: Switzerland and Liechtenstein $26.95, Denmark $21.64, Ireland $20.62, United States $19.99, Belgium $18.44, United Kingdom $18.21, Singapore $17.75, Netherlands, Germany, Finland and Austria $17.36, Israel $16.82, Sweden $16.34, France $16.27, Norway $15.14, New Zealand $14.09, Australia $13.91, United Arab Emirates $13.34, Canada $13.32, Saudi Arabia $13.07, Türkiye $7.67, the Philippines $7.02, Indonesia $6.52 and India $5.37.",
     },
     {
       question: "Is Netflix cheaper in Canada or the US?",
