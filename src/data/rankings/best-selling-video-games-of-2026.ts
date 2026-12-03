@@ -8,8 +8,8 @@ export const bestSellingVideoGamesOf2026: RankingArticle = {
 
   metaTitle: "Best-Selling Video Games in the US (2026 So Far): Top 10 | Viszlyn",
   metaDescription:
-    "NBA 2K27 is the best-selling game of 2026 in the US so far, ahead of Resident Evil: Requiem and 007 First Light. The top 10 from Circana's chart, with each publisher's official sales figures.",
-  ogTitle: "The 10 Best-Selling Video Games of 2026 (So Far)",
+    "NBA 2K27 leads the US video game sales chart for 2026 so far, ahead of Resident Evil: Requiem and 007 First Light. See Circana's top 10 and publisher-reported sales and player milestones.",
+  ogTitle: "The 10 Best-Selling Video Games in the US (2026 So Far)",
   ogDescription:
     "NBA 2K27 is No. 1, a 2012 Call of Duty is No. 6, and this year's new Call of Duty sits at No. 11. The US sales chart through October, before GTA VI.",
   twitterTitle: "Ranked: The Best-Selling Video Games of 2026 So Far",
@@ -39,7 +39,7 @@ export const bestSellingVideoGamesOf2026: RankingArticle = {
 
   chartTitle: "Top 10 video games by US dollar sales, January 4 to October 31, 2026 (rank)",
   chartSource: "Circana, US year-to-date top 10, ranked by dollar sales",
-  chartTapNote: "Tap any game to see its details and official sales figures below.",
+  chartTapNote: "Tap any game to see its details and any publisher-reported sales or player milestones.",
   entryValueLabel: "US rank, 2026 so far:",
   chartItems: [
     { rank: 1, name: "NBA 2K27", value: "No. 1", raw: 10 },
@@ -207,7 +207,7 @@ export const bestSellingVideoGamesOf2026: RankingArticle = {
       { label: "Pearl Abyss: Crimson Desert surpasses 6 million copies sold", href: "https://mailchi.mp/pearlabyss/crimson-desert-surpasses-6-million-copies-sold-worldwide" },
       { label: "Nintendo financial results, November 2026 (via Nintendo Everything)", href: "https://nintendoeverything.com/nintendo-financial-results-november-2026-switch-2-at-26-35-million-switch-at-157-20-million-more/" },
       { label: "Windows Central: Forza Horizon 6 player milestone", href: "https://www.windowscentral.com/gaming/forza/forza-horizon-6-hits-a-massive-milestone-across-xbox-pc-and-game-pass-after-its-explosive-release" },
-      { label: "Nintendo Life: 007 First Light", href: "https://www.nintendolife.com/games/nintendo-switch-2/007-first-light" },
+      { label: "IO Interactive: 007 First Light reaches 4 million copies sold (August 20, 2026)", href: "https://ioi.dk/007firstlightgame/news/2026/007-first-light-reaches-4-million-copies-sold" },
     ],
   },
 
@@ -225,7 +225,7 @@ export const bestSellingVideoGamesOf2026: RankingArticle = {
     {
       question: "Why isn't the new Call of Duty in the top 10?",
       answer:
-        "Call of Duty: Modern Warfare 4 was the best-selling game in the US in October, but it launched late in the year and is No. 11 for 2026 so far, according to Circana's Mat Piscatella. A port of 2012's Black Ops II is No. 6.",
+        "Call of Duty: Modern Warfare 4 was the best-selling game in the US in October, but it launched late in the year and is No. 11 for 2026 so far, according to Circana's Mat Piscatella. A re-release of 2012's Black Ops II is No. 6.",
     },
     {
       question: "What are the best-selling games of 2026 in Canada?",
