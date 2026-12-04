@@ -181,7 +181,7 @@ export const bestSellingVideoGamesOf2026: RankingArticle = {
       standoutFact:
         "Take-Two said it has sold more than 4 million copies worldwide, but also told investors that sales were below its own forecast.",
       sourceTag: SRC,
-      image: { src: `${DIR}/nba-2k27-dualsense-controller.webp`, width: 1200, height: 868, alt: "A black PlayStation 5 DualSense controller", author: "Chris Woodrich", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Playstation_5_DualSense_controller_in_Midnight_Black,_2026-02-07_(front).jpg", caption: "A PlayStation 5 controller. NBA 2K27 is on PlayStation, Xbox, Switch 2 and PC." },
+      image: { src: `${DIR}/nba-2k27-capital-one-arena.webp`, width: 1200, height: 800, alt: "A packed NBA arena seen from the upper deck, with the court lit below and championship banners hanging from the roof", author: "Daniel Lobo", license: "CC0", licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Capital_One_Arena_interior_2017-04-19.jpg", caption: "An NBA playoff game at Capital One Arena, Washington, D.C. (2017)." },
     },
   ],
 
