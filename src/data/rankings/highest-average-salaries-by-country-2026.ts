@@ -96,7 +96,7 @@ export const highestAverageSalariesByCountry2026: RankingArticle = {
         "Norway and Denmark put two Scandinavian countries in the top 10; Sweden (No. 16, $61,443) and Finland (No. 15, $63,053) sit further down the same table.",
       sourceTag: SRC,
       countries: [{ name: "Norway", flagCode: "no" }],
-      image: { src: `${IMG}/norway.webp`, width: 1200, height: 321, alt: "The Bryggen waterfront warehouses in Bergen, Norway", author: "Petr Šmerkl", license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Bryggen_panorama.JPG", caption: "Bryggen, Bergen, Norway." },
+      image: { src: `${IMG}/norway.webp`, width: 1200, height: 320, alt: "The Bryggen waterfront warehouses in Bergen, Norway", author: "Petr Šmerkl", license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Bryggen_panorama.JPG", caption: "Bryggen, Bergen, Norway." },
     },
     {
       rank: 8,
@@ -194,7 +194,7 @@ export const highestAverageSalariesByCountry2026: RankingArticle = {
         "Switzerland's average was almost flat in real terms in 2025, up 0.1% (our calculation) — the slowest movement in this top 10.",
       sourceTag: SRC,
       countries: [{ name: "Switzerland", flagCode: "ch" }],
-      image: { src: `${IMG}/switzerland.webp`, width: 1200, height: 797, alt: "The old town of Bern, Switzerland, from the southeast", author: "August Geyler", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Altstadt_Bern_(S%C3%BCdostseite).jpg", caption: "The old town of Bern, Switzerland." },
+      image: { src: `${IMG}/switzerland.webp`, width: 1200, height: 798, alt: "The old town of Bern, Switzerland, from the southeast", author: "August Geyler", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Altstadt_Bern_(S%C3%BCdostseite).jpg", caption: "The old town of Bern, Switzerland." },
     },
     {
       rank: 1,
