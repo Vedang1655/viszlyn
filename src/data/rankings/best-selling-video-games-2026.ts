@@ -20,7 +20,7 @@ export const bestSellingVideoGames2026: RankingArticle = {
   title: "The 10 Best-Selling Video Games of All Time",
   dek: "Minecraft has sold over 425 million copies, nearly twice GTA V's shipments. The rest of the top 10 ranges from Rockstar blockbusters to a Nintendo pack-in and a two-player physics game, each measured by its publisher's own lifetime figure.",
   publishedDate: "November 24, 2026",
-  lastUpdated: "November 24, 2026",
+  lastUpdated: "December 6, 2026",
   dataPeriod: "Latest publisher figures available as of November 24, 2026; individual figure dates vary",
   heroImage: {
     src: "/heroes/best-selling-video-games-2026.webp",
@@ -180,7 +180,7 @@ export const bestSellingVideoGames2026: RankingArticle = {
 
   sourceNote: {
     dataPeriod: "Latest publisher figures available as of November 24, 2026; individual figure dates vary",
-    lastUpdated: "November 24, 2026",
+    lastUpdated: "December 6, 2026",
     sources:
       "Microsoft (Xbox Wire, October 8, 2026); Take-Two Interactive (Form 10-Q, November 9, 2026; Form 8-K, November 20, 2026, for GTA VI); Nintendo (Top Selling Title Sales Units for Wii and Nintendo Switch); KRAFTON (January 2022); Re-Logic (May 2026); Bethesda Game Studios (July 2026); CD Projekt (September 2026); Curve Games (January 2025, as reported; March 2026 coverage); The Tetris Company (June 2026) and Electronic Arts (January 2010) for Tetris.",
     methodology:
@@ -233,10 +233,22 @@ export const bestSellingVideoGames2026: RankingArticle = {
       answer:
         "Mario Kart 8 Deluxe, with 72.00 million units as of September 30, 2026, ahead of Animal Crossing: New Horizons at 50.63 million.",
     },
+    {
+      question: "What is the most sold video game in history?",
+      answer:
+        "Minecraft. Microsoft reported in October 2026 that Minecraft has sold over 425 million copies, the most of any individual video game in history. Grand Theft Auto V is second, with over 230 million units sold-in (shipped), reported by Take-Two in November 2026.",
+    },
+    {
+      question: "What are the most sold games of all time?",
+      answer:
+        "By lifetime units, from publishers' own figures: Minecraft (over 425 million sold), Grand Theft Auto V (over 230 million shipped), Red Dead Redemption 2 (more than 85 million shipped), Wii Sports (82.79 million, including copies bundled with the Wii) and PUBG: Battlegrounds (more than 75 million paid copies).",
+    },
   ],
 
   relatedLinks: [
+    { title: "The 10 Best-Selling Video Games in the US (2026 So Far)", href: "/rankings/best-selling-video-games-of-2026" },
     { title: "The 10 Biggest Entertainment Launches Ever", href: "/rankings/biggest-entertainment-launches-2026" },
     { title: "The 10 Highest-Earning Creators in 2026", href: "/rankings/highest-earning-creators-2026" },
+    { title: "The 10 Most-Streamed Artists on Spotify in 2026", href: "/rankings/most-streamed-artists-spotify-2026" },
   ],
 };

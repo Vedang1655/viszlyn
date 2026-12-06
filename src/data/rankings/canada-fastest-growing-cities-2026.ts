@@ -17,7 +17,7 @@ export const canadaFastestGrowingCities2026: RankingArticle = {
   title: "Canada's 15 Fastest-Growing Cities by Population Growth",
   dek: "All 41 of Canada's metro areas ranked by one-year population growth, from Statistics Canada's latest estimates. Alberta dominates, and a small New Brunswick city takes second place.",
   publishedDate: "November 2, 2026",
-  lastUpdated: "November 2, 2026",
+  lastUpdated: "December 6, 2026",
   dataPeriod: "July 1, 2024 to July 1, 2025, Statistics Canada (released January 14, 2026)",
 
   quickAnswer:
@@ -216,7 +216,7 @@ export const canadaFastestGrowingCities2026: RankingArticle = {
 
   sourceNote: {
     dataPeriod: "Population estimates for July 1, 2024 and July 1, 2025 (2021 boundaries), released January 14, 2026",
-    lastUpdated: "November 2, 2026",
+    lastUpdated: "December 6, 2026",
     sources:
       "Statistics Canada, Table 17-10-0148-01, Population estimates, July 1, by census metropolitan area and census agglomeration, 2021 boundaries (released January 14, 2026); Statistics Canada, The Daily, \"Canada's population estimates: Subprovincial areas, 2025\" (January 14, 2026). Contains information licensed under the Open Government Licence – Canada / Statistics Canada Open Licence.",
     methodology:
@@ -232,6 +232,11 @@ export const canadaFastestGrowingCities2026: RankingArticle = {
       question: "What is the fastest-growing city in Canada?",
       answer:
         "Edmonton was Canada's fastest-growing metro area between July 1, 2024 and July 1, 2025, growing 3.04% (\"+3.0%\" in Statistics Canada's release) to 1,692,385 people. Moncton (2.93%) and Calgary (2.89%) were second and third.",
+    },
+    {
+      question: "What are the fastest-growing cities in Canada?",
+      answer:
+        "Edmonton grew fastest at 3.04% between July 1, 2024 and July 1, 2025, followed by Moncton (2.93%), Calgary (2.89%), Chilliwack (2.53%), and Oshawa and Saskatoon tied at 2.33% (Statistics Canada estimates).",
     },
     {
       question: "Which Canadian city added the most people?",
