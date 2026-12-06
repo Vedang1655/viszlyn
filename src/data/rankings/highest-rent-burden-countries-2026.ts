@@ -17,7 +17,7 @@ export const highestRentBurdenCountries2026: RankingArticle = {
   title: "The 6 Countries Where Rent Takes the Biggest Share of Income",
   dek: "In the OECD's latest comparable data, tenants in Finland spend a median 31% of disposable income on rent. The figures combine private and subsidised renters and use the latest available year for each country.",
   publishedDate: "October 14, 2026",
-  lastUpdated: "October 14, 2026",
+  lastUpdated: "December 6, 2026",
   dataPeriod: "OECD Affordable Housing Database, HC1.2; 2024 or latest available year",
 
   quickAnswer:
@@ -142,7 +142,7 @@ export const highestRentBurdenCountries2026: RankingArticle = {
 
   sourceNote: {
     dataPeriod: "2024 or latest year available; OECD Affordable Housing Database HC1.2, updated October 2025",
-    lastUpdated: "October 14, 2026",
+    lastUpdated: "December 6, 2026",
     sources:
       "OECD Affordable Housing Database indicator HC1.2, Housing costs over income; national household surveys listed in the OECD source notes",
     methodology:
@@ -158,6 +158,16 @@ export const highestRentBurdenCountries2026: RankingArticle = {
       question: "Which country has the highest median rent burden?",
       answer:
         "Finland, where median rent payments equal 31% of tenant household disposable income in the OECD's latest comparison.",
+    },
+    {
+      question: "What is Finland's median rent burden percentage?",
+      answer:
+        "31%. In the OECD's latest comparison, median rent payments in Finland equal 31% of tenant households' disposable income, the highest reported figure, ahead of Norway at 29%. The figure covers private-market and subsidised rent, and Finland's observation is from 2024.",
+    },
+    {
+      question: "Which country has the lowest rent burden in this comparison?",
+      answer:
+        "Chile, at 27% of tenant household disposable income, the lowest among the six countries shown. Chile's underlying survey year is 2022, older than the other observations.",
     },
     {
       question: "What does rent burden measure?",
