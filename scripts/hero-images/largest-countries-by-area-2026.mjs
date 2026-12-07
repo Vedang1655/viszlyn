@@ -41,7 +41,7 @@ const body = `<div class="wrap"><img class="earth" src="${earth}"/>
   <h1>The 10 <em>Largest</em> Countries<br>in the World</h1></div>
   <div class="key">Each square's area = the country's area</div>
   ${tiles}
-  <div class="foot"><span>Total area (land + inland water), km². Data: UN Demographic Yearbook 2023, as reported by each country. Earth: NASA, Apollo 17.</span><span class="site">viszlyn.io</span></div></div>`;
+  <div class="foot"><span>Total area (land + inland water), km². Data: UN Demographic Yearbook 2024, as reported by each country. Earth: NASA, Apollo 17.</span><span class="site">viszlyn.io</span></div></div>`;
 
 const css = `.wrap{position:relative;width:1200px;height:630px;overflow:hidden;font-family:Inter,sans-serif;color:#fff;background:radial-gradient(ellipse at 80% 0%,#1D4ED8 0%,#0F2557 45%,#071233 100%)}
 .earth{position:absolute;right:-170px;top:-250px;width:640px;height:640px;border-radius:50%;opacity:.42;filter:saturate(.9) brightness(.9);-webkit-mask-image:radial-gradient(circle,#000 58%,transparent 71%);mask-image:radial-gradient(circle,#000 58%,transparent 71%)}
