@@ -13,7 +13,7 @@ export const mostDistantGalaxiesEverObserved2026: RankingArticle = {
   twitterDescription:
     "MoM-z14 at z = 14.44, seen 280 million years after the Big Bang. The 10 most distant galaxies with spectroscopically confirmed redshifts.",
 
-  eyebrow: "Space",
+  eyebrow: "World",
   title: "The 10 Most Distant Galaxies Ever Observed",
   dek: "Every galaxy in this top 10 was confirmed by spectroscopy, not estimated from photographs. The record holder, MoM-z14, is seen as it was just 280 million years after the Big Bang.",
   publishedDate: "November 20, 2026",

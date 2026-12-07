@@ -15,7 +15,7 @@ export const longestFlightsWorld2026: RankingArticle = {
   twitterDescription:
     "Singapore–New York 15,341 km, Singapore–Newark 15,337 km, Perth–London 14,508 km. The 10 longest nonstop flights operating in 2026.",
 
-  eyebrow: "Travel",
+  eyebrow: "World",
   title: "The World's 10 Longest Nonstop Flights in 2026",
   dek: "Ranked by great-circle distance, with scheduled flight times from the airlines' own timetables. Singapore Airlines flies the two longest, and 2026's airspace closures reshaped the rest of the list.",
   publishedDate: "November 11, 2026",
