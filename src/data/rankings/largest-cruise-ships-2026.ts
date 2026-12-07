@@ -9,7 +9,7 @@ const IMG = "/rankings/largest-cruise-ships-2026";
 const BS = [{ name: "Bahamas (flag of registry)", flagCode: "bs" }];
 const MT = [{ name: "Malta (flag of registry)", flagCode: "mt" }];
 const RC = "Royal Caribbean International";
-const SRC = "Classification society register (DNV) and Royal Caribbean fact sheet";
+const SRC = "Classification-society register tonnage; Royal Caribbean fact sheet";
 const CC0 = { license: "CC0 1.0", licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/" };
 const BYSA4 = { license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/" };
 
@@ -18,17 +18,17 @@ export const largestCruiseShips2026: RankingArticle = {
 
   metaTitle: "The 10 Largest Cruise Ships in the World (2026) | Viszlyn",
   metaDescription:
-    "The largest cruise ships in the world in 2026, ranked by gross tonnage. Three Icon-class ships tie for No. 1 at 248,663 GT, and Royal Caribbean owns 9 of the top 10.",
+    "The largest cruise ships in the world in 2026, ranked by gross tonnage. Three Icon-class ships tie for No. 1 at 248,663 GT, and Royal Caribbean operates 9 of the top 10.",
   ogTitle: "The 10 Largest Cruise Ships in the World (2026)",
   ogDescription:
-    "Three ships tie for the world's biggest cruise ship at 248,663 gross tons, about five times Titanic. Royal Caribbean owns nine of the top 10.",
+    "Three ships tie for the world's biggest cruise ship at 248,663 gross tons, about 5.4 times Titanic's gross register tonnage. Royal Caribbean operates nine of the top 10.",
   twitterTitle: "The 10 Largest Cruise Ships in the World (2026)",
   twitterDescription:
-    "Icon, Star and Legend of the Seas tie at 248,663 GT. Royal Caribbean owns 9 of the 10 biggest cruise ships afloat.",
+    "Icon, Star and Legend of the Seas tie at 248,663 GT. Royal Caribbean operates 9 of the 10 biggest cruise ships afloat.",
 
   eyebrow: "World",
   title: "The 10 Largest Cruise Ships in the World (2026)",
-  dek: "Ranked by gross tonnage, the 10 biggest cruise ships sailing today. Three identical Icon-class sisters share No. 1, and one cruise line owns nine of the ten.",
+  dek: "Ranked by gross tonnage, the 10 biggest cruise ships sailing today. Three identical Icon-class sisters share No. 1, and one cruise line operates nine of the ten.",
   publishedDate: "December 7, 2026",
   lastUpdated: "December 7, 2026",
   dataPeriod: "Ships in service as of December 2026",
@@ -39,12 +39,12 @@ export const largestCruiseShips2026: RankingArticle = {
   },
 
   quickAnswer:
-    "The largest cruise ships in the world in 2026 are Royal Caribbean's three Icon-class ships, Icon of the Seas, Star of the Seas and Legend of the Seas, tied at 248,663 gross tons each. Royal Caribbean owns nine of the 10 largest cruise ships; the only other line in the top 10 is MSC Cruises, with MSC World America (216,638 GT).",
+    "The largest cruise ships in the world in 2026 are Royal Caribbean's three Icon-class ships, Icon of the Seas, Star of the Seas and Legend of the Seas, tied at 248,663 gross tons each. Royal Caribbean International operates nine of the 10 largest cruise ships; the only other line in the top 10 is MSC Cruises, with MSC World America (216,638 GT). Tonnage here is registered gross tonnage; some of the lines' own published figures differ (see methodology).",
   introParagraph:
-    "Cruise ships are measured by gross tonnage (GT), a measure of a ship's total enclosed volume, not its weight. This ranking covers ships already in service in December 2026, using the tonnage recorded by each ship's classification society. Three identical Icon-class sisters share the top spot, six Oasis-class ships fill most of the rest, and a single MSC ship takes No. 10. At 248,663 GT, the biggest are roughly five times the size of Titanic, though the two are measured with different systems, so that comparison is only approximate.",
+    "Cruise ships are measured by gross tonnage (GT), a measure of a ship's total enclosed volume, not its weight. This ranking covers ships already in service in December 2026, using the registered gross tonnage recorded by each ship's classification society. Three identical Icon-class sisters share the top spot, six Oasis-class ships fill most of the rest, and a single MSC ship takes No. 10. At 248,663 GT, the biggest are roughly 5.4 times Titanic's gross register tonnage, though the two are measured with different systems, so that comparison is only approximate.",
   calloutBox: {
     label: "One cruise line, nine ships",
-    body: "Royal Caribbean International owns nine of the 10 largest cruise ships in service: all three Icon-class ships and all six Oasis-class ships. MSC Cruises has the other one. Every Royal Caribbean ship on this list is registered in the Bahamas; MSC World America is registered in Malta.",
+    body: "Royal Caribbean International operates nine of the 10 largest cruise ships in service: all three Icon-class ships and all six Oasis-class ships. MSC Cruises operates the remaining ship, MSC World America. Every Royal Caribbean ship on this list is registered in the Bahamas; MSC World America is registered in Malta.",
   },
 
   chartTitle: "The 10 Largest Cruise Ships in Service (2026), Gross Tonnage",
@@ -73,7 +73,7 @@ export const largestCruiseShips2026: RankingArticle = {
       origin: "Flag: Malta",
       countries: MT,
       blurb:
-        "The only ship in the top 10 not owned by Royal Caribbean. She is 333.3 m long and carries 5,079 guests at double occupancy (6,762 maximum) with a crew of 2,138.",
+        "The only ship in the top 10 not operated by Royal Caribbean. She is 333.3 m long, with 2,614 cabins, room for up to 6,764 guests and a crew of 2,138.",
       standoutFact:
         "MSC's first ship designed for the North American market, christened by Drew Barrymore at MSC's new Miami cruise terminal.",
       sourceTag: "MSC Cruises; The Maritime Executive",
@@ -87,7 +87,7 @@ export const largestCruiseShips2026: RankingArticle = {
       origin: "Flag: Bahamas",
       countries: BS,
       blurb:
-        "The second Oasis-class ship. She measured 225,282 GT when built; her current register figure is 226,637 GT after a 2025 refit that added 52 cabins. 362 m long, 5,484 guests at double occupancy (6,780 maximum).",
+        "The second Oasis-class ship. She measured 225,282 GT when built; her current register figure, recorded after a 2025 refit, is 226,637 GT. 362 m long, 5,484 guests at double occupancy (6,780 maximum).",
       standoutFact:
         "Her godmother was a fictional character: Princess Fiona from Shrek.",
       sourceTag: SRC,
@@ -103,7 +103,7 @@ export const largestCruiseShips2026: RankingArticle = {
       blurb:
         "The ship that started the Oasis class in 2009. 361.8 m long, 5,606 guests at double occupancy (6,699 maximum).",
       standoutFact:
-        "Her tonnage grew from 225,282 GT at launch to 226,838 GT after a 2019 refit added cabins.",
+        "Her register tonnage rose from 225,282 GT at launch to 226,838 GT, recorded after a 2019 refit.",
       sourceTag: SRC,
       image: { src: `${IMG}/oasis-of-the-seas.webp`, width: 1200, height: 675, alt: "Oasis of the Seas departing Port Canaveral", author: "Jack Adamenko", ...CC0, sourceUrl: "https://commons.wikimedia.org/wiki/File:Oasis_of_the_Seas_Departs_Port_Canaveral_(September_2026).jpg" },
     },
@@ -214,7 +214,7 @@ export const largestCruiseShips2026: RankingArticle = {
     stat: "248,663 GT",
     label: "the size of each of the three Icon-class ships that share No. 1",
     comparisonStat: "9 of 10",
-    comparisonLabel: "of the largest cruise ships in service belong to Royal Caribbean International",
+    comparisonLabel: "of the largest cruise ships in service are operated by Royal Caribbean International",
     note: "Titanic measured 46,328 gross register tons, so today's biggest ships are roughly 5.4 times her size. Gross register tonnage is an older measure than modern gross tonnage, so this is an approximate comparison, not an exact one.",
   },
 
@@ -222,10 +222,12 @@ export const largestCruiseShips2026: RankingArticle = {
     dataPeriod: "Ships in service as of December 2026",
     lastUpdated: "December 7, 2026",
     sources:
-      "DNV Vessel Register and Bureau Veritas class data (gross tonnage); Royal Caribbean Press Center fact sheets and MSC Cruises ship specifications (length, guests, crew); delivery and naming coverage from Royal Caribbean, MSC Cruises, The Maritime Executive and Cruise & Ferry",
+      "Classification-society register tonnage (DNV, Bureau Veritas) as compiled in the public list of the largest cruise ships; Royal Caribbean Group fleet table; Royal Caribbean fact sheets and MSC Cruises ship specifications (length, guests, crew); delivery and naming coverage from Royal Caribbean, MSC Cruises, The Maritime Executive and Cruise & Ferry",
     methodology:
-      "Ships are ranked by gross tonnage (GT), a measure of a ship's enclosed volume. Only ships already delivered and sailing with passengers as of December 2026 are included; ships under construction are left out. Where a cruise line's published tonnage differs from its classification society's register, the register figure is used, because it is the certified record. This affects Wonder of the Seas (235,600 GT on the DNV register vs 236,857 GT in Royal Caribbean's fact sheet), which would move up one place on the line's own figure. Allure of the Seas and Oasis of the Seas were re-measured after refits, so their current tonnage is higher than when they were built. Ships with identical tonnage share a rank. Passenger figures are double occupancy (two guests per cabin) and maximum capacity, as published by each line. Flags show each ship's country of registry, not the cruise line's home country. The Titanic comparison is approximate because Titanic was measured in gross register tons, an older system.",
+      "Ships are ranked by gross tonnage (GT), a measure of a ship's enclosed volume, not its weight. Only ships already delivered and sailing with passengers as of December 2026 are included; ships under construction are left out. Tonnage is the registered figure recorded by each ship's classification society (DNV for Royal Caribbean, Bureau Veritas for MSC), as compiled in the public list of the largest cruise ships, which cites those registers. Cruise lines' own published figures can differ because of the measurement or reporting basis used. Royal Caribbean Group's fleet table rounds several older ships (for example Symphony 230,000, Harmony 225,250, Oasis and Allure 222,900) and lists Wonder of the Seas at 236,857 GT, which would put her one place higher, at No. 4. Royal Caribbean's ship guide also lists Legend of the Seas at 250,800 GT, while its fleet table gives 248,663 GT, the same as her sisters; this ranking uses 248,663 GT. Allure and Oasis of the Seas were re-measured after refits, so their current register tonnage is higher than when they were built. Ships with identical tonnage share a rank. Passenger figures are as published by each line. Flags show each ship's country of registry, not the cruise line's home country. The Titanic comparison is approximate because Titanic was measured in gross register tons, an older system.",
     sourceLinks: [
+      { label: "List of the world's largest cruise ships (register tonnage, with DNV and Bureau Veritas citations)", href: "https://www.wikiwand.com/en/List_of_the_world%27s_largest_cruise_ships" },
+      { label: "Royal Caribbean Group: key statistics and fleet table", href: "https://www.rclinvestor.com/financial-info/key-statistics" },
       { label: "Royal Caribbean: Legend of the Seas delivery (June 10, 2026)", href: "https://travelprnews.com/legend-of-the-seas-joins-royal-caribbean-fleet-as-icon-class-expansion-continues-through-long-term-meyer-turku-partnership/travel-press-release/2026/06/10/" },
       { label: "The Maritime Executive: MSC Cruises inaugurates MSC World America", href: "https://maritime-executive.com/article/msc-cruises-inaugurates-msc-world-america-expanding-u-s-presence" },
       { label: "Cruise & Ferry: MSC World Asia delivered (November 25, 2026)", href: "https://www.cruiseandferry.net/articles/chantiers-de-latlantique-delivers-msc-world-asia" },
@@ -240,11 +242,11 @@ export const largestCruiseShips2026: RankingArticle = {
     },
     {
       question: "Which cruise line has the biggest ships?",
-      answer: "Royal Caribbean International. It owns nine of the 10 largest cruise ships in service: three Icon-class and six Oasis-class ships. MSC Cruises has the other, MSC World America (216,638 GT).",
+      answer: "Royal Caribbean International. It operates nine of the 10 largest cruise ships in service: three Icon-class and six Oasis-class ships. MSC Cruises operates the other, MSC World America (216,638 GT).",
     },
     {
       question: "How much bigger is Icon of the Seas than Titanic?",
-      answer: "Roughly five times bigger: 248,663 gross tons against Titanic's 46,328 gross register tons. The two use different measuring systems, so the comparison is approximate.",
+      answer: "Roughly 5.4 times bigger: 248,663 gross tons against Titanic's 46,328 gross register tons. The two use different measuring systems, so the comparison is approximate.",
     },
     {
       question: "How many people can the largest cruise ship carry?",
@@ -256,7 +258,7 @@ export const largestCruiseShips2026: RankingArticle = {
     },
     {
       question: "Will the list change soon?",
-      answer: "Yes. Royal Caribbean's fourth Icon-class ship, Hero of the Seas, is due to start sailing in August 2027 at the same 248,663 GT, which would push MSC World America out of the top 10. A fifth Icon-class ship is due in 2028. Just outside the list today are MSC World Europa and MSC World Asia (215,863 GT each) and Disney Adventure (208,108 GT).",
+      answer: "Yes. Royal Caribbean's fourth Icon-class ship, Hero of the Seas, is due in August 2027 (Royal Caribbean lists her at 250,800 GT), which would push MSC World America out of the top 10. A fifth Icon-class ship is due in 2028. Just outside the list today are MSC World Europa and MSC World Asia (215,863 GT each; World Asia was delivered on November 25, 2026 and began passenger sailings in early December) and Disney Adventure (208,108 GT).",
     },
   ],
 
