@@ -71,7 +71,7 @@ export const nvidiaRevenueByCountry2026: RankingArticle = {
       category: "Down 21.4% from fiscal 2025",
       origin: "Fiscal 2025: $25,048 million (19.2%)",
       countries: [{ name: "China", flagCode: "cn" }],
-      blurb: "The only major location where revenue fell, while Nvidia's total grew 65%. In April 2025 the US government began requiring a licence to export Nvidia's H20 chips to China, and Nvidia took a $4.5 billion charge for H20 inventory and purchase commitments.",
+      blurb: "China was the only individually named market where revenue fell, while Nvidia's total grew 65% (the grouped 'Other' category also dipped slightly). In April 2025 the US government began requiring a licence to export Nvidia's H20 chips to China, and Nvidia took a $4.5 billion charge for H20 inventory and purchase commitments.",
       standoutFact: "Nvidia's annual report says that as of the end of fiscal 2026 it was \"effectively foreclosed\" from competing in China's data-center computing market.",
       sourceTag: K10,
     },
@@ -116,7 +116,6 @@ export const nvidiaRevenueByCountry2026: RankingArticle = {
     sourceLinks: [
       { label: "Nvidia Form 10-K, fiscal year 2026 (SEC EDGAR)", href: "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm" },
       { label: "Nvidia Form 10-Q, quarter ended July 26, 2026 (SEC EDGAR)", href: "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm" },
-      { label: "Nvidia: financial results for fourth quarter and fiscal 2026", href: "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2026" },
     ],
   },
 
