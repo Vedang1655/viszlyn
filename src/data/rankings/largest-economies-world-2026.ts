@@ -8,7 +8,7 @@ export const largestEconomiesWorld2026: RankingArticle = {
     "The US leads at $32.64 trillion, ahead of China ($21.55T) and Germany ($5.47T). See the top 25 economies by nominal GDP in the IMF's October 2026 projections.",
   ogTitle: "World GDP Ranking 2026: The 25 Largest Economies",
   ogDescription:
-    "US $32.64T, China $21.55T, Germany $5.47T. India is 6th in 2026 but projected to jump to 4th in 2027. The full top 25 by nominal GDP, IMF October 2026.",
+    "US $32.64T, China $21.55T, Germany $5.47T. China has climbed from No. 7 in 1980 to No. 2, and India is 6th in 2026. The full top 25 by nominal GDP, IMF October 2026, plus how the top 10 changed since 1980.",
   twitterTitle: "Ranked: The World's 25 Largest Economies in 2026",
   twitterDescription:
     "The US and China make up 42% of the world economy. See all 25 of the largest economies by nominal GDP (IMF, October 2026).",
@@ -17,8 +17,13 @@ export const largestEconomiesWorld2026: RankingArticle = {
   title: "The 25 Largest Economies in the World in 2026",
   dek: "Ranked by nominal GDP, the total value of everything an economy produces in a year, in US dollars. Updated with the IMF's October 2026 projections.",
   publishedDate: "October 8, 2026",
-  lastUpdated: "October 27, 2026",
+  lastUpdated: "December 7, 2026",
   dataPeriod: "2026 projections, IMF World Economic Outlook (October 2026)",
+  heroImage: {
+    src: "/heroes/largest-economies-world-2026-full.webp",
+    ogSrc: "/heroes/largest-economies-world-2026-og.png",
+    alt: "A bump chart of the 10 largest economies by nominal GDP in 1980, 2000 and 2026 (IMF projection). The United States is No. 1 in all three years. China rises from No. 7 in 1980 to No. 6 in 2000 and No. 2 in 2026. India enters the top 10 at No. 6 in 2026. Argentina, Mexico and Canada drop out of the top 10; Brazil, India and Russia come in.",
+  },
   video: {
     youtubeId: "ivIJlKtEqZg",
     title: "India #6 → #4 by 2027? World's Largest Economies Ranked (GDP 2026)",
@@ -31,7 +36,7 @@ export const largestEconomiesWorld2026: RankingArticle = {
   quickAnswer:
     "The United States is the world's largest economy, with a projected nominal GDP of $32.64 trillion in 2026, about 1.51 times China's $21.55 trillion. Germany ($5.47 trillion), Japan ($4.34 trillion) and the United Kingdom ($4.27 trillion) complete the top five, with India sixth at $4.06 trillion. The top 25 economies together account for about 83.5% of the IMF's projected world GDP of about $128 trillion.",
   introParagraph:
-    "This ranking uses nominal GDP in current US dollars, the standard way to compare the size of economies at market exchange rates. It was updated on October 27, 2026 from the IMF's April 2026 projections to its October 2026 World Economic Outlook, and expanded from the top 10 to the top 25. Because nominal GDP is measured in dollars, exchange rates move the rankings as well as real output, which is why several places changed between the two IMF editions.",
+    "This ranking uses nominal GDP in current US dollars, the standard way to compare the size of economies at market exchange rates. It was updated on October 27, 2026 from the IMF's April 2026 projections to its October 2026 World Economic Outlook, and expanded from the top 10 to the top 25. Because nominal GDP is measured in dollars, exchange rates move the rankings as well as real output, which is why several places changed between the two IMF editions. The chart at the top shows how the top 10 has changed since 1980: the United States has been No. 1 throughout, China rose from No. 7 to No. 2 (passing Japan in 2010), and India moved from No. 13 to No. 6.",
   calloutBox: {
     label: "The 2027 shake-up: India projected to jump from 6th to 4th",
     body: "In the IMF's October 2026 projections for 2027, India's GDP rises to about $4.52 trillion, ahead of the United Kingdom (about $4.49 trillion) and Japan (about $4.47 trillion). That would move India from 6th to 4th in one year and push Japan to 6th. The margins are small, about $32 billion between India and the UK and about $21 billion between the UK and Japan, so currency moves could still change the order. These are IMF projections, not final results.",
@@ -347,7 +352,7 @@ export const largestEconomiesWorld2026: RankingArticle = {
     sources:
       "International Monetary Fund, World Economic Outlook (October 2026), nominal GDP in current US dollars, as tabulated by Visual Capitalist (October 23, 2026) and cross-checked against Seoul Economic Daily's report of the same IMF figures for Japan and India. 2027 projections for India, the UK and Japan: IMF October 2026, as reported by Seoul Economic Daily and the Japan Times (October 14, 2026). April 2026 comparisons: IMF World Economic Outlook (April 2026), as compiled in Wikipedia's list of countries by GDP (nominal).",
     methodology:
-      "Economies are ranked by projected 2026 nominal GDP in current US dollars at market exchange rates. These are IMF forecasts rather than final results, and the IMF revises them in each edition, so close positions can change. India's figures are reported on a fiscal-year basis (April to March), while most others refer to calendar years. The IMF lists Taiwan as \"Taiwan Province of China\"; it is included here as an economy, as in the IMF data. Gaps, ratios, shares and revision percentages are calculated by Viszlyn from the IMF figures in billions of dollars and then rounded. Rankings by purchasing power parity (PPP) are a different measure and are not used here.",
+      "Economies are ranked by projected 2026 nominal GDP in current US dollars at market exchange rates. These are IMF forecasts rather than final results, and the IMF revises them in each edition, so close positions can change. India's figures are reported on a fiscal-year basis (April to March), while most others refer to calendar years. The IMF lists Taiwan as \"Taiwan Province of China\"; it is included here as an economy, as in the IMF data. Gaps, ratios, shares and revision percentages are calculated by Viszlyn from the IMF figures in billions of dollars and then rounded. Rankings by purchasing power parity (PPP) are a different measure and are not used here. The 1980 and 2000 rankings in the chart and FAQs use the same IMF database (October 2026 edition) and the same measure, nominal GDP in current US dollars for each year. These figures are not adjusted for inflation, so dollar values from different years should not be compared as growth. The IMF has no data for Russia before 1992 and no series for the Soviet Union; its pre-1991 figures for Germany cover West Germany only.",
     sourceLinks: [
       { label: "IMF World Economic Outlook, October 2026 (primary source)", href: "https://www.imf.org/en/Publications/WEO/Issues/2026/10/13/world-economic-outlook-october-2026" },
       { label: "IMF WEO database", href: "https://data.imf.org/datasets/WEO" },
@@ -360,6 +365,21 @@ export const largestEconomiesWorld2026: RankingArticle = {
   },
 
   faqItems: [
+    {
+      question: "How have the world's largest economies changed since 1980?",
+      answer:
+        "In 1980 the top five were the United States, Japan, West Germany, France and the United Kingdom, with China 7th and India 13th (IMF data in current US dollars). By 2000, China was 6th; India was still 13th. In the IMF's 2026 projections, China is 2nd and India 6th. Argentina, Mexico and Canada have dropped out of the top 10 since 1980, while Brazil, India and Russia have come in. The United States has been No. 1 throughout.",
+    },
+    {
+      question: "When did China overtake Japan as the world's second-largest economy?",
+      answer:
+        "In 2010, on the IMF's figures for nominal GDP in current US dollars: China $6.19 trillion against Japan's $5.81 trillion. China has been No. 2 every year since.",
+    },
+    {
+      question: "When did India enter the top 10 economies?",
+      answer:
+        "India was in the top 10 from 1982 to 1985, then dropped out. It returned in 2010, slipped to 11th in 2012, and has been in the top 10 every year since 2013. It was 5th from 2022 to 2024 before slipping to 6th behind the United Kingdom in the IMF's October 2026 figures for 2025 and 2026.",
+    },
     {
       question: "What is the largest economy in the world in 2026?",
       answer:
