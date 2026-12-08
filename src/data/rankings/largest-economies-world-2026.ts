@@ -22,7 +22,7 @@ export const largestEconomiesWorld2026: RankingArticle = {
   heroImage: {
     src: "/heroes/largest-economies-world-2026.webp",
     ogSrc: "/heroes/largest-economies-world-2026-og.png",
-    alt: "A bump chart of the 10 largest economies by nominal GDP in 1980, 2000 and 2026 (IMF projection). The United States is No. 1 in all three years. China rises from No. 7 in 1980 to No. 6 in 2000 and No. 2 in 2026. India enters the top 10 at No. 6 in 2026. Argentina, Mexico and Canada drop out of the top 10; Brazil, India and Russia come in.",
+    alt: "A bump chart of the six largest economies by nominal GDP in 1980, 2000 and 2026 (IMF projection). 1980: United States, Japan, West Germany, France, United Kingdom, Italy. 2000: United States, Japan, Germany, United Kingdom, France, China. 2026: United States, China, Germany, Japan, United Kingdom, India. China climbs from outside the top six in 1980 to No. 6 in 2000 and No. 2 in 2026; India enters at No. 6 in 2026.",
   },
   video: {
     youtubeId: "ivIJlKtEqZg",
