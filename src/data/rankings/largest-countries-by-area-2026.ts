@@ -140,7 +140,7 @@ export const largestCountriesByArea2026: RankingArticle = {
     {
       rank: 1, name: "Russia", earnings: "17,098,246 km²", category: "Europe and Asia", origin: "Land: 16,376,870 km² · Population: 143.5 million",
       countries: c("Russia", "ru"),
-      blurb: "Almost twice the size of Canada, spanning Europe and Asia. Russia's reported area follows its own territorial accounting, which includes Crimea; the UN General Assembly has affirmed Ukraine's territorial integrity within its internationally recognised borders.",
+      blurb: "Almost twice the size of Canada, spanning Europe and Asia. The UN Yearbook's footnote on Russia's population data says the figures supplied by Russia include Crimea and Sevastopol, which the UN identifies as Ukrainian territory temporarily occupied by Russia. That footnote applies to the population data, not to the area figure used in this ranking.",
       standoutFact: "Lake Baikal in Siberia is the world's deepest lake (1,642 m) and holds about a fifth of the world's fresh surface water. The UK would fit inside Russia about 70 times.",
       sourceTag: UN,
       image: { src: `${IMG}/russia.webp`, width: 1200, height: 675, alt: "Olkhon Gate Strait on Lake Baikal, Russia", author: "Vyacheslav Argenberg", license: "CC BY 4.0", licenseUrl: "https://creativecommons.org/licenses/by/4.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Baikal,_Olkhon_Gate_Strait,_Lake_Baikal,_Russia.jpg" },
