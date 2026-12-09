@@ -141,7 +141,7 @@ const sBody = `
     <div class="eyebrow"><span class="v">V</span>Canada · 2026</div>
     <h1>Stream&shy;flation</h1>
     <div class="sub">How much 10 streaming services have risen since launch</div>
-    <div class="note"><b>8 of 10</b> beat inflation</div>
+    <div class="note"><b>8 of 10</b> rose faster than inflation</div>
   </div>
   <div class="tv"><div class="screen">${sRows}</div><div class="neck"></div><div class="base"></div></div>
   <div class="foot"><span>Cheapest ad-free plan, C$ before tax · launch vs Dec 2026</span><span class="site">viszlyn.io</span></div>
@@ -154,7 +154,7 @@ const sCss = `
 .v{display:grid;place-items:center;width:38px;height:38px;border-radius:8px;background:#FF5D3A;color:#0B0E14;font-weight:900;font-size:24px;letter-spacing:0}
 h1{margin:18px 0 0;font-weight:900;font-size:76px;line-height:.95;letter-spacing:-3px;hyphens:manual}
 .sub{margin-top:20px;font-weight:800;font-size:30px;line-height:1.2;color:#D9DEEA}
-.note{margin-top:26px;font-size:28px;font-weight:700;color:#7FD1A8}.note b{font-weight:900}
+.note{margin-top:26px;font-size:28px;font-weight:700;color:#FF8A6A}.note b{font-weight:900}
 .tv{position:absolute;left:410px;top:44px;width:740px}
 .screen{box-sizing:border-box;width:740px;height:500px;border:12px solid #2A3147;border-radius:22px;
   background:linear-gradient(180deg,#151B2E 0%,#10152A 100%);box-shadow:0 0 0 2px #3A4260,0 20px 60px rgba(0,0,0,.5);

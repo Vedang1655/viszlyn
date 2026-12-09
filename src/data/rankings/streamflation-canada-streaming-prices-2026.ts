@@ -30,12 +30,12 @@ export const streamflationCanadaStreamingPrices2026: RankingArticle = {
   },
 
   quickAnswer:
-    "Crave has risen the most: it went on sale to all Canadians in January 2016 at C$7.99 a month, and its ad-free plan now costs C$22, up 175.3%. Apple TV+ is second, up 150.3%, and Netflix third, up 137.7%. Eight of the ten services we checked have risen faster than inflation. Only Apple Music and YouTube Premium cost less today, in real terms, than when they launched.",
+    "Crave has risen the most since opening to all Canadians (Jan 2016): it cost C$7.99 a month then, and its ad-free plan now costs C$22, up 175.3%. (CraveTV first launched in December 2014, sold only through TV providers.) Apple TV+ is second, up 150.3%, and Netflix third, up 137.7%. Eight of the ten services we checked have risen faster than inflation. Only Apple Music and YouTube Premium cost less today, in real terms, than when they launched.",
   introParagraph:
     "When Netflix came to Canada in 2010, it cost C$7.99 a month. Crave opened to everyone in 2016 at the same price. Those low prices were meant to win subscribers fast, and they worked. But the bill has been climbing ever since. We compared what ten big streaming services charged when they launched in Canada with the price of their cheapest regular plan not sold as ad-supported in December 2026, before tax. We also checked each launch price against Statistics Canada inflation, to see which services rose faster than the cost of living and which ones quietly became better deals. The rises range from 8.3% to 175.3%, and only two services stayed below inflation.",
   calloutBox: {
     label: "How ads changed the maths",
-    body: "Since February 2024, Prime Video in Canada has shown ads unless you pay C$2.99 a month more. Before that, ad-free video was simply part of Prime. Adding the add-on to Prime's C$99 a year (C$8.25 a month) gives C$11.24 a month, which turns Prime Video from a service that lagged inflation into one that beat it. Netflix, Disney+, Crave and Paramount+ have also added cheaper plans with ads while raising the price of their ad-free plans.",
+    body: "Since February 2024, Prime Video in Canada has shown ads unless you pay C$2.99 a month more. Before that, ad-free video was simply part of Prime. Adding the add-on to Prime's C$99 a year (C$8.25 a month) gives C$11.24 a month, which turns Prime Video from a service that lagged inflation into one that rose faster than it. Netflix, Disney+, Crave and Paramount+ have also added cheaper plans with ads while raising the price of their ad-free plans.",
   },
 
   chartTitle: "Price rise since Canadian launch (%)",
@@ -151,7 +151,7 @@ export const streamflationCanadaStreamingPrices2026: RankingArticle = {
       name: "Crave",
       earnings: "+175.3%",
       category: "Video",
-      origin: "C$7.99 (January 2016) → C$22.00 today · launch price + inflation only (Viszlyn calculation): C$10.74",
+      origin: "C$7.99 (since opening to all Canadians, Jan 2016) → C$22.00 today · launch price + inflation only (Viszlyn calculation): C$10.74",
       blurb: "Crave first launched in December 2014 as CraveTV, a C$4 add-on sold only through TV providers. It went on sale to all Canadians on January 14, 2016 at C$7.99 a month. Today Premium is its only ad-free plan, at C$22 a month: almost three times that price.",
       standoutFact: "Crave has since added movies and HBO content, so the service changed as much as the price did.",
       sourceTag: INFL("126.8 (January 2016)"),
@@ -170,9 +170,9 @@ export const streamflationCanadaStreamingPrices2026: RankingArticle = {
     dataPeriod: "Launch prices (2010–2021) vs December 2026 prices, before tax",
     lastUpdated: "December 9, 2026",
     sources:
-      "Current prices: checked December 9, 2026 on each company's own Canadian pages where readable (Bell/Crave, Spotify, Apple Music, Apple TV, DAZN; YouTube Premium in YouTube's Canadian sign-up screen), and Canadian coverage of each service's latest price change for Netflix, Disney+, Paramount+ and Prime. Launch prices: company launch announcements and launch-day Canadian coverage. Inflation: Statistics Canada Consumer Price Index, Table 18-10-0004-01.",
+      "Current prices: checked December 9, 2026 on each company's own Canadian pages where readable (Bell/Crave, Spotify, Apple Music, Apple TV, DAZN; YouTube Premium in YouTube's Canadian sign-up screen, because YouTube has no public Canadian price page), and Canadian coverage of each service's latest price change for Netflix, Disney+, Paramount+ and Prime. Launch prices: company launch announcements and launch-day Canadian coverage. Inflation: Statistics Canada Consumer Price Index, Table 18-10-0004-01.",
     methodology:
-      "For each service, we compared its Canadian launch price with the cheapest regular monthly plan that is not marketed as ad-supported, using prices before tax, in December 2026. Some services may still show promotional messages or advertising within live events and sports broadcasts, even on these plans. Netflix's old Basic plan no longer exists, so today's Standard plan is used. YouTube Premium Lite is not fully ad-free, so full YouTube Premium is used. Amazon Prime is compared from Prime Video's Canadian launch (December 2016): annual membership divided by 12 (calculations use the exact C$79 ÷ 12, shown rounded as C$6.58), plus the C$2.99 monthly ad-free add-on today. Crave is compared from its first standalone price for all Canadians (January 2016). These are price comparisons, not like-for-like product comparisons: content libraries, features, video quality, plan names and included benefits have changed since launch. The figures show how subscription prices have changed, not how the value of an identical service has changed. Inflation-only prices multiply each launch price by the CPI for October 2026 (170.4, the latest month available) divided by the CPI for the launch month. Percentage rises are (price now − launch price) ÷ launch price × 100, rounded to one decimal place. All calculations are by Viszlyn.",
+      "For each service, we compared its Canadian launch price with the cheapest regular monthly plan that is not marketed as ad-supported, using prices before tax, in December 2026. Some services may still show promotional messages or advertising within live events and sports broadcasts, even on these plans. Netflix's old Basic plan no longer exists, so today's Standard plan is used. YouTube Premium Lite is not fully ad-free, so full YouTube Premium is used. Amazon Prime is compared from Prime Video's Canadian launch (December 2016): annual membership divided by 12 (calculations use the exact C$79 ÷ 12, shown rounded as C$6.58), plus the C$2.99 monthly ad-free add-on today. Crave is compared since opening to all Canadians (Jan 2016); CraveTV first launched in December 2014 as an add-on sold only through TV providers. These are price comparisons, not like-for-like product comparisons: content libraries, features, video quality, plan names and included benefits have changed since launch. The figures show how subscription prices have changed, not how the value of an identical service has changed. Inflation-only prices multiply each launch price by the CPI for October 2026 (170.4, the latest month available) divided by the CPI for the launch month. Percentage rises are (price now − launch price) ÷ launch price × 100, rounded to one decimal place. All calculations are by Viszlyn.",
     sourceLinks: [
       { label: "Bell Media: CraveTV now available to all Canadians for $7.99/month (January 14, 2016)", href: "https://www.bellmedia.ca/the-lede/press/stream-cravetv-now-available-everybody/" },
       { label: "Bell: Crave Premium regular price $22.00/month (official page)", href: "https://www.bell.ca/Mobility/promotions/Crave-Mobile-Offer" },
@@ -209,7 +209,7 @@ export const streamflationCanadaStreamingPrices2026: RankingArticle = {
     {
       question: "Which Canadian streaming service has gone up the most since launch?",
       answer:
-        "Crave. It went on sale to all Canadians in January 2016 at C$7.99 a month, and its ad-free Premium plan now costs C$22, a rise of 175.3%. Apple TV+ is next at 150.3%, then Netflix at 137.7%.",
+        "Crave, measured since opening to all Canadians (Jan 2016): C$7.99 a month then, C$22 for its ad-free Premium plan now, a rise of 175.3%. CraveTV first launched in December 2014, but only through TV providers. Apple TV+ is next at 150.3%, then Netflix at 137.7%.",
     },
     {
       question: "Which streaming services rose faster than inflation in Canada?",
