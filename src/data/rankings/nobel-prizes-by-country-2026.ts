@@ -55,6 +55,7 @@ export const nobelPrizesByCountry2026: RankingArticle = {
   chartSource: "NobelPrize.org laureate data (birth country, present-day borders); UK includes Scotland and Northern Ireland (Viszlyn calculation)",
   chartTapNote: "Tap any country to jump to its details below.",
   entryValueLabel: "Laureates born there:",
+  openEntries: 11,
   chartItems: [
     { rank: 1, name: "United States", value: "299", raw: 299, countries: c("United States", "us") },
     { rank: 2, name: "United Kingdom", value: "111", raw: 111, countries: c("United Kingdom", "gb") },
