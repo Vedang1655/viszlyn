@@ -151,7 +151,7 @@ export const goldProductionByCountry2026: RankingArticle = {
       blurb: "The world's largest gold producer, with an estimated 380 tonnes in 2025, up 3 tonnes from 2024 and 70 tonnes more than Russia.",
       standoutFact: "China mines more gold than Australia or Russia, but its reserves (3,200 tonnes) are only about a quarter of theirs (13,000 and 12,000 tonnes).",
       sourceTag: SRC,
-      image: { src: `${IMG}/china-zhaoyuan.webp`, width: 1200, height: 590, alt: "A monument of miners with a cart of gold ore in Zhaoyuan, Shandong, a gold-mining city in China", author: "Pauloleong2002", ...BYSA4, sourceUrl: "https://commons.wikimedia.org/wiki/File:Display_of_gold_transporting_in_Zhaoyuan,_Shandong.jpg" },
+      image: { src: `${IMG}/china-changshanhao.webp`, width: 1200, height: 800, alt: "Satellite view of the Changshanhao open-pit gold mine in Inner Mongolia, China, with its waste dumps, plant and heap-leach pads", caption: "Changshanhao gold mine, Inner Mongolia, seen from space (Sentinel-2, 7 September 2025).", author: "Contains modified Copernicus Sentinel data 2025, processed by Viszlyn", license: "Copernicus Sentinel data legal notice (free and open)", licenseUrl: "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice", sourceUrl: "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a" },
     },
   ],
 
