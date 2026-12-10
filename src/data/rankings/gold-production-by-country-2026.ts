@@ -88,7 +88,7 @@ export const goldProductionByCountry2026: RankingArticle = {
       blurb: "Tied with Uzbekistan at No. 8, with an estimated 130 tonnes in both 2024 and 2025.",
       standoutFact: "Kazakhstan's gold reserves (2,300 tonnes) are slightly larger than Uzbekistan's (2,200 tonnes), according to USGS.",
       sourceTag: SRC,
-      image: { src: `${IMG}/gold-bars.webp`, width: 1200, height: 900, alt: "A pile of gold bars (illustration, not from Kazakhstan)", author: "Stevebidmead", license: "CC0", licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/deed.en", sourceUrl: "https://commons.wikimedia.org/wiki/File:Gold_bullion_bars.jpg" },
+      image: { src: `${IMG}/gold-bars.webp`, width: 1200, height: 900, alt: "A pile of gold bars (illustration, not from Kazakhstan)", caption: "Illustrative image: gold bullion bars, not a Kazakh mine.", author: "Stevebidmead", license: "CC0", licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/deed.en", sourceUrl: "https://commons.wikimedia.org/wiki/File:Gold_bullion_bars.jpg" },
     },
     {
       rank: 7, name: "Mexico", earnings: "140 tonnes", category: "North America",
@@ -131,7 +131,7 @@ export const goldProductionByCountry2026: RankingArticle = {
       origin: "2024: 284 t · Reserves: 13,000 t · Share of world (2025): 8.5%",
       countries: c("Australia", "au"),
       blurb: "Australia produced an estimated 280 tonnes in 2025, down 4 tonnes from 2024.",
-      standoutFact: "Australia has the largest gold reserves in the USGS table: 13,000 tonnes. USGS notes that the reserves meeting Australia's stricter JORC reporting code (or equivalent) were 4,500 tonnes.",
+      standoutFact: "Australia has the largest gold reserves in the USGS table: 13,000 tonnes. USGS notes that, of these, reserves compliant with the Joint Ore Reserves Committee (JORC) Code or an equivalent standard were 4,500 tonnes.",
       sourceTag: SRC,
       image: { src: `${IMG}/australia-super-pit.webp`, width: 1200, height: 540, alt: "The Super Pit open-pit gold mine in Kalgoorlie, Western Australia", author: "Chuq", ...BYSA4, sourceUrl: "https://commons.wikimedia.org/wiki/File:Kalgoorlie_Super_Pit,_October_2023_01.jpg" },
     },
