@@ -88,7 +88,7 @@ export const goldProductionByCountry2026: RankingArticle = {
       blurb: "Tied with Uzbekistan at No. 8, with an estimated 130 tonnes in both 2024 and 2025.",
       standoutFact: "Kazakhstan's gold reserves (2,300 tonnes) are slightly larger than Uzbekistan's (2,200 tonnes), according to USGS.",
       sourceTag: SRC,
-      image: { src: `${IMG}/gold-bars.webp`, width: 1200, height: 900, alt: "A pile of gold bars (illustration, not from Kazakhstan)", caption: "Illustrative image: gold bullion bars, not a Kazakh mine.", author: "Stevebidmead", license: "CC0", licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/deed.en", sourceUrl: "https://commons.wikimedia.org/wiki/File:Gold_bullion_bars.jpg" },
+      image: { src: `${IMG}/kazakhstan-vasilkovskoye.webp`, width: 1200, height: 800, alt: "Satellite view of the Vasilkovskoye open-pit gold mine north of Kokshetau, Kazakhstan, with its processing plant and tailings ponds", caption: "Vasilkovskoye gold mine, north of Kokshetau, seen from space (Sentinel-2, 20 July 2025).", author: "Contains modified Copernicus Sentinel data 2025, processed by Viszlyn", license: "Copernicus Sentinel data legal notice (free and open)", licenseUrl: "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice", sourceUrl: "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a" },
     },
     {
       rank: 7, name: "Mexico", earnings: "140 tonnes", category: "North America",
