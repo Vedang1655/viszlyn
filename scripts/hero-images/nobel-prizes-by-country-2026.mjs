@@ -15,7 +15,7 @@ const SLUG = "nobel-prizes-by-country-2026";
 const flag = async (c) => "data:image/svg+xml;base64," + (await readFile(path.join(ROOT, `node_modules/flag-icons/flags/1x1/${c}.svg`))).toString("base64");
 
 const DATA = [
-  ["1", "USA", "us", 299], ["2", "UK", "gb", 110], ["3", "Germany", "de", 86], ["4", "France", "fr", 65],
+  ["1", "USA", "us", 299], ["2", "UK", "gb", 111], ["3", "Germany", "de", 86], ["4", "France", "fr", 65],
   ["5", "Japan", "jp", 31], ["6", "Sweden", "se", 30], ["7", "Russia", "ru", 29], ["8", "Poland", "pl", 28],
   ["9", "Canada", "ca", 23], ["=10", "Italy", "it", 20], ["=10", "Netherlands", "nl", 20],
 ];
