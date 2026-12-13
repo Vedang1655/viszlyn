@@ -24,6 +24,8 @@ Don't build when Vedang only *shows* something (a brief, a plan, a reference). B
 8. Review copy: `npx tsx scripts/review-copy.ts <slug> > REVIEW-<slug>.txt`, then append a `== FOR THE REVIEWER ==` block (sources, key figures, judgement calls, what changed from the research). Send it as a plain .txt.
 9. Apply ChatGPT's fixes in one commit to the same branch. Check the Vercel status on the commit. After merge: request indexing for the URL.
 
+**Homepage featured article (automatic):** the homepage "Featured Data Story" is the article with the newest `publishedDate` (`newestArticle()` in `src/app/page.tsx`). On a tie, the article higher in `ALL_RANKING_ARTICLES` wins, so a new article (registered at the top of the list, dated today) becomes featured on merge. Nothing to set by hand. If it doesn't show, check the date format ("December 12, 2026") and that the production deploy finished; then hard-refresh.
+
 ## Content rules
 
 - Primary/official sources only; one source and one year per comparison; never round or invent figures; credit every source with a link. Label calculations as "Viszlyn calculation".
