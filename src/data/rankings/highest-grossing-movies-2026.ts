@@ -137,7 +137,7 @@ export const highestGrossingMovies2026: RankingArticle = {
     label: "Worldwide gross of Spider-Man: Brand New Day, the biggest film of 2026 (still in cinemas)",
     comparisonStat: "5",
     comparisonLabel: "films released in 2026 have passed US$1 billion worldwide",
-    note: "Figures are studio-reported, as shown by Box Office Mojo on December 11, 2026. Totals are Viszlyn calculations.",
+    note: "Figures are studio-reported, as shown by Box Office Mojo on December 11, 2026. The combined top-10 total is a Viszlyn calculation.",
   },
 
   sourceNote: {
@@ -145,12 +145,19 @@ export const highestGrossingMovies2026: RankingArticle = {
     lastUpdated: "December 12, 2026",
     sources: "Box Office Mojo: 2026 worldwide box office list and each film's Box Office Mojo pages",
     methodology:
-      "Films are ranked by the worldwide gross Box Office Mojo shows for each 2026 release on its 2026 worldwide box office list, as of December 11, 2026. Box Office Mojo collects figures reported by studios, and some international figures are rounded by the studios. \"Domestic\" means the United States and Canada combined. Release dates are the domestic (US and Canada) release dates, except where a film opened first in another market, as shown. For Spider-Man: Brand New Day, the ranking uses the original-release figure (US$2,534,726,208); its Box Office Mojo title page also shows an all-releases total of US$2,535,307,073, which adds a small re-release in December 2026. Box Office Mojo labels Obsession as a 2025 title on its film page, but lists it among 2026 releases with a May 2026 release, so it is included. Box Office Mojo does not record a country of origin; \"non-English-language\" and \"animated\" are based on the language and genre information on its film pages. Totals and differences are Viszlyn calculations.",
+      "Films are ranked by the worldwide gross Box Office Mojo shows for each 2026 release on its 2026 worldwide box office list, as of December 11, 2026. Box Office Mojo collects figures reported by studios, and some international figures are rounded by the studios. \"Domestic\" means the United States and Canada combined. Release dates are the domestic (US and Canada) release dates, except where a film opened first in another market, as shown. For Spider-Man: Brand New Day, the ranking uses the original-release figure (US$2,534,726,208); its Box Office Mojo title page also shows an all-releases total of US$2,535,307,073, which adds a small re-release in December 2026. Box Office Mojo labels Obsession as a 2025 title on its film page, but lists it among 2026 releases with a May 2026 release, so it is included. Box Office Mojo does not record a country of origin; \"non-English-language\" and \"animated\" are based on the language and genre information on its film pages. The combined top-10 total and the stated differences between films are Viszlyn calculations.",
     sourceLinks: [
       { label: "Box Office Mojo: 2026 Worldwide Box Office", href: "https://www.boxofficemojo.com/year/world/2026/" },
       { label: "Box Office Mojo: Spider-Man: Brand New Day", href: "https://www.boxofficemojo.com/releasegroup/gr3277935365/" },
       { label: "Box Office Mojo: The Odyssey", href: "https://www.boxofficemojo.com/releasegroup/gr359027461/" },
       { label: "Box Office Mojo: Toy Story 5", href: "https://www.boxofficemojo.com/releasegroup/gr594236165/" },
+      { label: "Box Office Mojo: Michael", href: "https://www.boxofficemojo.com/releasegroup/gr3549843973/" },
+      { label: "Box Office Mojo: The Super Mario Galaxy Movie", href: "https://www.boxofficemojo.com/releasegroup/gr513036805/" },
+      { label: "Box Office Mojo: The Devil Wears Prada 2", href: "https://www.boxofficemojo.com/releasegroup/gr3934212869/" },
+      { label: "Box Office Mojo: Project Hail Mary", href: "https://www.boxofficemojo.com/releasegroup/gr2625458949/" },
+      { label: "Box Office Mojo: Pegasus 3", href: "https://www.boxofficemojo.com/releasegroup/gr3427357445/" },
+      { label: "Box Office Mojo: Minions & Monsters", href: "https://www.boxofficemojo.com/releasegroup/gr3362673413/" },
+      { label: "Box Office Mojo: Obsession", href: "https://www.boxofficemojo.com/releasegroup/gr4050998021/" },
     ],
   },
 
@@ -165,7 +172,7 @@ export const highestGrossingMovies2026: RankingArticle = {
     },
     {
       question: "What is the highest-grossing Indian movie of 2026?",
-      answer: "Ramayana, which ranks No. 26 among 2026 releases with US$205,742,413 worldwide, according to Box Office Mojo. Seven Indian films are in Box Office Mojo's top 200 for 2026, including Dhurandhar: The Revenge (No. 34) and Jailer 2 (No. 64).",
+      answer: "Ramayana, a Hindi-language film, with US$205,742,413 worldwide; it ranks No. 26 on Box Office Mojo's 2026 worldwide list. Box Office Mojo has no country-of-origin field, so \"Indian\" here is based on the film's language on its Box Office Mojo page. Two more Indian-language films follow: Dhurandhar: The Revenge (Hindi, No. 34) and Jailer 2 (Tamil, No. 64).",
     },
     {
       question: "What is the highest-grossing animated movie of 2026?",

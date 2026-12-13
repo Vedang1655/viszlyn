@@ -90,8 +90,8 @@ import { richestCountriesGdpPerCapita2026 } from "./richest-countries-gdp-per-ca
 import { highestRentBurdenCountries2026 } from "./highest-rent-burden-countries-2026";
 
 export const ALL_RANKING_ARTICLES: RankingArticle[] = [
-  silverProductionByCountry2026,
   highestGrossingMovies2026,
+  silverProductionByCountry2026,
   goldProductionByCountry2026,
   nobelPrizesByCountry2026,
   streamflationCanadaStreamingPrices2026,
