@@ -117,7 +117,7 @@ export const highestGrossingMovies2026: RankingArticle = {
       sourceTag: BOM,
     },
     {
-      rank: 2, name: "The Odyssey", earnings: "US$1,806,999,435", category: "Adventure, Fantasy, Epic · domestic release July 17, 2026",
+      rank: 2, name: "The Odyssey", earnings: "US$1,806,999,435", category: "Adventure, Fantasy, Action Epic · domestic release July 17, 2026",
       origin: "Domestic (US + Canada) US$625,595,435 (34.6%) · International US$1,181,404,000 (65.4%) · Universal Pictures",
       blurb: "The Odyssey grossed more than US$1.8 billion worldwide, with US$1.18 billion of it from outside the US and Canada.",
       standoutFact: "Its last domestic daily figure on Box Office Mojo is from October 29, 2026, so its total is close to final.",
