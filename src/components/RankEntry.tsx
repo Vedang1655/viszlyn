@@ -134,9 +134,11 @@ export function RankEntryBody({
             </dt>
             <dd className="font-data text-ink whitespace-nowrap">{earnings}</dd>
           </div>
-          <div className="flex gap-2 text-sm">
+          <div className="flex gap-2 text-sm items-baseline">
             <dt className="font-body font-medium text-ink shrink-0">Category:</dt>
-            <dd className="font-body text-stone">{category}</dd>
+            <dd className="font-body text-stone">
+              <CategoryTags category={category} />
+            </dd>
           </div>
           {revenueSources && (
             <div className="flex gap-2 text-sm">
@@ -202,5 +204,30 @@ export function EntryPhoto({ image }: { image: EntryImage }) {
         , via Wikimedia Commons
       </figcaption>
     </figure>
+  );
+}
+
+/**
+ * Shows the first part of a category (before " · ") as tags and any remaining parts (e.g. a
+ * release date) as plain text after it. " / " in the first part splits it into several tags.
+ * "Comedy / Drama · domestic release May 1, 2026" -> [Comedy] [Drama] domestic release May 1, 2026
+ * "Asia" -> [Asia]. A long first part (over 40 characters) stays plain text.
+ */
+function CategoryTags({ category }: { category: string }) {
+  const [head, ...rest] = category.split(" · ");
+  if (head.length > 40) return <>{category}</>;
+  const tags = head.split(" / ").filter(Boolean);
+  return (
+    <span className="inline-flex flex-wrap items-center gap-1.5">
+      {tags.map((tag) => (
+        <span
+          key={tag}
+          className="inline-block rounded-full border border-signal/30 bg-signal/10 px-2 py-0.5 text-xs font-semibold text-ink"
+        >
+          {tag}
+        </span>
+      ))}
+      {rest.length > 0 && <span>{rest.join(" · ")}</span>}
+    </span>
   );
 }
