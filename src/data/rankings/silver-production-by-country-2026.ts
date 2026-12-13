@@ -56,6 +56,7 @@ export const silverProductionByCountry2026: RankingArticle = {
   chartSource: "USGS Mineral Commodity Summaries 2026, silver chapter (metric tons, 2025 estimates)",
   chartTapNote: "Tap any country to jump to its details below.",
   entryValueLabel: "Silver mined in 2025 (est.):",
+  openEntries: 11,
   chartItems: [
     { rank: 1, name: "Mexico", value: "6,300 t", raw: 6300, countries: c("Mexico", "mx") },
     { rank: 2, name: "Peru", value: "3,600 t", raw: 3600, countries: c("Peru", "pe") },
