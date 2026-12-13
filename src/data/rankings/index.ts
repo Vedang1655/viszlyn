@@ -69,6 +69,7 @@ import { nvidiaRevenueByCountry2026 } from "./nvidia-revenue-by-country-2026";
 import { nobelPrizesByCountry2026 } from "./nobel-prizes-by-country-2026";
 import { goldProductionByCountry2026 } from "./gold-production-by-country-2026";
 import { silverProductionByCountry2026 } from "./silver-production-by-country-2026";
+import { highestGrossingMovies2026 } from "./highest-grossing-movies-2026";
 import { RankingArticle } from "./types";
 import { highestMinimumWageByCountry2026 } from "./highest-minimum-wage-by-country-2026";
 import { bigMacIndexMostExpensiveCountries2026 } from "./big-mac-index-most-expensive-countries-2026";
@@ -90,6 +91,7 @@ import { highestRentBurdenCountries2026 } from "./highest-rent-burden-countries-
 
 export const ALL_RANKING_ARTICLES: RankingArticle[] = [
   silverProductionByCountry2026,
+  highestGrossingMovies2026,
   goldProductionByCountry2026,
   nobelPrizesByCountry2026,
   streamflationCanadaStreamingPrices2026,
