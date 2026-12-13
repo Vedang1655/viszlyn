@@ -251,7 +251,7 @@ export default async function RankingArticlePage({ params }: PageProps) {
           </ArticleSection>
 
           <ArticleSection
-            title={`Ranked #${Math.max(...article.detailedEntries.map((entry) => entry.rank))} to #1`}
+            title={`Ranked No. ${Math.max(...article.detailedEntries.map((entry) => entry.rank))} to No. 1`}
           >
             <RankEntryList
               entries={article.detailedEntries}
