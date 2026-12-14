@@ -68,6 +68,16 @@ export type CalloutBox = {
   body: string;
 };
 
+/** A short secondary ranking table shown after the detailed entries (e.g. the same ranking limited to large economies). */
+export type ExtraTable = {
+  title: string;
+  intro: string;
+  valueLabel: string;
+  secondaryLabel?: string;
+  rows: { rank: string; name: string; value: string; secondary?: string }[];
+  note?: string;
+};
+
 export type KeyTakeawayData = {
   stat: string;
   label: string;
@@ -114,6 +124,8 @@ export type RankingArticle = {
   introParagraph: string;
   /** Optional highlighted callout box shown after the intro (e.g. an exclusion explanation). */
   calloutBox?: CalloutBox;
+  /** Optional further callout boxes, shown right after `calloutBox`. */
+  extraCallouts?: CalloutBox[];
 
   chartTitle: string;
   chartSource: string;
@@ -135,6 +147,9 @@ export type RankingArticle = {
   openEntries?: number;
 
   detailedEntries: DetailedEntry[];
+
+  /** Optional short secondary table shown after the detailed entries. */
+  extraTable?: ExtraTable;
 
   keyTakeaway: KeyTakeawayData;
   sourceNote: SourceNoteData;

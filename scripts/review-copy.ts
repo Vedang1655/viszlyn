@@ -20,6 +20,7 @@ p(`PUBLISHED: ${a.publishedDate} | UPDATED: ${a.lastUpdated} | DATA PERIOD: ${a.
 if (a.heroImage) p(`HERO ALT: ${a.heroImage.alt}`); p();
 p(`QUICK ANSWER: ${a.quickAnswer}`); p(); p(`INTRO: ${a.introParagraph}`); p();
 if (a.calloutBox) { p(`CALLOUT — ${a.calloutBox.label}: ${a.calloutBox.body}`); p(); }
+for (const b of a.extraCallouts ?? []) { p(`CALLOUT — ${b.label}: ${b.body}`); p(); }
 p(`CHART: ${a.chartTitle}`); p(`Source line: ${a.chartSource}`);
 for (const c of a.chartItems) p(`  ${c.rankLabel ?? c.rank}. ${c.name} — ${c.value}${c.countries ? ` [${c.countries.map((x) => x.name).join(", ")}]` : ""}`);
 p(); p("ENTRIES");
@@ -27,6 +28,13 @@ for (const e of a.detailedEntries) {
   p(`No. ${e.rankLabel ?? e.rank} ${e.name} — ${e.earnings} | ${e.category}${e.origin ? ` · ${e.origin}` : ""}`);
   p(`  ${e.blurb}`); p(`  Standout: ${e.standoutFact}`); p(`  Source: ${e.sourceTag}`);
   if (e.image) p(`  Photo: ${e.image.author}, ${e.image.license}, ${e.image.sourceUrl}`);
+  p();
+}
+if (a.extraTable) {
+  const t = a.extraTable;
+  p(t.title.toUpperCase()); p(t.intro);
+  for (const r of t.rows) p(`  ${r.rank}. ${r.name} — ${r.value}${r.secondary ? ` (${t.secondaryLabel}: ${r.secondary})` : ""}`);
+  if (t.note) p(t.note);
   p();
 }
 const k = a.keyTakeaway;

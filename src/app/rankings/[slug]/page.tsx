@@ -223,18 +223,18 @@ export default async function RankingArticlePage({ params }: PageProps) {
             <p>{article.introParagraph}</p>
           </ArticleSection>
 
-          {article.calloutBox && (
-            <ArticleSection>
+          {[...(article.calloutBox ? [article.calloutBox] : []), ...(article.extraCallouts ?? [])].map((box) => (
+            <ArticleSection key={box.label}>
               <div className="bg-signal/[0.05] border border-signal/30 rounded-lg p-5 md:p-6">
                 <p className="font-body text-xs font-bold text-signal uppercase tracking-wide mb-2">
-                  {article.calloutBox.label}
+                  {box.label}
                 </p>
                 <p className="font-body text-sm text-ink-soft leading-relaxed">
-                  {article.calloutBox.body}
+                  {box.body}
                 </p>
               </div>
             </ArticleSection>
-          )}
+          ))}
 
           {article.video && (
             <ArticleSection title="Watch the ranking">
@@ -261,6 +261,41 @@ export default async function RankingArticlePage({ params }: PageProps) {
               comparisonLabel={article.comparisonLabel}
             />
           </ArticleSection>
+
+          {article.extraTable && (
+            <ArticleSection title={article.extraTable.title}>
+              <p>{article.extraTable.intro}</p>
+              <div className="overflow-x-auto mt-4 border border-stone-light rounded-lg">
+                <table className="w-full font-body text-sm">
+                  <thead className="bg-ink/[0.03] text-left text-stone">
+                    <tr>
+                      <th className="px-3 py-2 font-semibold">Rank</th>
+                      <th className="px-3 py-2 font-semibold">Economy</th>
+                      <th className="px-3 py-2 font-semibold text-right">{article.extraTable.valueLabel}</th>
+                      {article.extraTable.secondaryLabel && (
+                        <th className="px-3 py-2 font-semibold text-right">{article.extraTable.secondaryLabel}</th>
+                      )}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {article.extraTable.rows.map((row) => (
+                      <tr key={row.name} className="border-t border-stone-light">
+                        <td className="px-3 py-2 text-stone">{row.rank}</td>
+                        <td className="px-3 py-2 font-semibold text-ink">{row.name}</td>
+                        <td className="px-3 py-2 text-right tabular-nums">{row.value}</td>
+                        {article.extraTable?.secondaryLabel && (
+                          <td className="px-3 py-2 text-right tabular-nums">{row.secondary}</td>
+                        )}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              {article.extraTable.note && (
+                <p className="font-body text-xs text-stone mt-3">{article.extraTable.note}</p>
+              )}
+            </ArticleSection>
+          )}
 
           <ArticleSection title="What the numbers tell us">
             <KeyTakeaway
