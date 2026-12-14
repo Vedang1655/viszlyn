@@ -1,6 +1,14 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Old category pages that no longer exist (their articles moved to World).
+  // Permanent redirects so Google stops reporting them as 404s.
+  async redirects() {
+    return [
+      { source: "/category/space", destination: "/category/world", permanent: true },
+      { source: "/category/travel", destination: "/category/world", permanent: true },
+    ];
+  },
   // src/lib/bannerImage.tsx reads an article's hero PNG from public/ with a path built at
   // runtime, so file tracing would copy ALL of public/ (every hero image and entry photo)
   // into each article / opengraph-image / twitter-image function. Those routes are
