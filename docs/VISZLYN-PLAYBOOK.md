@@ -10,6 +10,8 @@ Owner: Vedang Khamar. Site: https://www.viszlyn.io (Next.js on Vercel Hobby). Re
 - **Claude**: verifies research against primary sources, builds the article + hero, opens the PR, writes the review copy, applies review fixes, checks finished videos.
 - **Vedang**: decides topics, reviews, merges PRs, uploads, requests indexing in Search Console.
 
+Before proposing a new article, search src/data/rankings for an existing one on the same topic.
+
 Don't build when Vedang only *shows* something (a brief, a plan, a reference). Build on an explicit ask, or when he sends research for an agreed topic.
 
 ## Article workflow

@@ -5,7 +5,7 @@ export const fastestGrowingEconomies2026: RankingArticle = {
 
   metaTitle: "GDP Growth by Country 2026: 10 Fastest-Growing Economies (IMF) | Viszlyn",
   metaDescription:
-    "GDP growth by country in 2026: Guyana leads at a projected 22.3%, ahead of Taiwan (10.7%) and South Sudan (10.5%). The top 10 by real GDP growth, from the IMF's October 2026 outlook.",
+    "GDP growth rate by country ranking 2026 (IMF): Guyana leads at 22.3%, then Taiwan and South Sudan. See the top 10, the largest economies, and Canada's rank.",
   ogTitle: "The 10 Fastest-Growing Economies in 2026",
   ogDescription:
     "Guyana 22.3%. Taiwan 10.7%. South Sudan 10.5%. The world's fastest-growing economies in 2026, and the 2027 rebound that reshuffles the list.",
@@ -17,17 +17,23 @@ export const fastestGrowingEconomies2026: RankingArticle = {
   title: "The 10 Fastest-Growing Economies in 2026",
   dek: "Ranked by projected real GDP growth in the IMF's October 2026 World Economic Outlook. Guyana leads by a wide margin, and the 2027 leaders look completely different.",
   publishedDate: "October 29, 2026",
-  lastUpdated: "October 29, 2026",
+  lastUpdated: "December 13, 2026",
   dataPeriod: "2026 projections, IMF World Economic Outlook (October 2026)",
 
   quickAnswer:
     "Guyana is the world's fastest-growing economy in 2026, with projected real GDP growth of 22.3%, according to the IMF's October 2026 World Economic Outlook. That is more than double second-place Taiwan (10.7%), followed by South Sudan (10.5%), Ethiopia (9.2%) and Kyrgyzstan (9.0%). Georgia and Guinea tie for 10th at 7.2%, so the top 10 contains 11 economies. For comparison, the IMF projects 3.1% growth for the world and 2.3% for the United States.",
   introParagraph:
-    "This ranking uses real GDP growth, the annual percentage change in an economy's output after adjusting for inflation. Figures are the IMF's projections for 2026 from its October 2026 World Economic Outlook, covering every economy in the IMF's dataset. Fast growth often comes from a small base or a single industry, so a high rate doesn't mean an economy is large or rich. Several economies on this list are small, and the ranking reflects how quickly they are projected to expand, not their size.",
+    "This ranking uses real GDP growth, the annual percentage change in an economy's output after adjusting for inflation. Figures are the IMF's projections for 2026 from its October 2026 World Economic Outlook, including every economy for which the IMF publishes a 2026 projection. Fast growth often comes from a small base or a single industry, so a high rate doesn't mean an economy is large or rich. Several economies on this list are small, and the ranking reflects how quickly they are projected to expand, not their size.",
   calloutBox: {
+    label: "Where Canada ranks",
+    body: "The IMF projects Canada's economy to grow 1.1% in 2026. That ties Canada for 157th of the 191 economies with a 2026 projection, level with Lesotho and Luxembourg, and well below the world average of 3.1%. Within the G7, Canada is fourth: behind the United States (2.3%), Germany (1.3%) and the United Kingdom (1.3%), and ahead of Italy (0.8%), Japan (0.7%) and France (0.4%). Among the 101 economies with GDP above US$50 billion, Canada ties for 80th. Ranks are Viszlyn calculations from the IMF figures.",
+  },
+  extraCallouts: [
+  {
     label: "What changes in 2027",
     body: "The top of the growth ranking changes dramatically in the IMF's 2027 projections. Iraq leads at 19.0%, followed by Qatar at 18.8% and Kuwait at 17.1%. All three are projected to rebound after contracting sharply in 2026, by about 16%, 15.6% and 16.7%. Guyana remains near the top, ranking fourth at 16.8%. The IMF's forecast assumes that the Strait of Hormuz gradually reopens from March 2027, with shipping returning to prewar conditions by October. These projections depend on that assumption and could change if conditions develop differently.",
   },
+  ],
 
   chartTitle: "Projected real GDP growth, 2026 (%)",
   chartSource: "IMF World Economic Outlook, October 2026",
@@ -86,7 +92,7 @@ export const fastestGrowingEconomies2026: RankingArticle = {
       earnings: "7.4%",
       category: "East Africa",
       blurb: "Rwanda is projected to grow 7.4% in 2026, 0.1 percentage points ahead of Tajikistan.",
-      standoutFact: "Rwanda is one of two East African economies in this top 10, alongside Ethiopia.",
+      standoutFact: "Rwanda is one of three East African economies in this top 10, alongside South Sudan and Ethiopia.",
       sourceTag: "IMF World Economic Outlook, October 2026",
       wikipediaUrl: "https://en.wikipedia.org/wiki/Economy_of_Rwanda",
     },
@@ -162,6 +168,27 @@ export const fastestGrowingEconomies2026: RankingArticle = {
     },
   ],
 
+  extraTable: {
+    title: "Fastest-growing large economies (GDP over US$50 billion)",
+    intro: "Many of the fastest growers are small economies. Limiting the ranking to the 101 economies with projected 2026 GDP above US$50 billion gives a different top 10, led by Taiwan, with India at No. 5.",
+    valueLabel: "Growth 2026",
+    secondaryLabel: "GDP 2026",
+    rows: [
+      { rank: "1", name: "Taiwan", value: "10.7%", secondary: "$1,019.6B" },
+      { rank: "2", name: "Ethiopia", value: "9.2%", secondary: "$127.1B" },
+      { rank: "3", name: "Vietnam", value: "8.4%", secondary: "$542.1B" },
+      { rank: "4", name: "Uzbekistan", value: "7.8%", secondary: "$178.2B" },
+      { rank: "5", name: "India", value: "7.0%", secondary: "$4,060.2B" },
+      { rank: "6", name: "Uganda", value: "6.2%", secondary: "$72.2B" },
+      { rank: "=7", name: "Côte d'Ivoire", value: "6.0%", secondary: "$110.4B" },
+      { rank: "=7", name: "Tanzania", value: "6.0%", secondary: "$96.2B" },
+      { rank: "9", name: "Ghana", value: "5.7%", secondary: "$128.6B" },
+      { rank: "=10", name: "DR Congo", value: "5.2%", secondary: "$122.3B" },
+      { rank: "=10", name: "Malaysia", value: "5.2%", secondary: "$547.1B" },
+    ],
+    note: "Projected real GDP growth and GDP in current US dollars (billions, shown to one decimal) for 2026, both from the IMF's October 2026 World Economic Outlook. The US$50 billion cutoff and the ranks are Viszlyn calculations. Ties at 6.0% and 5.2% mean 11 economies are shown. Canada ties for 80th on this list at 1.1%.",
+  },
+
   keyTakeaway: {
     stat: "22.3%",
     label: "Guyana's projected real GDP growth in 2026, the fastest in the world",
@@ -172,13 +199,16 @@ export const fastestGrowingEconomies2026: RankingArticle = {
 
   sourceNote: {
     dataPeriod: "2026 projections (with 2027 projections in the callout), IMF World Economic Outlook, October 2026",
-    lastUpdated: "October 29, 2026",
+    lastUpdated: "December 13, 2026",
     sources:
-      "International Monetary Fund, World Economic Outlook (October 2026), real GDP growth (annual percent change), as reported by The Star (Kenya) and Visual Capitalist; Guyana's non-oil growth from the IMF's 2026 Article IV statement on Guyana; 2026 contraction figures for Iraq, Qatar and Kuwait and the IMF's Strait of Hormuz assumption as reported by The National, Al Jazeera and Shafaq News.",
+      "International Monetary Fund, World Economic Outlook (October 2026), real GDP growth (annual percent change) and GDP in current US dollars, from the IMF DataMapper and as reported by The Star (Kenya) and Visual Capitalist; Guyana's non-oil growth from the IMF's 2026 Article IV statement on Guyana; the IMF's October 2026 World Economic Outlook is also the primary source for the 2027 growth projections, the 2026 contractions in Iraq, Qatar and Kuwait, and the assumed reopening timeline for the Strait of Hormuz (also reported by The National and Shafaq News).",
     methodology:
-      "Economies are ranked by the IMF's projected real GDP growth for 2026 from the October 2026 World Economic Outlook. These are forecasts, not final results, and the IMF revises them in each edition. Georgia and Guinea are both 7.2% at the IMF's published one-decimal precision, so they are shown as tied and the top 10 includes 11 economies (some outlets list Georgia first); India, Benin, Bhutan, Niger and Sudan tie for 12th at 7.0%. India's figures are reported on a fiscal-year basis (April to March). The IMF lists Taiwan as \"Taiwan Province of China\"; it is included here as an economy, as in the IMF data. Percentage-point gaps are calculated by Viszlyn from the IMF figures. Real growth measures the change in output, not the size of an economy.",
+      "Economies are ranked by the IMF's projected real GDP growth for 2026 from the October 2026 World Economic Outlook. These are forecasts, not final results, and the IMF revises them in each edition. Georgia and Guinea are both 7.2% at the IMF's published one-decimal precision, so they are shown as tied and the top 10 includes 11 economies (some outlets list Georgia first); India, Benin, Bhutan, Niger and Sudan tie for 12th at 7.0%. India's figures are reported on a fiscal-year basis (April to March). The IMF lists Taiwan as \"Taiwan Province of China\"; it is included here as an economy, as in the IMF data. Percentage-point gaps are calculated by Viszlyn from the IMF figures. Real growth measures the change in output, not the size of an economy. Canada's rank (among the 191 economies with a 2026 growth projection) and the large-economies list (2026 GDP above US$50 billion in current US dollars, from the same IMF edition) are Viszlyn calculations from the IMF DataMapper figures.",
     sourceLinks: [
       { label: "IMF World Economic Outlook, October 2026 (primary source)", href: "https://www.imf.org/en/Publications/WEO/Issues/2026/10/13/world-economic-outlook-october-2026" },
+      { label: "IMF WEO October 2026, Chapter 1: Global Prospects and Policies (PDF)", href: "https://www.imf.org/-/media/files/publications/weo/2026/october/english/ch1.pdf" },
+      { label: "IMF DataMapper: Real GDP growth (WEO October 2026)", href: "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO" },
+      { label: "IMF DataMapper: GDP, current prices (WEO October 2026)", href: "https://www.imf.org/external/datamapper/NGDPD@WEO" },
       { label: "The Star: The world's fastest-growing economies in 2026 (IMF October 2026)", href: "https://www.the-star.co.ke/news/infographics/2026-10-27-the-worlds-fastest-growing-economies-in-2026" },
       { label: "IMF: 2026 Article IV consultation with Guyana", href: "https://www.imf.org/en/news/articles/2026/10/08/pr26330-guyana-article-iv" },
       { label: "Visual Capitalist: The economies set to grow fastest in 2027", href: "https://www.visualcapitalist.com/ranked-economies-set-to-grow-fastest-in-2027/" },
@@ -201,7 +231,12 @@ export const fastestGrowingEconomies2026: RankingArticle = {
     {
       question: "Is India in the top 10 fastest-growing economies?",
       answer:
-        "Not in 2026. India's projected growth of 7.0% ties it for 12th with Benin, Bhutan, Niger and Sudan, 0.2 percentage points behind Georgia and Guinea at 10th. The IMF projects India's growth at 7.0% again in 2027.",
+        "Not in 2026. India's projected growth of 7.0% ties it for 12th with Benin, Bhutan, Niger and Sudan, 0.2 percentage points behind Georgia and Guinea at 10th. Among economies with GDP above US$50 billion, India ranks No. 5. The IMF projects India's growth at 7.0% again in 2027.",
+    },
+    {
+      question: "How fast will Canada's economy grow in 2026?",
+      answer:
+        "The IMF projects Canada's real GDP to grow 1.1% in 2026, below the world's 3.1% and the United States' 2.3%. That ties Canada for 157th of 191 economies and puts it fourth among the G7 countries, behind the United States, Germany and the United Kingdom.",
     },
     {
       question: "Which economies will grow fastest in 2027?",
