@@ -25,7 +25,7 @@ export const governmentDebtPerPerson2026: RankingArticle = {
   heroImage: {
     src: "/heroes/government-debt-per-person-2026-full.webp",
     ogSrc: "/heroes/government-debt-per-person-2026-og.png",
-    alt: "Stacks of banknotes sized by government debt per person in 2026: Singapore $181,566, United States $120,729, Belgium $71,123, Japan $70,587, Canada $69,481, Italy $63,277, United Kingdom $62,331, France $60,966, Iceland $58,677 and Austria $55,222. Source: IMF World Economic Outlook, October 2026; Viszlyn calculation.",
+    alt: "Circles sized by government debt per person in 2026 (circle area matches the amount): Singapore $181,566, United States $120,729, Belgium $71,123, Japan $70,587, Canada $69,481, Italy $63,277, United Kingdom $62,331, France $60,966, Iceland $58,677 and Austria $55,222. Source: IMF World Economic Outlook, October 2026; Viszlyn calculation.",
   },
 
   quickAnswer:

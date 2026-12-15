@@ -1,7 +1,6 @@
-// Hero for /rankings/government-debt-per-person-2026.
-// Ten stacks of banknotes; each stack's height is proportional (from zero) to 2026 general government
-// gross debt per person in US$ (IMF WEO October 2026; per-person figure is a Viszlyn calculation).
-// Two versions from one script: "-full" (exact dollars, shown in the article) and the simple share/OG image.
+// Hero for /rankings/government-debt-per-person-2026: area-true bubbles (circle AREA = debt per person).
+// Two versions from one script: "-full" (all 10, exact dollars, shown in the article) and a simple
+// share/OG image (top 5, big, readable on a phone in Google Discover).
 // Run: node scripts/hero-images/government-debt-per-person-2026.mjs
 import { readFile } from "node:fs/promises";
 import path from "node:path";
@@ -12,7 +11,7 @@ const flag = async (code) =>
   "data:image/svg+xml;base64," +
   (await readFile(path.join(ROOT, `node_modules/flag-icons/flags/4x3/${code}.svg`))).toString("base64");
 
-// [full name, short name, flag code, US$ per person]
+// [name, short name, flag code, US$ per person, 2026] — IMF WEO Oct 2026; per person = Viszlyn calculation
 const ROWS = [
   ["Singapore", "Singapore", "sg", 181566],
   ["United States", "US", "us", 120729],
@@ -25,68 +24,91 @@ const ROWS = [
   ["Iceland", "Iceland", "is", 58677],
   ["Austria", "Austria", "at", 55222],
 ];
+const MAX = ROWS[0][3];
+
+// Colour runs from deep red (highest) to warm orange (lowest of the ten)
+const colour = (v) => {
+  const t = (v - 55000) / (MAX - 55000); // 0..1
+  const mix = (a, b) => Math.round(a + (b - a) * Math.min(1, Math.sqrt(t)));
+  return `rgb(${mix(242, 190)},${mix(140, 38)},${mix(70, 45)})`;
+};
 
 const CFG = {
-  full: { maxH: 300, val: (v) => "$" + v.toLocaleString("en-US"), valSize: 23, nameSize: 17, name: (r) => r[0], h1: 58 },
-  share: { maxH: 268, val: (v) => "$" + Math.round(v / 1000) + "K", valSize: 34, nameSize: 22, name: (r) => r[1], h1: 66 },
+  // all 10, two rows, exact dollars
+  full: {
+    rMax: 110,
+    rows: [
+      { idx: [0, 1, 2, 3, 4], base: 400 },
+      { idx: [5, 6, 7, 8, 9], base: 582 },
+    ],
+    gap: 22,
+    val: (v) => "$" + v.toLocaleString("en-US"),
+    name: (r) => r[1],
+    valScale: 0.25,
+    nameScale: 0.17,
+    note: "",
+  },
+  // top 5 only, bigger
+  share: {
+    rMax: 128,
+    rows: [{ idx: [0, 1, 2, 3, 4], base: 552 }],
+    gap: 16,
+    val: (v) => "$" + Math.round(v / 1000) + "K",
+    name: (r) => r[1],
+    valScale: 0.3,
+    nameScale: 0.19,
+    note: "Next: Italy, UK, France, Iceland, Austria",
+  },
 };
 
 async function build(c) {
-  const cols = (
-    await Promise.all(
-      ROWS.map(async (r, i) => {
-        const v = r[3];
-        const h = Math.round((v / ROWS[0][3]) * c.maxH);
-        return `<div class="col${i === 0 ? " first" : ""}${r[2] === "ca" ? " ca" : ""}">
-      <div class="val">${c.val(v)}</div>
-      <div class="stack" style="height:${h}px"><div class="band"></div></div>
-      <div class="base"><span class="rk">${i + 1}</span><img src="${await flag(r[2])}"/></div>
-      <div class="nm">${c.name(r)}</div>
-    </div>`;
-      })
-    )
-  ).join("");
-
-  const body = `
-<div class="wrap">
-  <div class="head">
-    <div class="eyebrow"><span class="v">V</span>Ranked · 2026</div>
-    <h1>Government Debt <em>Per Person</em></h1>
-    <p class="sub">Each resident's share of government debt, in US dollars</p>
-  </div>
-  <div class="floor"></div>
-  <div class="cols">${cols}</div>
-  <div class="foot"><span>Data: IMF World Economic Outlook, Oct 2026 (projections) · per-person: Viszlyn calculation</span><span class="site">viszlyn.io</span></div>
-</div>`;
-
+  const rad = (v) => c.rMax * Math.sqrt(v / MAX); // area-true
+  let bubbles = "";
+  for (const row of c.rows) {
+    const rs = row.idx.map((i) => rad(ROWS[i][3]));
+    const total = rs.reduce((a, r) => a + 2 * r, 0) + c.gap * (rs.length - 1);
+    let x = (1200 - total) / 2;
+    for (const [k, i] of row.idx.entries()) {
+      const r = rs[k];
+      const [name, , code, v] = ROWS[i];
+      const cx = x + r, cy = row.base - r;
+      x += 2 * r + c.gap;
+      const isCa = code === "ca";
+      const fs = Math.max(15, r * c.valScale), ns = Math.max(12, r * c.nameScale), fw = Math.max(26, r * 0.36);
+      bubbles += `
+      <div class="b${isCa ? " ca" : ""}" style="left:${cx - r}px;top:${cy - r}px;width:${2 * r}px;height:${2 * r}px;background:${colour(v)}">
+        <img src="${await flag(code)}" style="width:${fw}px"/>
+        <div class="v" style="font-size:${fs}px">${c.val(v)}</div>
+        <div class="n" style="font-size:${ns}px">${i + 1}. ${c.name(ROWS[i])}</div>
+      </div>`;
+    }
+  }
   const css = `
-.wrap{position:relative;width:1200px;height:630px;overflow:hidden;font-family:Inter,sans-serif;color:#fff;
-  background:radial-gradient(ellipse at 50% -10%,#1F4D3A 0%,#0F2A20 55%,#08140F 100%)}
-.head{position:absolute;left:52px;right:52px;top:26px}
-.eyebrow{display:flex;align-items:center;gap:12px;color:#9BE3B5;font-weight:800;font-size:22px;letter-spacing:2px;text-transform:uppercase}
-.v{display:grid;place-items:center;width:38px;height:38px;border-radius:8px;background:#5FD08A;color:#08140F;font-weight:900;font-size:24px;letter-spacing:0}
-h1{margin:8px 0 0;font-size:${c.h1}px;line-height:1.02;font-weight:900;letter-spacing:-1.4px}
-h1 em{font-style:normal;color:#7CF0A6}
-.sub{margin:8px 0 0;font-size:24px;font-weight:700;color:#CFEFDB}
-.floor{position:absolute;left:0;right:0;bottom:0;height:120px;background:linear-gradient(180deg,#183A2C 0%,#0C1E16 100%);box-shadow:0 -3px 0 #2E6B4F}
-.cols{position:absolute;left:60px;right:60px;bottom:34px;display:flex;justify-content:space-between;align-items:flex-end}
-.col{width:104px;display:flex;flex-direction:column;align-items:center}
-.val{font-size:${c.valSize}px;font-weight:900;margin-bottom:8px;white-space:nowrap;text-shadow:0 2px 6px rgba(0,0,0,.6)}
-.col.first .val{color:#FFE066;font-size:${c.valSize + 5}px}
-.col.ca .val{color:#FF9C9C}
-.stack{position:relative;width:84px;border-radius:3px;
-  background:repeating-linear-gradient(180deg,#CFE8C2 0px,#CFE8C2 4px,#7FAF7A 4px,#7FAF7A 5px,#A9D29A 5px,#A9D29A 9px,#5E8F5C 9px,#5E8F5C 10px);
-  box-shadow:inset -10px 0 0 rgba(0,0,0,.18),inset 0 0 0 2px rgba(255,255,255,.25),0 6px 14px rgba(0,0,0,.5)}
-.band{position:absolute;left:-3px;right:-3px;top:42%;height:18px;background:#E9C46A;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.25)}
-.col.first .stack{box-shadow:inset -10px 0 0 rgba(0,0,0,.18),0 0 0 4px #FFE066,0 6px 14px rgba(0,0,0,.5)}
-.col.ca .stack{box-shadow:inset -10px 0 0 rgba(0,0,0,.18),0 0 0 4px #FF6B6B,0 6px 14px rgba(0,0,0,.5)}
-.base{display:flex;align-items:center;gap:6px;margin-top:12px}
-.rk{font-size:22px;font-weight:900}
-.base img{width:36px;height:27px;border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.4)}
-.nm{margin-top:4px;font-size:${c.nameSize}px;font-weight:800;text-align:center;white-space:nowrap}
-.foot{position:absolute;left:52px;right:52px;bottom:8px;display:flex;justify-content:space-between;font-size:14px;color:rgba(255,255,255,.72)}
-.site{font-weight:800;color:#fff}
-`;
+  .wrap{position:relative;width:1200px;height:630px;background:#F6F1E7;font-family:Inter;color:#1B2433;overflow:hidden}
+  .eyebrow{position:absolute;left:56px;top:34px;font-weight:800;font-size:17px;letter-spacing:.14em;color:#C0392B}
+  h1{position:absolute;left:54px;top:54px;margin:0;font-weight:900;font-size:56px;letter-spacing:-.02em;line-height:1}
+  .sub{position:absolute;left:56px;top:118px;font-weight:600;font-size:19px;color:#5B6472}
+  .key{position:absolute;right:56px;top:40px;width:250px;font-size:14px;font-weight:600;color:#5B6472;text-align:right;line-height:1.35}
+  .key b{color:#1B2433}
+  .b{position:absolute;box-sizing:border-box;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;
+     color:#fff;text-align:center;box-shadow:0 6px 18px rgba(60,30,20,.18),inset 0 -8px 18px rgba(0,0,0,.12)}
+  .b img{border-radius:3px;box-shadow:0 0 0 2px rgba(255,255,255,.85);margin-bottom:4px}
+  .b .v{font-weight:900;letter-spacing:-.02em;line-height:1.05}
+  .b .n{font-weight:700;opacity:.95;margin-top:2px;white-space:nowrap}
+  .b.ca{border:5px solid #1B2433}
+  .note{position:absolute;right:56px;bottom:20px;font-size:14px;font-weight:600;color:#5B6472}
+  .src{position:absolute;left:56px;bottom:20px;font-size:13px;font-weight:600;color:#7A818C}
+  .logo{position:absolute;right:56px;bottom:${c.note ? 42 : 20}px;font-weight:900;font-size:18px;color:#1B2433}`;
+  const body = `<div class="wrap">
+    <div class="eyebrow">RANKED · 2026</div>
+    <h1>Government Debt Per Person</h1>
+    <div class="sub">Each resident's share of government debt, in US dollars</div>
+    <div class="key">Circle <b>area</b> = debt per person.<br/>Dark outline: <b>Canada, No. 5</b></div>
+    ${bubbles}
+    <div class="src">Data: IMF World Economic Outlook, Oct 2026 (projections) · per person: Viszlyn calculation</div>
+    ${c.note ? `<div class="note">${c.note}</div>` : ""}
+    <div class="logo">viszlyn.io</div>
+  </div>`;
   return { css, body };
 }
 
