@@ -29,7 +29,7 @@ export const governmentDebtPerPerson2026: RankingArticle = {
   },
 
   quickAnswer:
-    "Singapore has the most government debt per person in 2026: about $181,566 for every resident, based on the IMF's October 2026 World Economic Outlook. The United States is second at $120,729, followed by Belgium ($71,123), Japan ($70,587) and Canada ($69,481). Italy, the United Kingdom, France, Iceland and Austria complete the top 10. Across the whole world, government debt works out to about $15,031 per person. India ranks 119th of 187 economies at $2,285 per person. All figures are in US dollars.",
+    "Singapore has the most government debt per person in 2026: its projected gross government debt works out to about $181,566 per resident, based on the IMF's October 2026 World Economic Outlook. The United States is second at $120,729, followed by Belgium ($71,123), Japan ($70,587) and Canada ($69,481). Italy, the United Kingdom, France, Iceland and Austria complete the top 10. Across the whole world, government debt works out to about $15,031 per person. India ranks 119th of 187 economies at $2,285 per person. All figures are in US dollars.",
   introParagraph:
     "This ranking divides each economy's general government gross debt by its population. The IMF publishes debt as a share of GDP, GDP in US dollars and population, all as 2026 projections in its October 2026 World Economic Outlook. Viszlyn multiplied the debt ratio by GDP and divided by population. General government includes central, state or provincial, and local governments. This is gross debt, so it does not subtract the financial assets that governments hold. Rich countries tend to rank high, because a debt ratio applied to a large GDP per person gives a large figure per person. The ranking covers all 187 economies with all three IMF figures for 2026.",
   calloutBox: {
@@ -39,7 +39,7 @@ export const governmentDebtPerPerson2026: RankingArticle = {
   extraCallouts: [
     {
       label: "Why Singapore is No. 1",
-      body: "Singapore's gross debt is 166.4% of GDP, but most of it is not borrowed to fund spending. Singapore's Ministry of Finance says most government borrowing is for non-spending purposes, such as bonds issued to the Central Provident Fund, the national pension scheme. It says the proceeds are invested and that the government's financial assets are well in excess of its debt. Because this ranking uses gross debt, it counts those borrowings but not the assets behind them.",
+      body: "Singapore's gross government debt is projected at 166.4% of GDP in 2026. Its Ministry of Finance says the majority of government borrowing is for non-spending purposes, including securities issued to the Central Provident Fund, the national pension scheme. Proceeds from these borrowings are invested rather than used for government spending. The Ministry says the government's financial assets are well in excess of its debt. This ranking uses gross debt, so it counts the liabilities without subtracting those assets.",
     },
   ],
 
@@ -176,7 +176,7 @@ export const governmentDebtPerPerson2026: RankingArticle = {
       category: "Asia",
       origin: "Debt: 166.4% of GDP · Population: 6.1 million",
       blurb: "Singapore's gross government debt is projected at 166.4% of GDP in 2026, about $181,566 per person, roughly 1.5 times the US figure.",
-      standoutFact: "Singapore's Ministry of Finance says most of this borrowing is invested rather than spent, and that the government's financial assets are well in excess of its debt.",
+      standoutFact: "Singapore's Ministry of Finance says the majority of government borrowing is for non-spending purposes, and that the government's financial assets are well in excess of its debt.",
       sourceTag: SRC,
       wikipediaUrl: "https://en.wikipedia.org/wiki/Economy_of_Singapore",
       image: { src: `${IMG}/singapore.webp`, width: 1200, height: 675, alt: "Singapore's Central Business District skyline with Esplanade Bridge in the evening", author: "Basile Morin", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Skyline_of_the_Central_Business_District_of_Singapore_with_Esplanade_Bridge_in_the_evening.jpg", caption: "Singapore's Central Business District." },
@@ -197,12 +197,13 @@ export const governmentDebtPerPerson2026: RankingArticle = {
     sources:
       "International Monetary Fund, World Economic Outlook (October 2026), via the IMF DataMapper: general government gross debt (% of GDP), GDP in current US dollars and population, all 2026. Singapore's borrowing purposes: Singapore Ministry of Finance.",
     methodology:
-      "Debt per person (US$) = general government gross debt (% of GDP) ÷ 100 × GDP (current US$) ÷ population. This is a Viszlyn calculation; the IMF does not publish debt per person. All three inputs are IMF projections for 2026 from the October 2026 World Economic Outlook, and the debt ratio is published to one decimal place, so per-person figures are approximate. General government covers central, state/provincial and local government. Gross debt does not subtract financial assets. Population is total population, including children. The ranking covers 187 economies with all three figures; Afghanistan, Ecuador, Eritrea, Lebanon, Senegal, Somalia, Syria, Venezuela, West Bank and Gaza, and Yemen are excluded because at least one 2026 figure is missing. The world figure uses the IMF's world aggregates (94.6% of GDP, GDP of $128,003.776 billion, population of 8,055.955 million). The IMF lists Taiwan as \"Taiwan Province of China\"; economies are named as in the IMF data.",
+      "Debt per person (US$) = general government gross debt (% of GDP) ÷ 100 × GDP (US$ billions) ÷ population (millions) × 1,000. This is a Viszlyn calculation; the IMF does not publish debt per person. All three inputs are IMF projections for 2026 from the October 2026 World Economic Outlook, and the debt ratio is published to one decimal place, so per-person figures are approximate. General government covers central, state/provincial and local government. For cross-country comparability, the IMF adjusts the gross debt reported for Canada and the United States (as well as Australia and Hong Kong SAR) to exclude unfunded pension liabilities of government employees' defined-benefit pension plans. The IMF reports fiscal data for some economies, including Singapore and India, on a fiscal-year basis; the 2026 labels follow the IMF's reporting conventions. Gross debt does not subtract financial assets. Population is total population, including children. The ranking covers 187 economies with all three figures; Afghanistan, Ecuador, Eritrea, Lebanon, Senegal, Somalia, Syria, Venezuela, West Bank and Gaza, and Yemen are excluded because at least one 2026 figure is missing. The world figure uses the IMF's world aggregates (94.6% of GDP, GDP of $128,003.776 billion, population of 8,055.955 million). The IMF lists Taiwan as \"Taiwan Province of China\"; economies are named as in the IMF data.",
     sourceLinks: [
       { label: "IMF World Economic Outlook, October 2026 (primary source)", href: "https://www.imf.org/en/publications/weo/issues/2026/10/13/world-economic-outlook-october-2026" },
       { label: "IMF DataMapper: General government gross debt, % of GDP", href: "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO" },
       { label: "IMF DataMapper: GDP, current prices (US$ billions)", href: "https://www.imf.org/external/datamapper/NGDPD@WEO" },
       { label: "IMF DataMapper: Population (millions)", href: "https://www.imf.org/external/datamapper/LP@WEO" },
+      { label: "IMF Fiscal Monitor (April 2026), Methodological and Statistical Appendix", href: "https://www.imf.org/-/media/files/publications/fiscal-monitor/2026/april/english/msa.pdf" },
       { label: "Singapore Ministry of Finance: Our assets and liabilities", href: "https://www.mof.gov.sg/policies/reserves/our-assets-and-liabilities/" },
     ],
   },
@@ -211,7 +212,7 @@ export const governmentDebtPerPerson2026: RankingArticle = {
     {
       question: "Which country has the most government debt per person?",
       answer:
-        "Singapore, at about $181,566 per person in 2026, based on IMF figures. The United States is second at $120,729. Singapore's government says most of its borrowing is invested rather than spent, and its assets exceed its debt, so its gross debt overstates its burden.",
+        "Singapore, at about $181,566 per person in 2026, based on IMF figures. The United States is second at $120,729. Singapore's government says the majority of its borrowing is for non-spending purposes and that its financial assets exceed its debt. Gross debt alone therefore does not show Singapore's net asset position.",
     },
     {
       question: "How much government debt per person does Canada have?",
@@ -224,9 +225,9 @@ export const governmentDebtPerPerson2026: RankingArticle = {
         "About $2,285 per person in 2026, which ranks India 119th of 187 economies. India's general government debt is projected at 83.1% of GDP, but its GDP per person is much lower than in the countries at the top.",
     },
     {
-      question: "How much debt does each American owe?",
+      question: "What is US government debt per person?",
       answer:
-        "US general government debt works out to about $120,729 per person in 2026, using the IMF's figure of 126.8% of GDP. This includes federal, state and local government debt, so it differs from per-person figures based on federal debt alone.",
+        "US general government debt works out to about $120,729 per person in 2026, using the IMF's projection of 126.8% of GDP. This is the country's total general government gross debt divided by its population, not an amount personally owed by each American. It includes federal, state and local government debt.",
     },
     {
       question: "Why are poorer countries with high debt ratios not at the top?",
