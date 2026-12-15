@@ -28,10 +28,10 @@ export const canadaNonMortgageDebtByProvince2026: RankingArticle = {
   quickAnswer:
     "Newfoundland and Labrador has the highest average non-mortgage debt in Canada: $26,266 per consumer in the third quarter of 2026, according to Equifax Canada. Alberta ($25,584) and Prince Edward Island ($25,565) are close behind. Ontario is seventh at $23,869, slightly above the Canadian average of $23,282. Manitoba has the lowest, at $19,403. Average non-mortgage debt rose in every province from a year earlier, fastest in Quebec (up 4.42%).",
   introParagraph:
-    "This ranking uses Equifax Canada's Q3 2026 Market Pulse report on consumer credit, released on November 24, 2026. The figures are average debt per consumer excluding mortgages, in Canadian dollars, as measured by Equifax from its credit data. Equifax publishes the 10 provinces but not the territories. The report notes that it reflects revised average debt figures, so these numbers should not be compared directly with averages from earlier Equifax releases. Alongside the averages, Equifax reports how much each province's average changed from Q3 2025 and the share of balances that are 90 days or more past due.",
+    "This ranking uses Equifax Canada's Q3 2026 Market Pulse report on consumer credit, released on November 24, 2026. The figures are average debt per consumer excluding mortgages, in Canadian dollars, as measured by Equifax from its credit data. Equifax publishes the 10 provinces but not the territories. Equifax notes that the data reflect revised average debt figures, so readers should keep that revision in mind when comparing them with figures from earlier releases. Alongside the averages, Equifax reports how much each province's average changed from Q3 2025 and the share of balances that are 90 days or more past due.",
   calloutBox: {
-    label: "Ontario is the only province where late payments rose",
-    body: "Ontario was the only province where the 90+ day non-mortgage delinquency rate, measured by outstanding balances, went up from a year earlier, rising 2.66% to 1.87%. Every other province improved on that measure. Alberta has the highest rate, 2.40%, and Quebec the lowest, 1.09%. Nationally, the balance-based rate eased to 1.71%, but the rate measured by number of accounts rose 3.04% to 1.83%, which Equifax says suggests a greater proportion of accounts are falling behind.",
+    label: "Ontario is the only province where balance-based delinquency rose",
+    body: "Ontario was the only province where the balance-based 90+ day non-mortgage delinquency rate increased year over year: it rose 2.66% to 1.87%. The rate fell in every other province. Alberta has the highest rate, 2.40%, and Quebec the lowest, 1.09%. Nationally, the balance-based rate eased to 1.71%, but the rate measured by number of accounts rose 3.04% to 1.83%, which Equifax says suggests a greater proportion of accounts are falling behind.",
   },
   extraCallouts: [
     {
@@ -216,7 +216,7 @@ export const canadaNonMortgageDebtByProvince2026: RankingArticle = {
       "Provinces are ranked by Equifax's average debt per consumer excluding mortgages in Q3 2026, in Canadian dollars, exactly as published. Equifax labels two provinces \"Newfoundland\" and \"PEI\"; they are named in full here. Changes are Equifax's year-over-year figures (Q3 2026 vs Q3 2025). Delinquency rates are Equifax's 90+ day rates measured by outstanding dollar balances unless stated otherwise. Equifax notes that the data reflect revised average debt figures. The territories are not published. Differences between figures (for example, the gap to the Canadian average) are Viszlyn calculations.",
     sourceLinks: [
       { label: "Equifax Canada: Q3 2026 Market Pulse news release (primary source)", href: EQ_URL },
-      { label: "Equifax Canada: Q3 2026 Market Pulse Quarterly Consumer Credit Trends report", href: "https://www.equifax.ca/resource/-/asset/report/q3-2026-equifax-canada-market-pulse-quarterly-consumer-credit-trends/" },
+      { label: "Equifax Canada: Q3 2026 Market Pulse Quarterly Consumer Credit Trends — report resource page", href: "https://www.equifax.ca/resource/-/asset/report/q3-2026-equifax-canada-market-pulse-quarterly-consumer-credit-trends/" },
     ],
   },
 
