@@ -23,6 +23,11 @@ export const indianStatesHighestDebt202526: RankingArticle = {
   lastUpdated: "December 15, 2026",
   dataPeriod: "As at end-March 2026, 2025-26 Budget Estimates (RBI, released January 23, 2026)",
 
+  heroImage: {
+    src: "/heroes/indian-states-highest-debt-2025-26.webp",
+    ogSrc: "/heroes/indian-states-highest-debt-2025-26-og.png",
+    alt: "Ring charts showing outstanding liabilities as a share of GSDP at end-March 2026 for the 10 most indebted Indian states: Arunachal Pradesh 59.8%, Nagaland 47.0%, Punjab 46.4%, Himachal Pradesh 42.8%, Manipur 39.2%, Meghalaya 39.1%, West Bengal 38.9%, Sikkim 38.6%, Bihar 36.8% and Rajasthan 35.9%. Source: Reserve Bank of India, 2025-26 budget estimates.",
+  },
   quickAnswer:
     "Arunachal Pradesh has the highest debt of any Indian state relative to its economy: outstanding liabilities of 59.8% of its gross state domestic product (GSDP) at end-March 2026, according to the Reserve Bank of India. Nagaland (47.0%) and Punjab (46.4%) follow, then Himachal Pradesh, Manipur, Meghalaya, West Bengal, Sikkim, Bihar and Rajasthan. Measured in rupees, Tamil Nadu owes the most, ₹10,42,858.2 crore. All figures are budget estimates for 2025-26.",
   introParagraph:
