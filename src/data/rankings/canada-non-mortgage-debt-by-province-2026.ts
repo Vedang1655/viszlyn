@@ -25,6 +25,11 @@ export const canadaNonMortgageDebtByProvince2026: RankingArticle = {
   lastUpdated: "December 15, 2026",
   dataPeriod: "Q3 2026 (Equifax Canada, released November 24, 2026)",
 
+  heroImage: {
+    src: "/heroes/canada-non-mortgage-debt-by-province-2026.webp",
+    ogSrc: "/heroes/canada-non-mortgage-debt-by-province-2026-og.png",
+    alt: "Map of Canada with each province shaded by average non-mortgage debt per consumer in Q3 2026: Newfoundland and Labrador $26,266, Alberta $25,584, Prince Edward Island $25,565, Saskatchewan $24,490, New Brunswick $24,140, British Columbia $24,019, Ontario $23,869, Nova Scotia $22,971, Quebec $20,579 and Manitoba $19,403; Canada average $23,282. Territories: no data. Source: Equifax Canada Market Pulse, Q3 2026.",
+  },
   quickAnswer:
     "Newfoundland and Labrador has the highest average non-mortgage debt in Canada: $26,266 per consumer in the third quarter of 2026, according to Equifax Canada. Alberta ($25,584) and Prince Edward Island ($25,565) are close behind. Ontario is seventh at $23,869, slightly above the Canadian average of $23,282. Manitoba has the lowest, at $19,403. Average non-mortgage debt rose in every province from a year earlier, fastest in Quebec (up 4.42%).",
   introParagraph:
