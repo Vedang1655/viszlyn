@@ -14,8 +14,8 @@ const DEBT = {
   "Newfoundland and Labrador": 26266, Alberta: 25584, "Prince Edward Island": 25565, Saskatchewan: 24490,
   "New Brunswick": 24140, "British Columbia": 24019, Ontario: 23869, "Nova Scotia": 22971, Quebec: 20579, Manitoba: 19403,
 };
-const SHORT = { "Newfoundland and Labrador": "N.L.", "Prince Edward Island": "P.E.I.", "New Brunswick": "N.B.", "Nova Scotia": "N.S.",
-  "British Columbia": "B.C.", Alberta: "Alta.", Saskatchewan: "Sask.", Manitoba: "Man.", Ontario: "Ont.", Quebec: "Que." };
+const SHORT = { "Newfoundland and Labrador": "NL", "Prince Edward Island": "PE", "New Brunswick": "NB", "Nova Scotia": "NS",
+  "British Columbia": "BC", Alberta: "AB", Saskatchewan: "SK", Manitoba: "MB", Ontario: "ON", Quebec: "QC" };
 const LO = 19403, HI = 26266;
 const fill = (v) => {
   const t = (v - LO) / (HI - LO);
@@ -87,7 +87,7 @@ function build() {
     <div class="eyebrow">CANADA · Q3 2026</div>
     <h1>Non-Mortgage Debt by Province</h1>
     <div class="sub">Average debt per consumer, excluding mortgages (C$)</div>
-    <div class="card" style="top:262px"><div class="k">Highest · N.L.</div><div class="v">${money(26266)}</div></div>
+    <div class="card" style="top:262px"><div class="k">Highest · NL</div><div class="v">${money(26266)}</div></div>
     <div class="card" style="top:352px"><div class="k">Canada average</div><div class="v">${money(23282)}</div></div>
     <div class="card" style="top:442px"><div class="k">Lowest · Manitoba</div><div class="v">${money(19403)}</div></div>
     <div class="leg"><div class="bar"></div><div class="t"><span>${money(LO)}</span><span>${money(HI)}</span></div></div>
