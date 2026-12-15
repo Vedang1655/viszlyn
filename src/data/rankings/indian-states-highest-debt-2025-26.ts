@@ -29,7 +29,7 @@ export const indianStatesHighestDebt202526: RankingArticle = {
     "This ranking uses the Reserve Bank of India's State Finances: A Study of Budgets of 2025-26, released on January 23, 2026, the latest edition available. It ranks states by total outstanding liabilities as a share of GSDP at the end of March 2026. These are budget estimates, meaning what states planned in their 2025-26 budgets, not audited results. Outstanding liabilities are broader than market borrowing: they also include loans from the Centre, provident funds, reserve funds and deposits. The RBI covers all 28 states plus the union territories of Jammu and Kashmir, Delhi and Puducherry. The next edition, covering 2026-27 budgets, is not yet published.",
   calloutBox: {
     label: "A note on Jammu and Kashmir",
-    body: "The RBI's tables include only the portion of Jammu and Kashmir's liabilities apportioned to the union territory, which puts it at 33.7% of GSDP (13th). In a footnote, the RBI says that including the un-apportioned portion of the union territory of Ladakh, J&K's liabilities were 51.0% of GSDP at end-March 2026. On that basis it would rank second, behind Arunachal Pradesh. This article follows the RBI's main tables.",
+    body: "The RBI's tables include only the portion of Jammu and Kashmir's liabilities apportioned to the union territory, which puts it at 33.7% of GSDP, the 13th-highest ratio among the 31 states and union territories. In a footnote, the RBI says that including the un-apportioned portion of the union territory of Ladakh, J&K's liabilities were 51.0% of GSDP at end-March 2026. On that basis it would rank second, behind Arunachal Pradesh. This article follows the RBI's main tables.",
   },
   extraCallouts: [
     {
@@ -212,7 +212,7 @@ export const indianStatesHighestDebt202526: RankingArticle = {
     sources:
       "Reserve Bank of India, State Finances: A Study of Budgets of 2025-26 (released January 23, 2026): Statement 20, Total Outstanding Liabilities as per cent of GSDP; Statement 19, Total Outstanding Liabilities of State Governments (₹ crore).",
     methodology:
-      "States are ranked by total outstanding liabilities as a share of GSDP at end-March 2026, exactly as published by the RBI (2025-26 budget estimates, one decimal place). There are no ties in the top 10. Outstanding liabilities include internal debt, loans and advances from the Centre, provident funds, reserve funds, deposits and advances, and the contingency fund; guarantees are not included. The RBI uses GSDP at current prices from NSO data, supplemented by state budget documents, and estimates GSDP where it is not available. Jammu and Kashmir's figures cover only its apportioned liabilities (see note above). The all-states ratio is a share of India's GDP, not of GSDP. Percentage-point gaps and comparisons between totals are Viszlyn calculations. The 2026-27 edition of the report had not been published at the time of writing.",
+      "States are ranked by total outstanding liabilities as a share of GSDP at end-March 2026, exactly as published by the RBI (2025-26 budget estimates, one decimal place). There are no ties in the top 10. Outstanding liabilities include internal debt, loans and advances from the Centre, and public-account liabilities such as state provident funds, insurance and pension funds, trusts and endowments, reserve funds, and deposits and advances. They also include the contingency fund. Outstanding guarantees are contingent liabilities and are not included in this debt measure. The RBI uses GSDP at current prices from NSO data, supplemented by state budget documents, and estimates GSDP where it is not available. Jammu and Kashmir's figures cover only its apportioned liabilities (see note above). The all-states ratio is a share of India's GDP, not of GSDP. Percentage-point gaps and comparisons between totals are Viszlyn calculations. The 2026-27 edition of the report had not been published at the time of writing.",
     sourceLinks: [
       { label: "RBI: Statement 20, Total Outstanding Liabilities as per cent of GSDP (primary source)", href: "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23729" },
       { label: "RBI: Statement 19, Total Outstanding Liabilities of State Governments", href: "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23728" },
@@ -227,12 +227,12 @@ export const indianStatesHighestDebt202526: RankingArticle = {
         "Relative to the size of its economy, Arunachal Pradesh: its outstanding liabilities are budgeted at 59.8% of GSDP at end-March 2026, according to the RBI. In total rupees, Tamil Nadu has the most debt, ₹10,42,858.2 crore.",
     },
     {
-      question: "Which state has the lowest debt in India?",
+      question: "Which Indian state has the lowest debt-to-GSDP ratio?",
       answer:
         "Among states, Gujarat has the lowest debt ratio, 17.9% of GSDP, followed by Maharashtra at 19.0%. Delhi, a union territory with a legislature, is lower still at 1.5%.",
     },
     {
-      question: "How much debt do all Indian states have together?",
+      question: "How much debt do India's states and union territories have together?",
       answer:
         "Total outstanding liabilities of all states and union territories are budgeted at ₹1,04,27,920.8 crore at end-March 2026, which the RBI puts at 29.2% of India's GDP.",
     },
