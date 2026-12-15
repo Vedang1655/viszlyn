@@ -70,6 +70,8 @@ import { nobelPrizesByCountry2026 } from "./nobel-prizes-by-country-2026";
 import { goldProductionByCountry2026 } from "./gold-production-by-country-2026";
 import { silverProductionByCountry2026 } from "./silver-production-by-country-2026";
 import { highestGrossingMovies2026 } from "./highest-grossing-movies-2026";
+import { canadaNonMortgageDebtByProvince2026 } from "./canada-non-mortgage-debt-by-province-2026";
+import { indianStatesHighestDebt202526 } from "./indian-states-highest-debt-2025-26";
 import { RankingArticle } from "./types";
 import { highestMinimumWageByCountry2026 } from "./highest-minimum-wage-by-country-2026";
 import { bigMacIndexMostExpensiveCountries2026 } from "./big-mac-index-most-expensive-countries-2026";
@@ -90,6 +92,8 @@ import { richestCountriesGdpPerCapita2026 } from "./richest-countries-gdp-per-ca
 import { highestRentBurdenCountries2026 } from "./highest-rent-burden-countries-2026";
 
 export const ALL_RANKING_ARTICLES: RankingArticle[] = [
+  canadaNonMortgageDebtByProvince2026,
+  indianStatesHighestDebt202526,
   highestGrossingMovies2026,
   silverProductionByCountry2026,
   goldProductionByCountry2026,
