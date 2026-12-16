@@ -1,0 +1,11 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/category/space", "destination": "/category/world", "permanent": true },
+    { "source": "/category/travel", "destination": "/category/world", "permanent": true }
+  ],
+  "headers": [
+    { "source": "/(.*)/(opengraph-image|twitter-image)", "headers": [{ "key": "Content-Type", "value": "image/png" }] },
+    { "source": "/opengraph-image", "headers": [{ "key": "Content-Type", "value": "image/png" }] }
+  ]
+}
