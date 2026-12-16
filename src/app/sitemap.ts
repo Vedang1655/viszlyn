@@ -8,6 +8,7 @@ function safeDate(value: string): Date | undefined {
   return Number.isNaN(parsed.getTime()) ? undefined : parsed;
 }
 
+export const dynamic = "force-static";
 export default function sitemap(): MetadataRoute.Sitemap {
   const articleDates = ALL_RANKING_ARTICLES.map((a) =>
     safeDate(a.lastUpdated)

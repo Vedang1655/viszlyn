@@ -33,6 +33,8 @@ type PageProps = {
   params: Promise<{ slug: string }>;
 };
 
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return Object.keys(CATEGORY_LABELS).map((slug) => ({ slug }));
 }
