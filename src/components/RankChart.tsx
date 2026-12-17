@@ -14,15 +14,18 @@ export function RankChart({
   items,
   comparisonLabel,
   currentLabel = "Ranking",
+  linkBase = "",
 }: {
   items: RankListItem[];
   comparisonLabel?: string;
   currentLabel?: string;
+  /** article URL to prefix row links with when the chart is shown off the article page */
+  linkBase?: string;
 }) {
   const [tab, setTab] = useState<"ranking" | "movers">("ranking");
   const hasComparison = !!comparisonLabel && items.some((i) => i.prevRank !== undefined);
 
-  if (!hasComparison) return <RankList items={items} linkable />;
+  if (!hasComparison) return <RankList items={items} linkable linkBase={linkBase} />;
 
   const movers = items
     .filter((i) => i.prevRank !== undefined && i.prevRank !== i.rank)
@@ -60,7 +63,7 @@ export function RankChart({
       </div>
 
       <div role="tabpanel" hidden={tab !== "ranking"}>
-        <RankList items={items} linkable comparisonLabel={comparisonLabel} />
+        <RankList items={items} linkable comparisonLabel={comparisonLabel} linkBase={linkBase} />
       </div>
 
       <div role="tabpanel" hidden={tab !== "movers"}>
@@ -70,7 +73,7 @@ export function RankChart({
           movers.map((item) => (
             <Link
               key={item.rank + item.name}
-              href={`#${slugify(item.name)}`}
+              href={`${linkBase}#${slugify(item.name)}`}
               className="block border-b border-stone-light/60 last:border-0 hover:bg-ink/[0.02] -mx-2 px-2 rounded transition-colors"
               aria-label={`Jump to details for ${item.name}`}
             >
