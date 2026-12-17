@@ -3,7 +3,8 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { FeaturedStory } from "@/components/FeaturedStory";
 import { TrendingCategories } from "@/components/TrendingCategories";
-import { LatestRankings } from "@/components/LatestRankings";
+import { ArticleGrid } from "@/components/ArticleGrid";
+import { CategoryLinks } from "@/components/AllRankingsView";
 import { ALL_RANKING_ARTICLES } from "@/data/rankings";
 
 // Newest published article by its publishedDate; ties keep the order of
@@ -20,12 +21,15 @@ function newestArticle() {
 
 export default function Home() {
   const featured = newestArticle();
-  const latestRankings = ALL_RANKING_ARTICLES.filter(
-    (article) => article.slug !== featured.slug
-  ).map((article) => ({
-    title: article.title,
-    href: `/rankings/${article.slug}`,
-  }));
+  const LATEST_COUNT = 12;
+  const latestRankings = ALL_RANKING_ARTICLES.filter((article) => article.slug !== featured.slug)
+    .slice(0, LATEST_COUNT)
+    .map((article) => ({
+      title: article.title,
+      href: `/rankings/${article.slug}`,
+      eyebrow: article.eyebrow,
+      dek: article.dek,
+    }));
 
   return (
     <>
@@ -64,7 +68,19 @@ export default function Home() {
           comparisonLabel={featured.comparisonLabel}
         />
         <TrendingCategories />
-        <LatestRankings rankings={latestRankings} />
+        <div className="border-t border-stone-light">
+          <ArticleGrid heading="Latest Rankings" items={latestRankings} />
+        </div>
+        <section className="max-w-6xl mx-auto px-5 md:px-8 pt-2 pb-14">
+          <Link
+            href="/rankings"
+            className="inline-block font-body text-base font-semibold text-white bg-signal rounded-lg px-6 py-3 hover:opacity-90"
+          >
+            View all {ALL_RANKING_ARTICLES.length} rankings →
+          </Link>
+          <p className="font-body text-sm text-stone mt-6 mb-1">Or browse by category:</p>
+          <CategoryLinks />
+        </section>
       </main>
       <SiteFooter />
     </>

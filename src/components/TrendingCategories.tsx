@@ -1,37 +1,21 @@
-import Link from "next/link";
+import { ArticleGrid } from "@/components/ArticleGrid";
+import { ALL_RANKING_ARTICLES } from "@/data/rankings";
 
-// Evergreen rankings that already earn search impressions, linked from the homepage.
-const CATEGORIES = [
-  { label: "Highest-Earning Creators", href: "/rankings/highest-earning-creators-2026", tag: "MONEY" },
-  { label: "Most Valuable AI Companies", href: "/rankings/most-valuable-ai-companies-2026", tag: "TECH" },
-  { label: "India's Highest-Paid CEOs", href: "/rankings/india-highest-paid-ceos-2026", tag: "MONEY" },
-  { label: "Largest Economies in the World", href: "/rankings/largest-economies-world-2026", tag: "WORLD" },
-  { label: "Fastest-Growing Economies", href: "/rankings/fastest-growing-economies-2026", tag: "WORLD" },
-  { label: "Most Valuable Companies", href: "/rankings/worlds-most-valuable-companies-2026", tag: "MONEY" },
+// Most-read rankings, picked by hand from Vercel Web Analytics (visitors, last 30 days).
+// The site is static, so refresh this list about once a month.
+// Last refreshed: December 17, 2026 (Nov 17 – Dec 17).
+const MOST_READ = [
+  "most-expensive-homes-for-sale-2026",
+  "biggest-entertainment-launches-2026",
+  "best-selling-video-games-2026",
+  "largest-economies-world-2026",
+  "canada-largest-cities-2026",
+  "biggest-car-producing-countries-2026",
 ];
 
 export function TrendingCategories() {
-  return (
-    <section className="max-w-6xl mx-auto px-5 md:px-8 py-10">
-      <h2 className="font-display font-semibold text-sm tracking-widest text-stone uppercase mb-5">
-        Popular Rankings
-      </h2>
-      <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-        {CATEGORIES.map((cat) => (
-          <Link
-            key={cat.href}
-            href={cat.href}
-            className="group border border-stone-light rounded-lg p-6 hover:border-ink transition-colors"
-          >
-            <span className="font-data text-xs text-stone tracking-wide">
-              {cat.tag}
-            </span>
-            <p className="font-display font-semibold text-lg text-ink mt-2 group-hover:text-signal transition-colors">
-              {cat.label}
-            </p>
-          </Link>
-        ))}
-      </div>
-    </section>
-  );
+  const items = MOST_READ.map((slug) => ALL_RANKING_ARTICLES.find((a) => a.slug === slug))
+    .filter((a) => a !== undefined)
+    .map((a) => ({ title: a.title, href: `/rankings/${a.slug}`, eyebrow: a.eyebrow }));
+  return <ArticleGrid heading="Most Read" items={items} cols={3} showDek={false} />;
 }
