@@ -6,6 +6,11 @@ const BLI = "https://www.oecd.org/en/data/tools/well-being-data-monitor/better-l
 
 export const bestWorkLifeBalanceCountriesOecd: RankingArticle = {
   slug: "best-work-life-balance-countries-oecd",
+  heroImage: {
+    src: "/heroes/best-work-life-balance-countries-oecd.webp",
+    ogSrc: "/heroes/best-work-life-balance-countries-oecd-og.png",
+    alt: "A setting sun with ten rays, one per country, each as long as its OECD work-life balance score: Norway 8.39, Denmark 8.10, Iceland 7.81, France 7.67, the Netherlands 7.33, Austria 7.19, Germany 7.13, Sweden 6.80, Switzerland 6.78 and Belgium 6.67. A dashed arc marks Canada at 5.40, No. 19, right at the OECD average of 5.39.",
+  },
 
   metaTitle: "Countries With the Best Work-Life Balance: OECD Ranking | Viszlyn",
   metaDescription:
