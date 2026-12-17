@@ -33,10 +33,10 @@ export const highestFutureRetirementAge2026: RankingArticle = {
   quickAnswer:
     "Denmark will have the highest retirement age in the OECD: someone who starts working there at 22 in 2024 faces a normal retirement age of 74 under current law, because Denmark links its pension age to life expectancy. Estonia follows at 71, then Italy, the Netherlands and Sweden at 70. Canada's normal retirement age stays at 65, below the OECD average of 66.4 years for men.",
   introParagraph:
-    "Retirement ages are going up across much of the developed world. The OECD's Pensions at a Glance 2025 report calculates the \"normal retirement age\" (the age at which a full-career worker can draw a full pension with no penalty) for someone who enters the labour market at 22 in 2024, applying each country's current legislation. Those workers would retire around the late 2060s. This ranking uses that future age for men; in 32 of the 38 OECD countries, the age is the same for women.",
+    "Retirement ages are going up across much of the developed world. The OECD's Pensions at a Glance 2025 report calculates the \"normal retirement age\" for someone who enters the labour market at 22 in 2024 and completes an uninterrupted full career. It is the age at which that person can receive all mandatory pension components without a reduction, applying each country's legislation as of September 2025. Those workers would retire around the late 2060s. This ranking uses that future age for men; in 32 of the 38 OECD countries, the age is the same for women.",
   calloutBox: {
     label: "Where Canada ranks",
-    body: "Canada's normal retirement age is 65 for both men and women, today and for people starting work now. That puts Canada in a 16-way tie at No. 20 of 38 OECD countries, below the future OECD average of 66.4 years for men and 65.9 for women. Canada is one of the countries with no legislated increase. The OECD also finds that Canada has the largest penalty for taking a pension early: 7.2% for each year before the normal age, against an OECD average of 4.4%.",
+    body: "In the OECD's comparison for people retiring in 2024, Canada's normal retirement age is 65 for both men and women. The OECD also projects no legislated increase for people entering the labour market in 2024. That puts Canada in a 16-way tie at No. 20 of 38 OECD countries, below the future OECD average of 66.4 years for men and 65.9 for women. The OECD also finds that Canada has the largest penalty for taking a pension early: 7.2% for each year before the normal age, against an OECD average of 4.4%.",
   },
   extraCallouts: [
     {
@@ -176,7 +176,7 @@ export const highestFutureRetirementAge2026: RankingArticle = {
       earnings: "74 years",
       category: "Europe",
       origin: "Men and women: 74",
-      blurb: "Denmark's normal retirement age is 67 today. For someone who starts work at 22 in 2024 it rises to 74, the highest in the OECD, because Denmark passes all gains in life expectancy into its retirement age.",
+      blurb: "Denmark's normal retirement age for people retiring in 2024 is 67. For someone entering the labour market at 22 in 2024, the OECD projects an age of 74, the highest in the OECD, assuming Denmark continues to pass all gains in life expectancy into its retirement age.",
       standoutFact: "74 is a projection: Danish law currently sets the retirement age at 70 from 2040, and there is debate about softening the link after that, the OECD notes.",
       sourceTag: SRC,
       image: { src: `${IMG}/denmark.webp`, width: 1200, height: 666, alt: "Colourful houses and boats along Nyhavn in Copenhagen", author: "Jakub Hałun", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Nyhavn,_Copenhagen,_20220618_1725_7350.jpg" },
@@ -187,7 +187,7 @@ export const highestFutureRetirementAge2026: RankingArticle = {
     stat: "74",
     label: "Denmark's future normal retirement age, the highest in the OECD",
     comparisonStat: "65",
-    comparisonLabel: "Canada's normal retirement age, today and for people starting work now",
+    comparisonLabel: "Canada's normal retirement age for people retiring in 2024 and for those entering work in 2024",
     note: "The countries at the top all link their pension age to life expectancy, so their future ages are projections that assume current law is applied. At the bottom, Colombia, Luxembourg and Slovenia stay at 62 for men. Six countries still have a lower age for women on this measure: Colombia, Poland, Hungary, Costa Rica, Türkiye and Israel.",
   },
 
