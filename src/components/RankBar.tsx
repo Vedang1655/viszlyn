@@ -173,15 +173,17 @@ type RankBarProps = {
   countries?: CountryFlag[];
   prevRank?: number;
   comparisonLabel?: string;
+  /** page to link to before the #anchor (e.g. the article URL on the homepage); default: this page */
+  linkBase?: string;
 };
 
-export function RankBar({ linkTo, name, ...rest }: RankBarProps) {
+export function RankBar({ linkTo, linkBase = "", name, ...rest }: RankBarProps) {
   const content = <SlimRow name={name} {...rest} />;
 
   if (linkTo) {
     return (
       <Link
-        href={`#${linkTo}`}
+        href={`${linkBase}#${linkTo}`}
         className="block border-b border-stone-light/60 last:border-0 hover:bg-ink/[0.02] -mx-2 px-2 rounded transition-colors cursor-pointer"
         aria-label={`Jump to details for ${name}`}
       >
@@ -208,11 +210,13 @@ export function RankList({
   items,
   linkable = false,
   comparisonLabel,
+  linkBase,
 }: {
   items: RankListItem[];
   /** when true, each row links to a #slug anchor matching the item's name */
   linkable?: boolean;
   comparisonLabel?: string;
+  linkBase?: string;
 }) {
   const max = Math.max(...items.map((i) => i.raw));
 
@@ -231,6 +235,7 @@ export function RankList({
           countries={item.countries}
           prevRank={item.prevRank}
           comparisonLabel={comparisonLabel}
+          linkBase={linkBase}
         />
       ))}
     </div>
