@@ -1,4 +1,5 @@
 import { streamflationCanadaStreamingPrices2026 } from "./streamflation-canada-streaming-prices-2026";
+import { bestWorkLifeBalanceCountriesOecd } from "./best-work-life-balance-countries-oecd";
 import { biggestEntertainmentLaunches2026 } from "./biggest-entertainment-launches-2026";
 import { highestMountainsWorld2026 } from "./highest-mountains-world-2026";
 import { countriesBiggestSpaceBudgets2026 } from "./countries-biggest-space-budgets-2026";
@@ -73,7 +74,6 @@ import { highestGrossingMovies2026 } from "./highest-grossing-movies-2026";
 import { canadaNonMortgageDebtByProvince2026 } from "./canada-non-mortgage-debt-by-province-2026";
 import { indianStatesHighestDebt202526 } from "./indian-states-highest-debt-2025-26";
 import { governmentDebtPerPerson2026 } from "./government-debt-per-person-2026";
-import { bestWorkLifeBalanceCountriesOecd } from "./best-work-life-balance-countries-oecd";
 import { highestFutureRetirementAge2026 } from "./highest-future-retirement-age-2026";
 import { RankingArticle } from "./types";
 import { highestMinimumWageByCountry2026 } from "./highest-minimum-wage-by-country-2026";
@@ -95,11 +95,11 @@ import { richestCountriesGdpPerCapita2026 } from "./richest-countries-gdp-per-ca
 import { highestRentBurdenCountries2026 } from "./highest-rent-burden-countries-2026";
 
 export const ALL_RANKING_ARTICLES: RankingArticle[] = [
-  bestWorkLifeBalanceCountriesOecd,
   highestFutureRetirementAge2026,
   canadaNonMortgageDebtByProvince2026,
   indianStatesHighestDebt202526,
   governmentDebtPerPerson2026,
+  bestWorkLifeBalanceCountriesOecd,
   highestGrossingMovies2026,
   silverProductionByCountry2026,
   goldProductionByCountry2026,
