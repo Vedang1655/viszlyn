@@ -3,9 +3,9 @@ import { RankingArticle } from "./types";
 export const highestPaidCeos2026: RankingArticle = {
   slug: "highest-paid-ceos-2026",
 
-  metaTitle: "Top 10 Highest-Paid CEOs at US Companies (2026) | Viszlyn",
+  metaTitle: "Highest-Paid CEOs 2026: Top 10 US Pay Packages, Led by $864M | Viszlyn",
   metaDescription:
-    "The highest-paid CEOs at US public companies, ranked by disclosed total compensation from SEC proxy filings, and why Elon Musk is excluded.",
+    "After Elon Musk, Figma's Dylan Field had the largest disclosed CEO pay package at a US public company for 2025 ($864.4M), ahead of Welltower's Shankh Mitra ($821.1M). The top 10 from SEC proxy filings, and why Musk is listed separately.",
   ogTitle: "The 10 Highest-Paid CEOs in 2026",
   ogDescription:
     "The highest-paid CEOs at US public companies, ranked by disclosed total compensation from SEC proxy filings. See the full ranking and what drives nine-figure CEO pay.",

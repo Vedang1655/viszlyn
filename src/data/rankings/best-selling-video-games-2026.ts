@@ -6,9 +6,9 @@ const NIN = "Nintendo, Top Selling Title Sales Units (IR financial data)";
 export const bestSellingVideoGames2026: RankingArticle = {
   slug: "best-selling-video-games-2026",
 
-  metaTitle: "Best-Selling Video Games of All Time (2026): Minecraft Tops 425M | Viszlyn",
+  metaTitle: "Most Sold Video Games of All Time (2026): Top 10, Minecraft No. 1 | Viszlyn",
   metaDescription:
-    "The most sold video games ever, updated for 2026: Minecraft (425M+), GTA V (230M+ shipped), Red Dead Redemption 2 and more. The top 10, with each publisher's official sales figures.",
+    "Minecraft is the most sold video game in history, with over 425 million copies, ahead of GTA V (230M+ shipped) and Red Dead Redemption 2. The all-time top 10, from each publisher's official sales figures.",
   ogTitle: "The Best-Selling Video Games of All Time",
   ogDescription:
     "Minecraft, GTA V, Red Dead Redemption 2 and Wii Sports lead the list. Every figure is the publisher's own, with sold and shipped counts labelled.",
@@ -28,6 +28,11 @@ export const bestSellingVideoGames2026: RankingArticle = {
     alt: "Pixel-art towers showing the best-selling video games by lifetime units: Minecraft over 425 million, GTA V over 230 million shipped, Red Dead Redemption 2 over 85 million shipped, Wii Sports 82.79 million, PUBG over 75 million, Mario Kart 8 Deluxe 72.00 million, Terraria 70 million, Skyrim and The Witcher 3 over 65 million each, and Human Fall Flat over 55 million, beside a photo of hands holding a game controller and a callout naming Minecraft as No. 1.",
   },
 
+  switcher: {
+    text: "This is the all-time list. Looking for the best-selling games of 2026?",
+    linkText: "See the 2026 top 10 (US, so far)",
+    href: "/rankings/best-selling-video-games-of-2026",
+  },
   quickAnswer:
     "Minecraft is the best-selling video game of all time, with over 425 million units sold according to Microsoft (October 2026). Grand Theft Auto V is second with over 230 million units sold-in, meaning shipped to retailers plus digital sales (Take-Two, November 2026), and Red Dead Redemption 2 third with more than 85 million. Wii Sports (82.79 million, including copies bundled with the Wii) and PUBG: Battlegrounds (more than 75 million paid copies) complete the top five.",
   introParagraph:

@@ -135,6 +135,9 @@ export type RankingArticle = {
    * Use this when the ranked value isn't earnings/compensation - e.g. "Market capitalization:" for a companies ranking. */
   entryValueLabel?: string;
 
+  /** Optional "looking for the other list?" note shown at the top of the article, linking to a
+   * closely related Viszlyn ranking that people often confuse with this one (e.g. all-time vs this year). */
+  switcher?: { text: string; linkText: string; href: string };
   /** Optional companion YouTube video, embedded under the intro and added as VideoObject JSON-LD. */
   video?: ArticleVideo;
   /** Custom designed hero graphic. Replaces the auto block mosaic on the page and is used as the share image. */

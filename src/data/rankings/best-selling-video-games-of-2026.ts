@@ -28,6 +28,11 @@ export const bestSellingVideoGamesOf2026: RankingArticle = {
     alt: "A retro arcade high-score screen listing the best-selling video games of 2026 in the US so far: 1 NBA 2K27, 2 Resident Evil: Requiem, 3 007 First Light, 4 MLB The Show 26, 5 Crimson Desert, 6 Call of Duty: Black Ops II, 7 Forza Horizon 6, 8 Tomodachi Life, 9 Madden NFL 27, 10 LEGO Batman. A note says GTA VI launched after the chart closed.",
   },
 
+  switcher: {
+    text: "This is the 2026 list (US, so far). Looking for the best-selling games ever?",
+    linkText: "See the all-time top 10",
+    href: "/rankings/best-selling-video-games-2026",
+  },
   quickAnswer:
     "NBA 2K27 is the best-selling video game of 2026 in the US so far, according to Circana's chart of dollar sales from January 4 to October 31, 2026. Resident Evil: Requiem is second and 007 First Light third. The chart does not include Grand Theft Auto VI, which came out on November 19, after the chart closed.",
   introParagraph:
