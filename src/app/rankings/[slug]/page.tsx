@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -195,6 +196,16 @@ export default async function RankingArticlePage({ params }: PageProps) {
           lastUpdated={article.lastUpdated}
           dataPeriod={article.dataPeriod}
         >
+          {article.switcher && (
+            <ArticleSection>
+              <p className="font-body text-sm md:text-base text-ink bg-ink/[0.03] border border-stone-light rounded-lg px-4 py-3">
+                {article.switcher.text}{" "}
+                <Link href={article.switcher.href} className="font-semibold text-signal underline underline-offset-2">
+                  {article.switcher.linkText} →
+                </Link>
+              </p>
+            </ArticleSection>
+          )}
           <ArticleSection>
             {article.heroImage && article.heroImage.onPage !== false ? (
               // eslint-disable-next-line @next/next/no-img-element

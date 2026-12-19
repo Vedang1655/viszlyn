@@ -27,6 +27,11 @@ export const mostExpensiveHomes2026: RankingArticle = {
     alt: "Dark and gold ranking graphic: a gold line drawing of a mansion under '#1 Providence House, London, US$354.7 million, £265 million', beside the list #2 Deep Water Bay, Hong Kong US$319.0 million, #3 Château Louis XIV, France US$307.0 million, #4 Rutland Gate, London US$281.1 million, #5 The Peak, Hong Kong US$267.9 million, #6 The Holme, London US$261.0 million, #7 Griffin penthouse, New York US$239.96 million, #8 Hôtel Lambert, Paris over US$223.3 million, #9 Villa Les Cèdres US$223.3 million, #10 Jannard estate, Malibu US$210 million.",
   },
 
+  switcher: {
+    text: "These are homes already sold. Looking for the most expensive homes on the market now?",
+    linkText: "See the top homes for sale",
+    href: "/rankings/most-expensive-homes-for-sale-2026",
+  },
   quickAnswer:
     "The most expensive home ever sold is Providence House in Chelsea, London, which sold for a reported US$354.7 million (£265 million, converted at November 2026 exchange rates) in 2026. A house in Deep Water Bay, Hong Kong, is second at US$319.0 million (HK$2.5 billion), sold in 2017, and Château Louis XIV near Versailles is third at US$307.0 million (€275 million), sold in 2015. The most expensive home ever sold in the US is Ken Griffin's penthouse at 220 Central Park South, New York, at US$239.96 million.",
   introParagraph:

@@ -27,6 +27,11 @@ export const mostExpensiveHomesForSale2026: RankingArticle = {
     alt: "FOR SALE signs on a lawn for the 10 most expensive homes on the market in November 2026: Chalon estate Los Angeles US$400 million, Nassim Road bungalow Singapore US$239.1 million (S$308 million), Scarface estate Key Biscayne US$237 million, One Hyde Park penthouse London US$231.5 million (£175 million), former Aldo Gucci estate Palm Beach US$205 million, ocean-to-lake estate Palm Beach US$195 million, Villa Serenity Coral Gables US$172.5 million, La Gorce Island estate Miami Beach US$170 million, and Larry Ellison's North Palm Beach estate and the former Calvin Klein estate in East Hampton tied at US$165 million.",
   },
 
+  switcher: {
+    text: "These are homes for sale right now. Looking for the most expensive homes ever sold?",
+    linkText: "See the record sales",
+    href: "/rankings/most-expensive-homes-2026",
+  },
   quickAnswer:
     "The most expensive home for sale right now is the Chalon estate in Los Angeles, listed at US$400 million in April 2026. A bungalow on Singapore's Nassim Road is second at S$308 million (US$239.1 million), and the Scarface estate in Key Biscayne, Florida, is third at US$237 million. These are asking prices, not sale prices: if the Chalon estate sold at its price, it would be the most expensive home ever sold.",
   introParagraph:

@@ -3,7 +3,7 @@ import { RankingArticle } from "./types";
 export const unescoWorldHeritageSites2026: RankingArticle = {
   slug: "unesco-world-heritage-sites-2026",
 
-  metaTitle: "Countries With the Most UNESCO World Heritage Sites in 2026: Top 15 Ranked | Viszlyn",
+  metaTitle: "UNESCO World Heritage Sites by Country (2026): Italy 62, China 61 | Viszlyn",
   metaDescription:
     "Italy has 62 UNESCO World Heritage properties, one more than China (61). Explore the top 15 countries after the July 2026 update, including cultural, natural and mixed properties.",
   ogTitle: "The Countries With the Most UNESCO World Heritage Sites",
