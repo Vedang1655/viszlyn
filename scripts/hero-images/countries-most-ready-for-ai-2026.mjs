@@ -73,7 +73,7 @@ const ticks = [0, 25, 50, 75, 100]
   .join("");
 
 const body = `<div class="wrap"><div class="grid"></div>
-<h1>Which Countries Are Most <em>Ready for AI?</em></h1>
+<h1>Which Governments Are Most <em>Ready for AI?</em></h1>
 <div class="sub">Government AI Readiness Index 2026 · score out of 100 · 196 countries</div>
 <div class="brand">viszlyn.io</div>
 ${ticks}

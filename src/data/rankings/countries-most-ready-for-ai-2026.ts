@@ -9,18 +9,18 @@ const METHOD_URL = "https://oxfordinsights.com/wp-content/uploads/2026/11/Method
 export const countriesMostReadyForAi2026: RankingArticle = {
   slug: "countries-most-ready-for-ai-2026",
 
-  metaTitle: "Which Countries Are Most Ready for AI? The 2026 Ranking (Canada 5th) | Viszlyn",
+  metaTitle: "Which Governments Are Most Ready for AI? 2026 Ranking (Canada 5th) | Viszlyn",
   metaDescription:
     "The US tops the Government AI Readiness Index 2026 with 82.75 out of 100, ahead of France and the UK. Canada is 5th of 196 countries and India 23rd. The top 10, explained.",
-  ogTitle: "The 10 Countries Most Ready for AI in 2026",
+  ogTitle: "The 10 Countries With the Most AI-Ready Governments (2026)",
   ogDescription:
     "The US, France and the UK lead Oxford Insights' Government AI Readiness Index 2026. Canada is 5th of 196; India is 23rd.",
-  twitterTitle: "Ranked: The Countries Most Ready for AI (2026)",
+  twitterTitle: "Ranked: The Most AI-Ready Governments (2026)",
   twitterDescription:
     "1. US 82.75. 2. France 80.77. 3. UK 79.56. 4. Germany. 5. Canada. India is 23rd of 196 in the Government AI Readiness Index 2026.",
 
   eyebrow: "Tech",
-  title: "The 10 Countries Most Ready for AI in 2026",
+  title: "The 10 Countries With the Most AI-Ready Governments (2026)",
   dek: "Which governments are best placed to turn AI into public benefit? Oxford Insights scored 196 of them. The United States leads; Canada is 5th and India 23rd.",
   publishedDate: "December 19, 2026",
   lastUpdated: "December 19, 2026",
@@ -42,11 +42,11 @@ export const countriesMostReadyForAi2026: RankingArticle = {
   extraCallouts: [
     {
       label: "Where India ranks",
-      body: "India is 23rd of 196, with 68.70. It scores 92.00 on policy capacity and 89.66 on public sector adoption, but 56.57 on development and diffusion, its weakest pillar, which measures human capital, the maturity of the AI sector and how widely AI technology spreads across the economy.",
+      body: "India is 23rd of 196, with 68.70. It scores 92.00 on policy capacity and 89.66 on public sector adoption, but 56.57 on development and diffusion, its weakest pillar, which measures human capital, the maturity of the AI sector and how widely AI technology spreads across the economy. India's strongest scores are in government policy and public sector adoption, while its weaker development and diffusion score points to a gap between government readiness and the maturity and spread of AI across the wider economy.",
     },
     {
       label: "Careful with year-on-year changes",
-      body: "Oxford Insights reweighted the index for 2026 (AI infrastructure now counts for 30%, up from 25%; resilience 15%, up from 10%) and added nine new indicators. The report says the narrower gap between the US and France reflects these methodological changes rather than any significant change on the ground, so moves from 2025 partly reflect the new method.",
+      body: "Oxford Insights kept the six-pillar framework introduced in 2025 but made targeted updates for 2026: nine new indicators (covering areas such as 5G coverage, compute access, social protection and lethal autonomous weapons) and new pillar weights (AI infrastructure now 30%, up from 25%; resilience 15%, up from 10%, according to its methodology report). The report says the narrower gap between the US and France reflects these methodological changes rather than significant changes on the ground, so year-on-year comparisons need care.",
     },
   ],
 
@@ -130,7 +130,7 @@ export const countriesMostReadyForAi2026: RankingArticle = {
       category: "North America",
       origin: "Strongest pillar: public sector adoption (95.88)",
       blurb: "Canada scores 75.56, fifth of 196. Its public sector adoption score (95.88) is the third-highest of any country, and it also scores well on resilience (83.00) and governance (82.47). AI infrastructure (64.85) is its weakest pillar.",
-      standoutFact: "Canada's compute capacity score is 47.09, less than half the US's 100.",
+      standoutFact: "Canada's compute capacity score is 47.09, less than half the United States' score of 100.",
       sourceTag: SRC,
       image: { src: `${IMG}/canada.webp`, width: 1200, height: 758, alt: "Parliament Hill in Ottawa above the Ottawa River", author: "David Samuel", license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Parliament_Hill,_Ottawa.jpg" },
     },
