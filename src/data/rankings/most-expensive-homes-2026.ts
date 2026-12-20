@@ -220,6 +220,7 @@ export const mostExpensiveHomes2026: RankingArticle = {
   ],
 
   relatedLinks: [
+    { title: "The 10 Most Expensive Homes for Sale Right Now", href: "/rankings/most-expensive-homes-for-sale-2026" },
     { title: "The 10 Most Expensive New Cars of the 2020s", href: "/rankings/most-expensive-new-cars-2026" },
     { title: "The 10 Cities With the Most Billionaires in 2026", href: "/rankings/cities-with-most-billionaires-2026" },
     { title: "The 10 Richest People in the World in 2026", href: "/rankings/richest-people-2026" },
