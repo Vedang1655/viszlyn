@@ -8,7 +8,7 @@ export const mostValuableSportsTeams2026: RankingArticle = {
 
   metaTitle: "Most Valuable Sports Teams 2026: Cowboys No. 1 at $17B (Forbes) | Viszlyn",
   metaDescription:
-    "The Dallas Cowboys are the world's most valuable sports team in 2026, at an estimated $17 billion, ahead of the Golden State Warriors and Los Angeles Rams, tied at $13.5 billion. Forbes' top 10, ranked.",
+    "The Dallas Cowboys are the world's most valuable sports team in 2026, at an estimated enterprise value of $17 billion, ahead of the Golden State Warriors and Los Angeles Rams, tied at $13.5 billion. Forbes' top 10, ranked.",
   ogTitle: "The 10 Most Valuable Sports Teams in the World in 2026",
   ogDescription:
     "Seven NFL teams, three NBA teams and no soccer club: Forbes' 2026 ranking of the world's most valuable sports teams, led by the $17 billion Dallas Cowboys.",
@@ -23,7 +23,7 @@ export const mostValuableSportsTeams2026: RankingArticle = {
   lastUpdated: "December 20, 2026",
   dataPeriod: "Forbes valuations published December 18, 2026 (estimated enterprise values, US dollars)",
   heroImage: {
-    src: "/heroes/most-valuable-sports-teams-2026.webp",
+    src: "/heroes/most-valuable-sports-teams-2026-full.webp",
     ogSrc: "/heroes/most-valuable-sports-teams-2026-og.png",
     alt: "Ten columns on a football field, one per team, as tall as each team's estimated value: Dallas Cowboys $17B, Golden State Warriors and Los Angeles Rams $13.5B each, New York Knicks $12.6B, Los Angeles Lakers $12.5B, New York Giants $12B, New England Patriots $10.6B, San Francisco 49ers $10.5B, Miami Dolphins $10.4B, New York Jets $10.35B. NFL teams in green, NBA teams in orange.",
   },
@@ -102,7 +102,7 @@ export const mostValuableSportsTeams2026: RankingArticle = {
       category: "NFL",
       origin: "Owner: Robert Kraft",
       blurb: "The Patriots are worth an estimated $10.6 billion, up 18% in a year, the smallest rise in the top 10.",
-      standoutFact: "Robert Kraft has owned the Patriots since 1994.",
+      standoutFact: "The Patriots are one of seven NFL teams in the top 10; the other three teams are from the NBA.",
       sourceTag: SRC,
     },
     {
@@ -122,7 +122,7 @@ export const mostValuableSportsTeams2026: RankingArticle = {
       category: "NBA",
       origin: "Owners: Mark Walter, Todd Boehly, Jerry Buss Family Trusts",
       blurb: "The Lakers are worth an estimated $12.5 billion, up 25% in a year, and stay fifth.",
-      standoutFact: "A pending sale of the Lakers is reported at roughly the same $12.5 billion, according to Forbes.",
+      standoutFact: "Forbes reports the Lakers' pending sale at roughly $13 billion, above its own $12.5 billion estimate of the team's value.",
       sourceTag: SRC,
     },
     {

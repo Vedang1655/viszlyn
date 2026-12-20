@@ -63,4 +63,47 @@ const body = `<div class="wrap"><div class="glow"></div><div class="lines">${yar
 <div class="src">Source: Forbes, The World's 50 Most Valuable Sports Teams 2026 · Estimates of enterprise value, not sale prices</div>
 </div>`;
 
-await renderHero({ slug: "most-valuable-sports-teams-2026", css, body });
+await renderHero({ slug: "most-valuable-sports-teams-2026-full", css, body });
+
+// ---- Share / Discover version: two rows of five, bigger labels, same $-scale from zero in both rows ----
+const ROW_MAX = 150; // px for $17B in both rows
+const card = ([rk, city, team, lg, v, label]) => {
+  const h = (v / 17) * ROW_MAX;
+  return `<div class="c ${lg.toLowerCase()}${rk === "1" ? " first" : ""}">
+    <div class="v">${label}</div>
+    <div class="b" style="height:${h}px"><span>${rk}</span></div>
+    <div class="t">${team}</div>
+  </div>`;
+};
+const row1 = DATA.slice(0, 5).map(card).join("");
+const row2 = DATA.slice(5).map(card).join("");
+const css2 = `
+.wrap{position:relative;width:1200px;height:630px;overflow:hidden;font-family:Inter,sans-serif;color:#fff;
+  background:linear-gradient(180deg,#0D1B2A 0%,#123049 100%)}
+h1{position:absolute;left:40px;top:20px;margin:0;font-size:44px;font-weight:900;letter-spacing:-1px;line-height:1}
+h1 em{font-style:normal;color:#FFD166}
+.brand{position:absolute;right:40px;top:28px;font-size:20px;font-weight:800;color:#FFD166}
+.key{position:absolute;right:40px;top:58px;font-size:17px;font-weight:800;display:flex;gap:14px}
+.key b{display:inline-block;width:15px;height:15px;border-radius:3px;margin-right:6px;vertical-align:-2px}
+.r{position:absolute;left:40px;right:40px;display:flex;justify-content:space-between;align-items:flex-end;
+  border-bottom:4px solid #2E9E49;padding-bottom:0}
+.r1{top:76px;height:228px}.r2{top:336px;height:228px}
+.c{width:210px;display:flex;flex-direction:column;align-items:center;position:relative}
+.v{font-size:30px;font-weight:900;margin-bottom:6px;white-space:nowrap}
+.first .v{color:#FFD166;font-size:34px}
+.b{position:relative;width:110px;border-radius:9px 9px 0 0}
+.b span{position:absolute;top:6px;left:0;right:0;text-align:center;font-size:22px;font-weight:900;color:rgba(0,0,0,.55)}
+.nfl .b{background:linear-gradient(180deg,#7EE08A,#2E9E49)}
+.nba .b{background:linear-gradient(180deg,#FFB067,#E8661C)}
+.t{position:absolute;bottom:-34px;font-size:25px;font-weight:900;white-space:nowrap}
+.src{position:absolute;left:40px;bottom:6px;font-size:13px;color:#9FB3C8}
+`;
+const body2 = `<div class="wrap">
+<h1>The World's Most <em>Valuable Sports Teams</em></h1>
+<div class="brand">viszlyn.io</div>
+<div class="key"><span><b style="background:#4CC160"></b>NFL</span><span><b style="background:#F08A3C"></b>NBA</span></div>
+<div class="r r1">${row1}</div>
+<div class="r r2">${row2}</div>
+<div class="src">Forbes 2026 · estimated value, US$ · same scale in both rows</div>
+</div>`;
+await renderHero({ slug: "most-valuable-sports-teams-2026", css: css2, body: body2 });
