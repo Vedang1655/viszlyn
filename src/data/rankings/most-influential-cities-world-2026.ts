@@ -7,18 +7,18 @@ const REPORT_URL = "https://www.kearney.com/service/national-transformations-ins
 export const mostInfluentialCitiesWorld2026: RankingArticle = {
   slug: "most-influential-cities-world-2026",
 
-  metaTitle: "The World's Most Influential Cities in 2026: Kearney Top 10 (Toronto 12th) | Viszlyn",
+  metaTitle: "Most Globally Connected Cities 2026: Kearney Top 10 (Toronto 12th) | Viszlyn",
   metaDescription:
-    "New York leads Kearney's 2026 Global Cities Index for the 10th year, ahead of London, Paris, Tokyo and Singapore. Toronto is 12th of 158 cities; Mumbai is India's top city at 58th.",
-  ogTitle: "The 10 Most Influential Cities in the World (2026)",
+    "New York tops Kearney's 2026 Global Cities Index, ahead of London, Paris, Tokyo and Singapore. Toronto ranks 12th of 158 cities; Mumbai is India's highest-ranked city at 58th.",
+  ogTitle: "The 10 Most Globally Connected Cities in the World (2026)",
   ogDescription:
     "New York, London, Paris, Tokyo, Singapore: the top five of Kearney's Global Cities Index haven't moved. Asia-Pacific now holds five of the top 10. Toronto is 12th.",
-  twitterTitle: "Ranked: The World's Most Influential Cities (2026)",
+  twitterTitle: "Ranked: The World's Most Globally Connected Cities (2026)",
   twitterDescription:
     "1. New York 2. London 3. Paris 4. Tokyo 5. Singapore. Madrid enters the top 10; Toronto is 12th of 158 in Kearney's 2026 Global Cities Index.",
 
   eyebrow: "World",
-  title: "The 10 Most Influential Cities in the World (2026)",
+  title: "The 10 Most Globally Connected Cities in the World (2026)",
   dek: "Which cities matter most to the rest of the world? Kearney's Global Cities Index ranks 158 of them on business, talent, information, culture and politics. New York leads for the 10th year in a row.",
   publishedDate: "December 19, 2026",
   lastUpdated: "December 19, 2026",
@@ -26,13 +26,13 @@ export const mostInfluentialCitiesWorld2026: RankingArticle = {
   heroImage: {
     src: "/heroes/most-influential-cities-world-2026.webp",
     ogSrc: "/heroes/most-influential-cities-world-2026-og.png",
-    alt: "A world map with numbered pins on the top 10 cities in Kearney's 2026 Global Cities Index, linked by arcs: 1 New York, 2 London, 3 Paris, 4 Tokyo, 5 Singapore, 6 Beijing, 7 Shanghai, 8 Hong Kong, 9 Los Angeles, 10 Madrid. Toronto is marked at No. 12.",
+    alt: "A world map with numbered pins on the 10 most globally connected cities in Kearney's 2026 Global Cities Index, linked by arcs: 1 New York, 2 London, 3 Paris, 4 Tokyo, 5 Singapore, 6 Beijing, 7 Shanghai, 8 Hong Kong, 9 Los Angeles, 10 Madrid. Toronto is marked at No. 12.",
   },
 
   quickAnswer:
-    "New York is the world's most influential city in 2026, according to Kearney's Global Cities Index, ranking first for the 10th year in a row. London is second, Paris third, Tokyo fourth and Singapore fifth, the same top five as last year. Beijing, Shanghai, Hong Kong, Los Angeles and Madrid complete the top 10. Toronto is 12th of 158 cities.",
+    "New York is the world's most globally connected city in 2026, according to Kearney's Global Cities Index, ranking first for the 10th year in a row. London is second, Paris third, Tokyo fourth and Singapore fifth, the same top five as last year. Beijing, Shanghai, Hong Kong, Los Angeles and Madrid complete the top 10. Toronto is 12th of 158 cities.",
   introParagraph:
-    "Kearney's Global Cities Index measures how globally connected and engaged a city is today. It scores 158 cities on 31 metrics across five dimensions: business activity (30%), human capital (30%), information exchange (15%), cultural experience (15%) and political engagement (10%). Business activity covers capital flows, market dynamics and major companies; human capital covers education and the movement of people; political engagement covers political events, think tanks and embassies. Kearney publishes the ranks but not each city's score, so this list is ranked by position only. We call these cities the most influential; Kearney describes the index as a measure of a city's global connectivity and current performance.",
+    "Kearney's Global Cities Index measures how globally connected and engaged a city is today. It scores 158 cities on 31 metrics across five dimensions: business activity (30%), human capital (30%), information exchange (15%), cultural experience (15%) and political engagement (10%). Business activity covers capital flows, market dynamics and major companies; human capital covers education and the movement of people; political engagement covers political events, think tanks and embassies. Kearney publishes the ranks but not each city's score, so this list is ranked by position only. It measures a city's current global connectivity and performance, not its future potential or its overall quality of life.",
   calloutBox: {
     label: "Where Canadian cities rank",
     body: "Three Canadian cities are in the index, and all three moved up one place from 2025: Toronto is 12th (13th in 2025), Montreal 28th (29th) and Vancouver 46th (47th).",
@@ -180,7 +180,7 @@ export const mostInfluentialCitiesWorld2026: RankingArticle = {
     label: "Top-10 cities in Asia-Pacific: Tokyo, Singapore, Beijing, Shanghai and Hong Kong",
     comparisonStat: "12th",
     comparisonLabel: "Toronto, the highest-ranked Canadian city (up from 13th)",
-    note: "The top five (New York, London, Paris, Tokyo and Singapore) did not move from 2025. The only change to the top 10's membership is Madrid replacing Chicago.",
+    note: "The five cities in the top five (New York, London, Paris, Tokyo and Singapore) held exactly the same positions as in 2025. The only change to the top 10's membership is Madrid replacing Chicago.",
   },
 
   sourceNote: {
@@ -199,7 +199,7 @@ export const mostInfluentialCitiesWorld2026: RankingArticle = {
     {
       question: "What is the most influential city in the world in 2026?",
       answer:
-        "New York. It ranks first in Kearney's 2026 Global Cities Index for the 10th year in a row, ahead of London, Paris, Tokyo and Singapore.",
+        "By Kearney's measure of global connectivity, New York. It ranks first in Kearney's 2026 Global Cities Index for the 10th year in a row, ahead of London, Paris, Tokyo and Singapore.",
     },
     {
       question: "Where does Toronto rank among world cities?",

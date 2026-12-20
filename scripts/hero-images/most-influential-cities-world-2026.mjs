@@ -80,7 +80,7 @@ const body = `<div class="wrap">
   <path d="${MAP.d}" transform="translate(0,${MAP_TOP})" fill="#1D3A63" stroke="#2C4D7A" stroke-width=".6"/>
   ${arcs}${leaders}${pins}
 </svg>
-<h1>The World's Most <em>Influential Cities</em></h1>
+<h1>The World's Most <em>Connected Cities</em></h1>
 <div class="sub">Kearney Global Cities Index 2026 · top 10 of 158 cities, ranked by position</div>
 <div class="brand">viszlyn.io</div>
 ${labels}
