@@ -13,13 +13,13 @@ export const canadaEvShareByProvince2026: RankingArticle = {
     "Zero-emission vehicles made up 24.9% of new registrations in British Columbia in Q3 2026, ahead of Quebec (21.4%) and Ontario (11.0%). Canada: 13.7%. Provinces ranked, from Statistics Canada data.",
   ogTitle: "Where Canadians Are Going Electric: EV Share by Province",
   ogDescription:
-    "1 in 4 new vehicles registered in British Columbia is now zero-emission. Quebec is second, Ontario third. Canada's provinces ranked for Q3 2026.",
+    "Nearly 1 in 4 new vehicles registered in British Columbia in Q3 2026 was zero-emission. Quebec is second, Ontario third. Canada's provinces ranked.",
   twitterTitle: "Ranked: EV Share of New Vehicles by Province (Q3 2026)",
   twitterDescription:
     "BC 24.9%. Quebec 21.4%. Ontario 11.0%. Canada 13.7%. Zero-emission share of new vehicle registrations, Q3 2026, Statistics Canada.",
 
   eyebrow: "Environment",
-  title: "Where Canadians Are Going Electric: EV Share by Province (Q3 2026)",
+  title: "Where Canadians Are Going Electric: Zero-Emission Vehicle Share by Province (Q3 2026)",
   dek: "Almost one in seven new vehicles registered in Canada this summer was zero-emission. In British Columbia it was one in four.",
   publishedDate: "December 19, 2026",
   lastUpdated: "December 19, 2026",
@@ -33,7 +33,7 @@ export const canadaEvShareByProvince2026: RankingArticle = {
   quickAnswer:
     "British Columbia has the highest share of electric vehicles among new registrations in Canada: 24.9% of new vehicles registered there in the third quarter of 2026 were zero-emission vehicles (battery-electric or plug-in hybrid). Quebec is second at 21.4% and Ontario third at 11.0%. Across Canada, the share was 13.7%, according to Statistics Canada. Shares by province are Viszlyn calculations from Statistics Canada's counts.",
   introParagraph:
-    "Statistics Canada counts every new motor vehicle registered in each province and territory, by fuel type. In the third quarter of 2026 (July to September), Canadians registered 505,453 new vehicles, of which 69,164 were zero-emission vehicles (ZEVs): 54,807 battery-electric and 14,357 plug-in hybrids. That is 13.7% of the total and 46.5% more ZEVs than a year earlier. Statistics Canada does not count regular hybrids as zero-emission. This ranking divides each province's ZEV registrations by its total new registrations. Alberta and Newfoundland and Labrador are not ranked: Statistics Canada does not publish their provincial figures because of limits in its data-sharing agreement, although they are included in the Canada total.",
+    "Statistics Canada counts every new motor vehicle registered in each province and territory, by fuel type. In the third quarter of 2026 (July to September), Canadians registered 505,453 new vehicles, of which 69,164 were zero-emission vehicles (ZEVs): 54,807 battery-electric and 14,357 plug-in hybrids. That is 13.7% of the total and 46.5% more ZEVs than a year earlier. Statistics Canada does not count regular hybrids as zero-emission. This ranking divides each province's ZEV registrations by its total new registrations. Ranking provinces by share, rather than by the number of ZEVs registered, makes the comparison relative to the size of each province's new-vehicle market. Alberta and Newfoundland and Labrador are not ranked because Statistics Canada does not publish their provincial figures under its data-sharing arrangements. Their registrations are still included in the Canada-wide total.",
   calloutBox: {
     label: "British Columbia overtakes Quebec",
     body: "A year earlier, in the third quarter of 2025, Quebec had the higher share (18.5%, against 15.6% in British Columbia). In the third quarter of 2026, British Columbia's ZEV registrations grew 65.8% and its share jumped to 24.9%, putting it ahead of Quebec (21.4%). Quebec still registered the most ZEVs in number: 27,216, against 13,691 in British Columbia. Shares and the 2025 comparison are Viszlyn calculations from Statistics Canada's revised figures.",
