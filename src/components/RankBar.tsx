@@ -164,8 +164,8 @@ type RankBarProps = {
   rank: number;
   name: string;
   value: string;
-  /** 0–100, this item's length relative to the #1 item — used as-is, no artificial minimum */
-  widthPercent: number;
+  /** 0–100, this item's length relative to the #1 item — used as-is, no artificial minimum. Omitted for rank-only lists (no bar). */
+  widthPercent?: number;
   meta?: string;
   /** anchor id (without #) of the matching detailed entry to jump to on click */
   linkTo?: string;
@@ -218,6 +218,7 @@ export function RankList({
   comparisonLabel?: string;
   linkBase?: string;
 }) {
+  // Rank-only lists (every raw value 0, e.g. an index that publishes ranks but no scores) draw no bars.
   const max = Math.max(...items.map((i) => i.raw));
 
   return (
@@ -229,7 +230,7 @@ export function RankList({
           name={item.name}
           value={item.value}
           meta={item.meta}
-          widthPercent={(item.raw / max) * 100}
+          widthPercent={max > 0 ? (item.raw / max) * 100 : undefined}
           linkTo={linkable ? slugify(item.name) : undefined}
           rankLabel={item.rankLabel}
           countries={item.countries}

@@ -77,6 +77,7 @@ import { governmentDebtPerPerson2026 } from "./government-debt-per-person-2026";
 import { highestFutureRetirementAge2026 } from "./highest-future-retirement-age-2026";
 import { canadaEvShareByProvince2026 } from "./canada-ev-share-by-province-2026";
 import { countriesMostReadyForAi2026 } from "./countries-most-ready-for-ai-2026";
+import { mostInfluentialCitiesWorld2026 } from "./most-influential-cities-world-2026";
 import { RankingArticle } from "./types";
 import { highestMinimumWageByCountry2026 } from "./highest-minimum-wage-by-country-2026";
 import { bigMacIndexMostExpensiveCountries2026 } from "./big-mac-index-most-expensive-countries-2026";
@@ -99,6 +100,7 @@ import { highestRentBurdenCountries2026 } from "./highest-rent-burden-countries-
 export const ALL_RANKING_ARTICLES: RankingArticle[] = [
   canadaEvShareByProvince2026,
   countriesMostReadyForAi2026,
+  mostInfluentialCitiesWorld2026,
   highestFutureRetirementAge2026,
   canadaNonMortgageDebtByProvince2026,
   indianStatesHighestDebt202526,
