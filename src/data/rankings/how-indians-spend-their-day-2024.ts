@@ -99,7 +99,7 @@ export const howIndiansSpendTheirDay2024: RankingArticle = {
       earnings: "89 min",
       category: "Learning",
       origin: "21.4% took part; 414 minutes per participant",
-      blurb: "Studying, attending classes and other learning average 89 minutes a day across everyone aged 6 and over. That average is low because most adults are not in education: the 21.4% of people who were learning that day spent 414 minutes on it, almost 7 hours.",
+      blurb: "Studying, attending classes and other learning average 89 minutes a day across everyone aged 6 and over. That average is low because only 21.4% of people aged 6 and over were learning on the survey day; those participants spent 414 minutes on it, almost 7 hours.",
       standoutFact: "Male and female learners spent nearly identical time on it: 415 and 413 minutes.",
       sourceTag: SRC,
       image: { src: `${IMG}/school-building.webp`, width: 1200, height: 800, alt: "A university building at Ahmedabad University, Gujarat", author: "Timothy A. Gonsalves", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:AMSOM_Building_Ahmedabad_University_Gujarat_Jul22_A7C_02063.jpg" },
