@@ -7,7 +7,7 @@ Owner: Vedang Khamar. Site: https://www.viszlyn.io (Next.js on Vercel Hobby). Re
 
 - **Muse** (research agent): topic ideas, research CSV + notes + saved proof pages + Commons photos zip; Shorts/Reels (reel kit); long videos (silent build, then voice kit).
 - **ChatGPT**: independent review of the plain-text review copy. Ask it for ALL fixes in one pass.
-- **Claude**: verifies research against primary sources, builds the article + hero, opens the PR, writes the review copy, applies review fixes, checks finished videos.
+- **Claude**: verifies research against the original sources, builds the article + hero, opens the PR, writes the review copy, applies review fixes, checks finished videos.
 - **Vedang**: decides topics, reviews, merges PRs, uploads, requests indexing in Search Console.
 
 Before proposing a new article, search src/data/rankings for an existing one on the same topic.
@@ -16,7 +16,7 @@ Don't build when Vedang only *shows* something (a brief, a plan, a reference). B
 
 ## Article workflow
 
-1. Research arrives (CSV + notes + photos zip). Verify: re-run every calculation; spot-check key figures against the primary source (the official page/PDF/filing, not news or Wikipedia when avoidable). Read notes for flagged disagreements.
+1. Research arrives (CSV + notes + photos zip). Verify: re-run every calculation; spot-check key figures against the original source (the publisher's own page/PDF/filing, not news or Wikipedia when avoidable). Read notes for flagged disagreements.
 2. Fix before building: remove claims the source doesn't support, interpretive lines with no source, and anything about allegations against individuals.
 3. Write `src/data/rankings/<slug>.ts` (copy the structure of a recent article, e.g. `largest-countries-by-area-2026.ts`). Register in `src/data/rankings/index.ts`: import before `import { RankingArticle }`, entry right after `export const ALL_RANKING_ARTICLES: RankingArticle[] = [`.
 4. Photos: `public/rankings/<slug>/<name>.webp` at 1200px wide (sharp), look at a contact sheet of all of them before committing.
@@ -30,7 +30,13 @@ Don't build when Vedang only *shows* something (a brief, a plan, a reference). B
 
 ## Content rules
 
-- Primary/official sources only; one source and one year per comparison; never round or invent figures; credit every source with a link. Label calculations as "Viszlyn calculation".
+- Sources, in three tiers (adopted Dec 21, 2026):
+  1. Official/primary (preferred): statistics offices, OECD/IMF/UN, company filings.
+  2. Established publishers of their own data (Forbes, Kearney, Tax Foundation, Michelin, Box Office Mojo, Numbeo...): usable, but credit by name, state the date, and label the type ("estimate", "crowdsourced").
+  3. Second-hand copies (Visual Capitalist, other infographic pages, blogs, social posts, news summaries): ideas only, never the source.
+- Never-changing rule: take numbers from the original source itself, never from VC's or another page's copy.
+- Guards: never mix tiers inside one ranking without labelling each figure; if a Tier 2 source contradicts itself (e.g. different same-day figures), use one dated snapshot and say so, or wait.
+- One source and one year per comparison; never round or invent figures; credit every source with a link. Label calculations as "Viszlyn calculation".
 - If the reviewer cites a newer edition of a source, verify it exists before switching.
 - Disputed territories: follow the source's own footnotes, check which figure a footnote is attached to (e.g. population vs area), word it neutrally.
 - Eyebrows must match an existing category page (`src/app/category/[slug]/page.tsx`): World, Money, Tech, Business, etc. A missing category = 404.

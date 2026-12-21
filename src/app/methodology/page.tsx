@@ -16,16 +16,29 @@ export default function MethodologyPage() {
     <LegalPage
       title="Editorial Standards and Methodology"
       intro="How Viszlyn chooses sources, builds rankings and handles corrections."
-      updated="October 9, 2026"
+      updated="December 21, 2026"
     >
       <LegalHeading>Sources</LegalHeading>
       <ul className="list-disc pl-6 flex flex-col gap-2">
         <li>
-          We prefer primary sources: official statistics, company filings and
-          the original publisher of a ranking.
+          We prefer official and primary sources: national statistics offices,
+          international bodies such as the OECD, IMF and UN, and company
+          filings.
         </li>
         <li>
-          When a secondary source or cross-check is used, the article says so.
+          We also use established publishers of their own data, such as Forbes,
+          Michelin, the Tax Foundation or Numbeo. When we do, the article names
+          the publisher, the date of the figures and how they are produced, for
+          example &ldquo;estimate&rdquo; or &ldquo;crowdsourced&rdquo;.
+        </li>
+        <li>
+          Figures are always taken from the original publisher itself, never
+          from another website&apos;s chart or copy of the data.
+        </li>
+        <li>
+          If a ranking combines figures of different kinds, each one is labelled.
+          If a source gives conflicting figures for the same thing, we use one
+          dated snapshot and say which, or we wait.
         </li>
         <li>
           Each article shows its data period, its source and its last-updated

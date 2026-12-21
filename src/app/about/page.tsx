@@ -37,7 +37,7 @@ export default function AboutPage() {
         and its videos himself.
       </p>
       <p>
-        Every ranking is checked against its primary source before it is
+        Every ranking is checked against its original source before it is
         published: figures are copied as the source publishes them, never
         rounded into a different number or estimated, and any figure that
         can&apos;t be verified is left out. Each article names its source, its
