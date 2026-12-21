@@ -96,22 +96,22 @@ export function SourceNote({
         Data Sources &amp; Methodology
       </span>
       <dl className="flex flex-col gap-2 mb-3">
-        <div className="flex gap-2 text-sm">
-          <dt className="font-body font-medium text-ink shrink-0">Data period:</dt>
-          <dd className="font-data text-stone">{dataPeriod}</dd>
+        <div className="flex flex-col sm:flex-row gap-0.5 sm:gap-2 text-sm">
+          <dt className="font-body font-medium text-ink shrink-0 whitespace-nowrap">Data period:</dt>
+          <dd className="font-data text-stone min-w-0 break-words">{dataPeriod}</dd>
         </div>
-        <div className="flex gap-2 text-sm">
-          <dt className="font-body font-medium text-ink shrink-0">Last updated:</dt>
-          <dd className="font-data text-stone">{lastUpdated}</dd>
+        <div className="flex flex-col sm:flex-row gap-0.5 sm:gap-2 text-sm">
+          <dt className="font-body font-medium text-ink shrink-0 whitespace-nowrap">Last updated:</dt>
+          <dd className="font-data text-stone min-w-0 break-words">{lastUpdated}</dd>
         </div>
-        <div className="flex gap-2 text-sm">
-          <dt className="font-body font-medium text-ink shrink-0">Sources:</dt>
-          <dd className="font-body text-stone">{sources}</dd>
+        <div className="flex flex-col sm:flex-row gap-0.5 sm:gap-2 text-sm">
+          <dt className="font-body font-medium text-ink shrink-0 whitespace-nowrap">Sources:</dt>
+          <dd className="font-body text-stone min-w-0 break-words">{sources}</dd>
         </div>
         {sourceLinks && sourceLinks.length > 0 && (
-          <div className="flex gap-2 text-sm">
-            <dt className="font-body font-medium text-ink shrink-0">Source links:</dt>
-            <dd className="font-body text-stone">
+          <div className="flex flex-col sm:flex-row gap-0.5 sm:gap-2 text-sm">
+            <dt className="font-body font-medium text-ink shrink-0 whitespace-nowrap">Source links:</dt>
+            <dd className="font-body text-stone min-w-0 break-words">
               <ul className="flex flex-col gap-1">
                 {sourceLinks.map((link) => (
                   <li key={link.href}>
