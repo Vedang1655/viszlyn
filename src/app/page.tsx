@@ -40,8 +40,9 @@ export default function Home() {
             The world&apos;s numbers, ranked from the source
           </h1>
           <p className="font-body text-ink/80 text-base md:text-lg max-w-3xl mt-4 leading-relaxed">
-            Viszlyn turns official data into clear rankings: countries, money, companies and
-            technology. Every ranking is checked against its primary source, such as the OECD,
+            Viszlyn turns official statistics and trusted data into clear rankings: countries,
+            money, companies and technology. Every ranking is checked against its original
+            source, such as the OECD,
             the IMF, Statistics Canada or a company&apos;s own filings, and shows its data period,
             its methodology and what the numbers do and don&apos;t measure.
           </p>
