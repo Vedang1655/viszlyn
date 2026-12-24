@@ -216,6 +216,7 @@ export const beerConsumptionByCountry2026: RankingArticle = {
   ],
 
   relatedLinks: [
+    { title: "Who Drinks the Most Wine Per Person?", href: "/rankings/wine-consumption-per-person-2025" },
     { title: "The World's 10 Biggest Oil Producers in 2025", href: "/rankings/biggest-oil-producers-2026" },
     { title: "The 10 Most Visited Countries in the World", href: "/rankings/most-visited-countries-2026" },
     { title: "The 15 Countries Where People Live the Longest", href: "/rankings/longest-life-expectancy-countries-2026" },

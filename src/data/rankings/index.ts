@@ -81,6 +81,8 @@ import { mostInfluentialCitiesWorld2026 } from "./most-influential-cities-world-
 import { mostValuableSportsTeams2026 } from "./most-valuable-sports-teams-2026";
 import { citiesMostMichelinStarredRestaurants2026 } from "./cities-most-michelin-starred-restaurants-2026";
 import { howIndiansSpendTheirDay2024 } from "./how-indians-spend-their-day-2024";
+import { canadaAverageWeeklyEarnings2026 } from "./canada-average-weekly-earnings-2026";
+import { wineConsumptionPerPerson2025 } from "./wine-consumption-per-person-2025";
 import { RankingArticle } from "./types";
 import { highestMinimumWageByCountry2026 } from "./highest-minimum-wage-by-country-2026";
 import { bigMacIndexMostExpensiveCountries2026 } from "./big-mac-index-most-expensive-countries-2026";
@@ -101,6 +103,8 @@ import { richestCountriesGdpPerCapita2026 } from "./richest-countries-gdp-per-ca
 import { highestRentBurdenCountries2026 } from "./highest-rent-burden-countries-2026";
 
 export const ALL_RANKING_ARTICLES: RankingArticle[] = [
+  canadaAverageWeeklyEarnings2026,
+  wineConsumptionPerPerson2025,
   citiesMostMichelinStarredRestaurants2026,
   howIndiansSpendTheirDay2024,
   mostValuableSportsTeams2026,
