@@ -3,6 +3,8 @@
 How Viszlyn articles, heroes, reviews and videos are made. Read this first in any new session.
 Owner: Vedang Khamar. Site: https://www.viszlyn.io (Next.js on Vercel Hobby). Repo: Vedang1655/viszlyn.
 
+**Current plan (Jan-Mar 2027):** read `docs/ROADMAP-90-DAYS.md` before suggesting topics, title changes or site changes.
+
 ## Who does what
 
 - **Muse** (research agent): topic ideas, research CSV + notes + saved proof pages + Commons photos zip; Shorts/Reels (reel kit); long videos (silent build, then voice kit).
