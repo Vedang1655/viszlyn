@@ -1,31 +1,44 @@
-// Hero: average weekly earnings as stacks of coins, height proportional to C$ from zero (StatCan, Oct 2026).
-// Two versions: -full (all 13) for the article, simple top 6 for sharing. Run: node scripts/hero-images/canada-average-weekly-earnings-2026.mjs
+// Hero: map of Canada with a coin stack on each province/territory, height proportional to average weekly
+// earnings from zero (StatCan, Oct 2026, preliminary). -full (all 13) for the article, top 6 for sharing.
+// Map: Natural Earth (public domain). Run: node scripts/hero-images/canada-average-weekly-earnings-2026.mjs
+import { readFile } from "node:fs/promises";
+import path from "node:path";
 import { renderHero } from "./render.mjs";
-const D = [["Nunavut","NU",1899.45],["Northwest Territories","NT",1758.93],["Yukon","YT",1555.95],["Alberta","AB",1416.56],["Ontario","ON",1394.62],["British Columbia","BC",1370.18],["Saskatchewan","SK",1331.09],["Newfoundland and Labrador","NL",1306.48],["Quebec","QC",1305.39],["New Brunswick","NB",1264.08],["Manitoba","MB",1238.16],["Nova Scotia","NS",1230.0],["Prince Edward Island","PE",1192.09]];
+const DIR = path.dirname(new URL(import.meta.url).pathname);
+const MAP = JSON.parse(await readFile(path.join(DIR, "assets/canada-provinces-lcc.json"), "utf8"));
+const D = { Nunavut: 1899.45, "Northwest Territories": 1758.93, Yukon: 1555.95, Alberta: 1416.56, Ontario: 1394.62, "British Columbia": 1370.18, Saskatchewan: 1331.09, "Newfoundland and Labrador": 1306.48, Quebec: 1305.39, "New Brunswick": 1264.08, Manitoba: 1238.16, "Nova Scotia": 1230.0, "Prince Edward Island": 1192.09 };
 const money = (v) => "$" + Math.round(v).toLocaleString("en-US");
-let BASE = 548;
-function stack(cx, w, h) {
-  const ry = w * 0.15, t = 15; let s = "";
-  const n = Math.max(1, Math.round(h / t)), step = h / n;
-  for (let i = 0; i < n; i++) {
-    const y = BASE - i * step;
-    s += `<path d="M${cx-w/2},${y-step} V${y} A${w/2},${ry} 0 0 0 ${cx+w/2},${y} V${y-step} Z" fill="${i%2?"#E0A21B":"#F2B632"}" stroke="#9A6A08" stroke-width="1.5"/>`;
+const LO = 1192.09, HI = 1899.45;
+const fill = (v) => { const t = Math.sqrt((v - LO) / (HI - LO)), m = (a, b) => Math.round(a + (b - a) * t); return `rgb(${m(30, 92)},${m(98, 190)},${m(74, 128)})`; };
+function stack(cx, base, w, h) {
+  const ry = w * 0.17, n = Math.round(h / (w * 0.17)), st = h / n; let s = `<ellipse cx="${cx + 5}" cy="${base + 3}" rx="${w * 0.62}" ry="${ry * 1.3}" fill="#000" opacity=".28"/>`;
+  for (let i = 0; i < n; i++) { const y = base - i * st; s += `<path d="M${cx - w / 2},${y - st} V${y} A${w / 2},${ry} 0 0 0 ${cx + w / 2},${y} V${y - st} Z" fill="${i % 2 ? "#E0A21B" : "#F7BE3C"}" stroke="#8A5D05" stroke-width="1.2"/>`; }
+  return s + `<ellipse cx="${cx}" cy="${base - h}" rx="${w / 2}" ry="${ry}" fill="#FFDF7E" stroke="#8A5D05" stroke-width="1.4"/><ellipse cx="${cx}" cy="${base - h}" rx="${w * 0.33}" ry="${ry * 0.6}" fill="none" stroke="#C98F16" stroke-width="1.4"/>`;
+}
+const css = `*{box-sizing:border-box}.wrap{position:relative;width:1200px;height:630px;background:#08281F;font-family:Inter;color:#fff;overflow:hidden}
+svg{position:absolute;left:0;top:0}h1{position:absolute;left:44px;top:32px;margin:0;font-size:62px;font-weight:900;letter-spacing:-2px;line-height:1}h1 span{color:#FFD566}
+.sub{position:absolute;left:46px;font-weight:600;color:#B9DCCB;line-height:1.3}.avg{position:absolute;left:46px;font-weight:700;color:#B9DCCB}.avg b{display:block;color:#fff;font-weight:900;letter-spacing:-2px;line-height:1.05}
+.src{position:absolute;left:46px;bottom:14px;font-size:14px;color:#9CC4B1}.logo{position:absolute;right:40px;top:26px;font-size:18px;font-weight:900}
+text{font-family:Inter;paint-order:stroke;stroke:#08281F;stroke-linejoin:round}`;
+// pos: [x, y] frame px of the stack base; anchor line drawn to the province when `line` is set
+function build({ S, OX, OY, pos, w, k, nf, vf }) {
+  let shapes = "", over = "";
+  for (const [n, p] of Object.entries(MAP.provinces)) shapes += `<path d="${p.d}" fill="${fill(D[n])}" stroke="#08281F" stroke-width="${2 / S}" stroke-linejoin="round"/>`;
+  for (const [n, [x, y, label, line]] of Object.entries(pos)) {
+    const p = MAP.provinces[n], v = D[n];
+    if (line) over += `<path d="M${OX + p.cx * S},${OY + p.cy * S} L${x},${y - 8}" stroke="#FFD566" stroke-width="2"/><circle cx="${OX + p.cx * S}" cy="${OY + p.cy * S}" r="4" fill="#FFD566"/>`;
+    over += stack(x, y, w, v * k) + `<text x="${x}" y="${y + w * 0.17 + vf * 0.86}" text-anchor="middle" font-size="${vf}" font-weight="900" fill="#fff" stroke-width="6" letter-spacing="-.8">${money(v)}</text><text x="${x}" y="${y + w * 0.17 + vf * 0.86 + nf * 1.02}" text-anchor="middle" font-size="${nf}" font-weight="800" fill="#FFE39A" stroke-width="5">${label}</text>`;
   }
-  const y = BASE - h;
-  return s + `<ellipse cx="${cx}" cy="${y}" rx="${w/2}" ry="${ry}" fill="#FFD566" stroke="#9A6A08" stroke-width="2"/><ellipse cx="${cx}" cy="${y}" rx="${w*0.36}" ry="${ry*0.68}" fill="none" stroke="#C98F16" stroke-width="2"/>`;
+  return `<svg width="1200" height="630"><g transform="translate(${OX},${OY}) scale(${S})">${shapes}</g>${over}</svg>`;
 }
-function chart(rows, { w, scale, vf, lf, x0, x1, full }) {
-  const g = (x1 - x0) / rows.length;
-  return rows.map(([name, code, v], i) => {
-    const cx = x0 + g * (i + 0.5), h = v * scale;
-    return stack(cx, w, h) + `<text x="${cx}" y="${BASE-h-w*0.15-12}" text-anchor="middle" font-size="${vf}" font-weight="900" fill="#fff">${money(v)}</text><text x="${cx}" y="${BASE+w*0.15+lf*0.95}" text-anchor="middle" font-size="${lf}" font-weight="800" fill="#D7F5E6">${full ? code : name}</text>`;
-  }).join("");
-}
-const css = `*{box-sizing:border-box}.wrap{position:relative;width:1200px;height:630px;background:#0B3D2E;font-family:Inter;color:#fff;overflow:hidden}
-h1{position:absolute;left:44px;top:26px;margin:0;font-size:56px;font-weight:900;letter-spacing:-1.6px;line-height:1}h1 span{color:#FFD566}
-.sub{position:absolute;left:46px;top:94px;font-size:23px;font-weight:600;color:#B9DCCB}svg{position:absolute;left:0;top:0}
-.foot{position:absolute;left:46px;right:46px;bottom:12px;display:flex;justify-content:space-between;font-size:15px;color:#9CC4B1}.foot b{color:#fff}`;
-const page = (title, sub, svg) => `<div class="wrap"><svg width="1200" height="630">${svg}</svg><h1>${title}</h1><div class="sub">${sub}</div><div class="foot"><span>Data: Statistics Canada, October 2026 (preliminary), incl. overtime, seasonally adjusted</span><b>viszlyn.io</b></div></div>`;
-await renderHero({ slug: "canada-average-weekly-earnings-2026-full", css, body: page("Average <span>Weekly Pay</span> Across Canada", "Before deductions, all 13 provinces and territories. Canada average: $1,360", chart(D, { w: 68, scale: 0.182, vf: 24, lf: 27, x0: 30, x1: 1170, full: true })) });
-BASE = 528;
-await renderHero({ slug: "canada-average-weekly-earnings-2026", css, body: page("Where Canada's <span>Pay Is Highest</span>", "Average weekly earnings, top 6 of 13. Canada average: $1,360", chart(D.slice(0, 6).map(([n, c, v]) => [{ NT: "NWT", BC: "B.C." }[c] ?? n, c, v]), { w: 142, scale: 0.165, vf: 50, lf: 33, x0: 30, x1: 1170 })) });
+const foot = `<div class="src">Data: Statistics Canada, October 2026 (preliminary), incl. overtime · Map: Natural Earth</div><div class="logo">viszlyn.io</div>`;
+await renderHero({ slug: "canada-average-weekly-earnings-2026-full", css, body: `<div class="wrap">${build({ S: 0.78, OX: 345, OY: -72, w: 38, k: 0.036, nf: 18, vf: 25, pos: {
+  Yukon: [408, 196, "Yukon"], "Northwest Territories": [512, 222, "NWT"], Nunavut: [660, 212, "Nunavut"],
+  "British Columbia": [424, 352, "B.C."], Alberta: [511, 400, "Alberta"], Saskatchewan: [592, 440, "Sask."], Manitoba: [671, 400, "Manitoba"],
+  Ontario: [768, 470, "Ontario"], Quebec: [915, 400, "Quebec"], "Newfoundland and Labrador": [1036, 322, "N.L."],
+  "New Brunswick": [925, 566, "N.B.", 1], "Nova Scotia": [1032, 566, "N.S.", 1], "Prince Edward Island": [1134, 540, "P.E.I.", 1] } })}
+<h1 style="font-size:55px">Average<br><span>Weekly Pay</span></h1><div class="sub" style="top:156px;font-size:21px;width:270px">Across Canada, before deductions (C$)</div><div class="avg" style="top:440px;font-size:20px">Canada average<b style="font-size:58px">$1,360</b></div>${foot}</div>` });
+await renderHero({ slug: "canada-average-weekly-earnings-2026", css, body: `<div class="wrap">${build({ S: 0.8, OX: 380, OY: -86, w: 62, k: 0.047, nf: 32, vf: 52, pos: {
+  Yukon: [462, 176, "Yukon"], "Northwest Territories": [628, 214, "NWT"], Nunavut: [800, 176, "Nunavut"],
+  "British Columbia": [424, 372, "B.C."], Alberta: [554, 462, "Alberta"], Ontario: [820, 480, "Ontario"] } })}
+<h1 style="font-size:66px">Where<br>Pay Is<br><span>Highest</span></h1><div class="sub" style="top:246px;font-size:25px;width:290px">Average weekly pay, Canada's top 6</div>${foot}</div>` });
