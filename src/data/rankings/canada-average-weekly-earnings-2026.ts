@@ -10,7 +10,7 @@ export const canadaAverageWeeklyEarnings2026: RankingArticle = {
   twitterDescription: "Nunavut $1,899, Alberta $1,417, Ontario $1,395, PEI $1,192. All 13 provinces and territories ranked (Statistics Canada).",
   eyebrow: "Money",
   title: "Average Weekly Earnings by Province and Territory in Canada (October 2026)",
-  dek: "The average Canadian employee earned $1,359.63 a week before deductions in October 2026, up 3.8% in a year. The three territories are on top, and Alberta has overtaken Ontario as the highest-ranked province.",
+  dek: "Average weekly earnings for employees in Canada were $1,359.63 before deductions in October 2026, up 3.8% in a year. The three territories are on top, and Alberta has overtaken Ontario as the highest-ranked province.",
   publishedDate: "December 23, 2026",
   lastUpdated: "December 23, 2026",
   dataPeriod: "October 2026, preliminary (released December 23, 2026)",
@@ -23,7 +23,7 @@ export const canadaAverageWeeklyEarnings2026: RankingArticle = {
   introParagraph: "This ranking uses Statistics Canada's Survey of Employment, Payrolls and Hours, published on December 23, 2026. It covers employees on a payroll, both full-time and part-time, and the amounts are seasonally adjusted. Six of the 13 provinces and territories are above the Canadian average. Every one of them went up over the year, from 0.8% in the Northwest Territories to 6.9% in Nunavut.",
   calloutBox: {
     label: "What this number includes, and what it leaves out",
-    body: "Average weekly earnings are gross taxable pay, including overtime, before tax and other deductions, divided by the number of employees. Part-time workers are included, which pulls the average down in places and industries with more part-time jobs. Self-employed people and farm employees are not included. An average is also not a typical wage: a small number of high earners can lift it. And it doesn't show how far the money goes, because prices differ across the country.",
+    body: "Average weekly earnings are gross taxable pay, including overtime, before tax and other deductions, divided by the number of employees. Part-time workers are included, which can lower the average in places and industries with more part-time jobs. Self-employed people and farm employees are not included. An average is also not a typical wage: a small number of high earners can lift it. And it doesn't show how far the money goes, because prices differ across the country.",
   },
   extraCallouts: [
     {
@@ -488,7 +488,7 @@ export const canadaAverageWeeklyEarnings2026: RankingArticle = {
       },
       {
         rank: "16",
-        name: "Administrative and support, waste management",
+        name: "Administrative and support, waste management and remediation services",
         value: "$1,180.51",
         secondary: "+7.7%",
       },

@@ -23,7 +23,7 @@ export const wineConsumptionPerPerson2025: RankingArticle = {
   introParagraph: "This ranking uses the OIV's State of the World Wine Sector in 2025, published in May 2026. The world drank an estimated 208 million hectolitres of wine in 2025, down 2.7% on 2024 and 14% lower than in 2018. One hectolitre is 100 litres. Consumption fell in nine of the ten biggest markets. In this per-person top 10, only Portugal, Austria, Czechia and Romania drank more wine in total than the year before.",
   calloutBox: {
     label: "Why this is a ranking of 20 countries, not the whole world",
-    body: "The OIV publishes per-person figures only for the 20 countries that drink the most wine in total, each above 2 million hectolitres a year. A smaller country could have a higher figure per person and would not appear here. So Portugal is No. 1 among the big wine markets, which is not the same as No. 1 in the world.",
+    body: "The OIV publishes per-person figures only for the 20 countries that drink the most wine in total, each at 2 million hectolitres a year or more. A smaller country could have a higher figure per person and would not appear here. So Portugal is No. 1 among the big wine markets, which is not the same as No. 1 in the world.",
   },
   extraCallouts: [
     {
@@ -509,15 +509,19 @@ export const wineConsumptionPerPerson2025: RankingArticle = {
     dataPeriod: "2025 (preliminary)",
     lastUpdated: "December 23, 2026",
     sources: "International Organisation of Vine and Wine (OIV), State of the World Wine Sector in 2025 (May 2026)",
-    methodology: "Countries are ranked by litres of wine per person aged 15 and over, as published by the OIV for the 20 countries with total consumption above 2 million hectolitres in 2025. The 2025 figures are preliminary and the 2024 figures are provisional. The percentage changes shown are for each country's total consumption, not per person; the OIV does not give a per-person change. Bottle figures assume a standard 750 ml bottle and are Viszlyn calculations. For Germany we use the report's 17.8 million hectolitres; the OIV's slides show 17.9.",
+    methodology: "Countries are ranked by litres of wine per person aged 15 and over, as published by the OIV for the 20 countries with total consumption of 2 million hectolitres or more in 2025. The per-person figures are on slide 15 of the OIV presentation; the total-consumption figures and changes are in Table 3 (page 16) of the OIV report. The 2025 figures are preliminary and the 2024 figures are provisional. The percentage changes shown are for each country's total consumption, not per person; the OIV does not give a per-person change. Bottle figures assume a standard 750 ml bottle and are Viszlyn calculations. For Germany we use the report's 17.8 million hectolitres; the OIV's slides show 17.9.",
     sourceLinks: [
       {
-        label: "OIV: State of the World Wine Sector in 2025 (report, PDF)",
+        label: "OIV report, May 12, 2026 (total consumption: Table 3, page 16, PDF)",
         href: "https://www.oiv.int/sites/default/files/2026-05/OIV-State_of_the_World_Wine_Sector_in_2025_1.pdf",
       },
       {
-        label: "OIV: State of the World Wine Sector in 2025 (slides, PDF)",
+        label: "OIV presentation, May 12, 2026 (per-person consumption: slide 15, PDF)",
         href: "https://www.oiv.int/sites/default/files/2026-05/OIV_State_of_the_World_Wine_Sector_in_2025_PPT.pdf",
+      },
+      {
+        label: "Kirin Holdings: Global Beer Consumption by Country in 2024 (beer comparison only)",
+        href: "https://www.kirinholdings.com/en/newsroom/release/2025/1222_01.html",
       },
     ],
   },
