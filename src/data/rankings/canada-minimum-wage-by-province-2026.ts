@@ -269,6 +269,7 @@ export const canadaMinimumWageByProvince2026: RankingArticle = {
   ],
 
   relatedLinks: [
+    { title: "Average Weekly Earnings by Province and Territory in Canada (October 2026)", href: "/rankings/canada-average-weekly-earnings-2026" },
     { title: "Canada's 15 Fastest-Growing Cities by Population Growth", href: "/rankings/canada-fastest-growing-cities-2026" },
     { title: "Canada's 20 Largest Cities by Population", href: "/rankings/canada-largest-cities-2026" },
     { title: "The 10 Highest-Paying Jobs in Canada Among Occupations Reviewed in 2026", href: "/rankings/highest-paying-jobs-canada-2026" },
