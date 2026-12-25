@@ -20,10 +20,10 @@ export const salaryNeededToBuyAHomeCanada2026: RankingArticle = {
     alt: "Map of Canada with a house on each province, taller where a higher salary is needed to buy a typical home with 20% down: British Columbia $160,400, Ontario $139,600, Quebec $108,400, Alberta $101,100, Nova Scotia $88,300, Manitoba $80,400, Prince Edward Island $79,500, Saskatchewan $79,400, Newfoundland and Labrador $77,100, New Brunswick $72,700. Canada overall: $125,400. Viszlyn calculation; no data for the territories.",
   },
   quickAnswer: "To buy a typical home in Canada with 20% down, you need to earn about $125,400 a year before tax. British Columbia needs the most, at about $160,400, followed by Ontario ($139,600), Quebec ($108,400) and Alberta ($101,100). New Brunswick needs the least, at about $72,700. These are Viszlyn calculations based on November 2026 benchmark prices from the Canadian Real Estate Association (CREA), the federal mortgage stress test and a 25-year mortgage.",
-  introParagraph: "This ranking starts with the price of a typical home in each province and works backwards to the income needed to qualify for the mortgage. The same rules are used everywhere: 20% down, 25 years to pay, and no more than 39% of income going to housing costs. The salary is the total for everyone on the mortgage, so a couple can add their incomes together. Yukon, the Northwest Territories and Nunavut are not included because CREA does not publish the same benchmark price for them.",
+  introParagraph: "This ranking starts with the price of a typical home in each province and works backwards to an estimate of the income needed to afford it. The same rules are used everywhere: 20% down, 25 years to pay, and no more than 39% of income going to housing costs. It is an estimate for comparing provinces, not a mortgage approval. The salary is the total for everyone on the mortgage, so a couple can add their incomes together. Yukon, the Northwest Territories and Nunavut are not included because CREA does not publish the same benchmark price for them.",
   calloutBox: {
     label: "One salary, two salaries",
-    body: "In every province, the salary needed is higher than one average salary. New Brunswick comes closest, at 1.11 average salaries, then Newfoundland and Labrador at 1.13 and Saskatchewan at 1.15. Two average salaries are enough in nine of the 10 provinces. The exception is British Columbia, where it takes 2.25. Average salary here means Statistics Canada's average weekly earnings for October 2026, multiplied by 52. It includes part-time workers, so many full-time workers earn more.",
+    body: "In every province, the salary needed is higher than one average salary. New Brunswick comes closest, at 1.11 average salaries, then Newfoundland and Labrador at 1.13 and Saskatchewan at 1.15. Two average salaries are enough in nine of the 10 provinces. The exception is British Columbia, where it takes 2.25. Average salary here means Statistics Canada's average weekly earnings for October 2026, multiplied by 52. It includes part-time workers, so it is not a full-time salary.",
   },
   extraCallouts: [
     {
@@ -108,7 +108,7 @@ export const salaryNeededToBuyAHomeCanada2026: RankingArticle = {
       earnings: "$72,700 a year",
       category: "Province",
       origin: "Typical home: $330,800 · 20% down: $66,160",
-      blurb: "A typical home in New Brunswick costs $330,800. With 20% down, you would need to earn about $72,700 a year before tax to qualify. The average salary there works out to about $65,700, so it takes 1.11 average salaries. The mortgage payment would be about $1,499 a month at 4.73%.",
+      blurb: "A typical home in New Brunswick costs $330,800. With 20% down, you would need to earn about $72,700 a year before tax to keep housing costs within 39% of your income. The average salary there works out to about $65,700, so it takes 1.11 average salaries. The mortgage payment would be about $1,499 a month at 4.73%.",
       standoutFact: "New Brunswick is the closest to being affordable on one average salary, but it is still about $6,900 short.",
       sourceTag: "Viszlyn calculation from CREA benchmark prices (November 2026), Bank of Canada, CMHC and Statistics Canada data",
       image: {
@@ -129,7 +129,7 @@ export const salaryNeededToBuyAHomeCanada2026: RankingArticle = {
       earnings: "$77,100 a year",
       category: "Province",
       origin: "Typical home: $356,900 · 20% down: $71,380",
-      blurb: "A typical home in Newfoundland and Labrador costs $356,900. With 20% down, you would need to earn about $77,100 a year before tax to qualify. The average salary there works out to about $67,900, so it takes 1.13 average salaries. The mortgage payment would be about $1,617 a month at 4.73%.",
+      blurb: "A typical home in Newfoundland and Labrador costs $356,900. With 20% down, you would need to earn about $77,100 a year before tax to keep housing costs within 39% of your income. The average salary there works out to about $67,900, so it takes 1.13 average salaries. The mortgage payment would be about $1,617 a month at 4.73%.",
       standoutFact: "Newfoundland and Labrador had the biggest price rise in this list: its benchmark price was up 9.3% from November 2025.",
       sourceTag: "Viszlyn calculation from CREA benchmark prices (November 2026), Bank of Canada, CMHC and Statistics Canada data",
       image: {
@@ -150,7 +150,7 @@ export const salaryNeededToBuyAHomeCanada2026: RankingArticle = {
       earnings: "$79,400 a year",
       category: "Province",
       origin: "Typical home: $370,600 · 20% down: $74,120",
-      blurb: "A typical home in Saskatchewan costs $370,600. With 20% down, you would need to earn about $79,400 a year before tax to qualify. The average salary there works out to about $69,200, so it takes 1.15 average salaries. The mortgage payment would be about $1,679 a month at 4.73%.",
+      blurb: "A typical home in Saskatchewan costs $370,600. With 20% down, you would need to earn about $79,400 a year before tax to keep housing costs within 39% of your income. The average salary there works out to about $69,200, so it takes 1.15 average salaries. The mortgage payment would be about $1,679 a month at 4.73%.",
       standoutFact: "Saskatchewan's typical home costs $6,000 less than Manitoba's, while its average pay is about $4,800 a year higher.",
       sourceTag: "Viszlyn calculation from CREA benchmark prices (November 2026), Bank of Canada, CMHC and Statistics Canada data",
       image: {
@@ -171,7 +171,7 @@ export const salaryNeededToBuyAHomeCanada2026: RankingArticle = {
       earnings: "$79,500 a year",
       category: "Province",
       origin: "Typical home: $371,400 · 20% down: $74,280",
-      blurb: "A typical home in Prince Edward Island costs $371,400. With 20% down, you would need to earn about $79,500 a year before tax to qualify. The average salary there works out to about $62,000, so it takes 1.28 average salaries. The mortgage payment would be about $1,683 a month at 4.73%.",
+      blurb: "A typical home in Prince Edward Island costs $371,400. With 20% down, you would need to earn about $79,500 a year before tax to keep housing costs within 39% of your income. The average salary there works out to about $62,000, so it takes 1.28 average salaries. The mortgage payment would be about $1,683 a month at 4.73%.",
       standoutFact: "Prince Edward Island has the lowest average pay in Canada, so a home takes about 1.28 average salaries, more than in Manitoba or Saskatchewan.",
       sourceTag: "Viszlyn calculation from CREA benchmark prices (November 2026), Bank of Canada, CMHC and Statistics Canada data",
       image: {
@@ -192,7 +192,7 @@ export const salaryNeededToBuyAHomeCanada2026: RankingArticle = {
       earnings: "$80,400 a year",
       category: "Province",
       origin: "Typical home: $376,600 · 20% down: $75,320",
-      blurb: "A typical home in Manitoba costs $376,600. With 20% down, you would need to earn about $80,400 a year before tax to qualify. The average salary there works out to about $64,400, so it takes 1.25 average salaries. The mortgage payment would be about $1,706 a month at 4.73%.",
+      blurb: "A typical home in Manitoba costs $376,600. With 20% down, you would need to earn about $80,400 a year before tax to keep housing costs within 39% of your income. The average salary there works out to about $64,400, so it takes 1.25 average salaries. The mortgage payment would be about $1,706 a month at 4.73%.",
       standoutFact: "Manitoba, Prince Edward Island and Saskatchewan are almost tied. Only about $1,000 separates the three.",
       sourceTag: "Viszlyn calculation from CREA benchmark prices (November 2026), Bank of Canada, CMHC and Statistics Canada data",
       image: {
@@ -213,8 +213,8 @@ export const salaryNeededToBuyAHomeCanada2026: RankingArticle = {
       earnings: "$88,300 a year",
       category: "Province",
       origin: "Typical home: $423,800 · 20% down: $84,760",
-      blurb: "A typical home in Nova Scotia costs $423,800. With 20% down, you would need to earn about $88,300 a year before tax to qualify. The average salary there works out to about $64,000, so it takes 1.38 average salaries. The mortgage payment would be about $1,920 a month at 4.73%.",
-      standoutFact: "Nova Scotia is the most expensive province in Atlantic Canada on this list, about $15,700 above New Brunswick.",
+      blurb: "A typical home in Nova Scotia costs $423,800. With 20% down, you would need to earn about $88,300 a year before tax to keep housing costs within 39% of your income. The average salary there works out to about $64,000, so it takes 1.38 average salaries. The mortgage payment would be about $1,920 a month at 4.73%.",
+      standoutFact: "Nova Scotia needs the highest salary in Atlantic Canada, about $15,700 a year more than New Brunswick.",
       sourceTag: "Viszlyn calculation from CREA benchmark prices (November 2026), Bank of Canada, CMHC and Statistics Canada data",
       image: {
         src: "/rankings/salary-needed-to-buy-a-home-canada-2026/nova-scotia.webp",
@@ -234,7 +234,7 @@ export const salaryNeededToBuyAHomeCanada2026: RankingArticle = {
       earnings: "$101,100 a year",
       category: "Province",
       origin: "Typical home: $499,900 · 20% down: $99,980",
-      blurb: "A typical home in Alberta costs $499,900. With 20% down, you would need to earn about $101,100 a year before tax to qualify. The average salary there works out to about $73,700, so it takes 1.37 average salaries. The mortgage payment would be about $2,265 a month at 4.73%.",
+      blurb: "A typical home in Alberta costs $499,900. With 20% down, you would need to earn about $101,100 a year before tax to keep housing costs within 39% of your income. The average salary there works out to about $73,700, so it takes 1.37 average salaries. The mortgage payment would be about $2,265 a month at 4.73%.",
       standoutFact: "Alberta has the highest average pay of any province, but its typical home still needs about 1.4 average salaries.",
       sourceTag: "Viszlyn calculation from CREA benchmark prices (November 2026), Bank of Canada, CMHC and Statistics Canada data",
       image: {
@@ -255,7 +255,7 @@ export const salaryNeededToBuyAHomeCanada2026: RankingArticle = {
       earnings: "$108,400 a year",
       category: "Province",
       origin: "Typical home: $543,000 · 20% down: $108,600",
-      blurb: "A typical home in Quebec costs $543,000. With 20% down, you would need to earn about $108,400 a year before tax to qualify. The average salary there works out to about $67,900, so it takes 1.60 average salaries. The mortgage payment would be about $2,460 a month at 4.73%.",
+      blurb: "A typical home in Quebec costs $543,000. With 20% down, you would need to earn about $108,400 a year before tax to keep housing costs within 39% of your income. The average salary there works out to about $67,900, so it takes 1.60 average salaries. The mortgage payment would be about $2,460 a month at 4.73%.",
       standoutFact: "Quebec's typical home costs $185,400 less than Ontario's, and the salary needed is about $31,200 lower.",
       sourceTag: "Viszlyn calculation from CREA benchmark prices (November 2026), Bank of Canada, CMHC and Statistics Canada data",
       image: {
@@ -276,7 +276,7 @@ export const salaryNeededToBuyAHomeCanada2026: RankingArticle = {
       earnings: "$139,600 a year",
       category: "Province",
       origin: "Typical home: $728,400 · 20% down: $145,680",
-      blurb: "A typical home in Ontario costs $728,400. With 20% down, you would need to earn about $139,600 a year before tax to qualify. The average salary there works out to about $72,500, so it takes 1.93 average salaries. The mortgage payment would be about $3,300 a month at 4.73%.",
+      blurb: "A typical home in Ontario costs $728,400. With 20% down, you would need to earn about $139,600 a year before tax to keep housing costs within 39% of your income. The average salary there works out to about $72,500, so it takes 1.93 average salaries. The mortgage payment would be about $3,300 a month at 4.73%.",
       standoutFact: "Two average Ontario salaries come to about $145,000, only about $5,400 more than the salary needed.",
       sourceTag: "Viszlyn calculation from CREA benchmark prices (November 2026), Bank of Canada, CMHC and Statistics Canada data",
       image: {
@@ -297,7 +297,7 @@ export const salaryNeededToBuyAHomeCanada2026: RankingArticle = {
       earnings: "$160,400 a year",
       category: "Province",
       origin: "Typical home: $852,000 · 20% down: $170,400",
-      blurb: "A typical home in British Columbia costs $852,000. With 20% down, you would need to earn about $160,400 a year before tax to qualify. The average salary there works out to about $71,200, so it takes 2.25 average salaries. The mortgage payment would be about $3,860 a month at 4.73%.",
+      blurb: "A typical home in British Columbia costs $852,000. With 20% down, you would need to earn about $160,400 a year before tax to keep housing costs within 39% of your income. The average salary there works out to about $71,200, so it takes 2.25 average salaries. The mortgage payment would be about $3,860 a month at 4.73%.",
       standoutFact: "B.C. is the only province where two average salaries are not enough. Two people on the provincial average would earn about $142,500 together, which is about $17,900 short.",
       sourceTag: "Viszlyn calculation from CREA benchmark prices (November 2026), Bank of Canada, CMHC and Statistics Canada data",
       image: {
@@ -317,7 +317,7 @@ export const salaryNeededToBuyAHomeCanada2026: RankingArticle = {
     title: "How many average salaries does a typical home take?",
     intro: "The salary needed divided by the average salary in the same province. The order changes a little from the main ranking, because pay is different too.",
     valueLabel: "Average salaries needed",
-    secondaryLabel: "Average salary",
+    secondaryLabel: "Average pay x 52 weeks",
     rows: [
       {
         rank: "1",
