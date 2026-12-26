@@ -254,6 +254,7 @@ export const canadaNonMortgageDebtByProvince2026: RankingArticle = {
   ],
 
   relatedLinks: [
+    { title: "The Salary You Need to Buy a Home in Every Canadian Province", href: "/rankings/salary-needed-to-buy-a-home-canada-2026" },
     { title: "The Countries With the Most Government Debt Per Person in 2026", href: "/rankings/government-debt-per-person-2026" },
     { title: "The 10 Canadian Cities With the Highest Average Credit Scores in 2026", href: "/rankings/average-credit-score-canada-cities-2026" },
     { title: "The 10 Indian States With the Highest Debt (2025-26)", href: "/rankings/indian-states-highest-debt-2025-26" },
