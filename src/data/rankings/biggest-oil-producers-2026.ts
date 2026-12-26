@@ -210,5 +210,6 @@ export const biggestOilProducers2026: RankingArticle = {
     { title: "The Economies With the Biggest Current Account Surpluses in 2026", href: "/rankings/biggest-current-account-surpluses-2026" },
     { title: "Who Owns America's Debt? The 10 Biggest Foreign Holders of US Treasuries", href: "/rankings/foreign-holders-us-treasuries-2026" },
     { title: "The World's 10 Biggest Arms Exporters, 2021–2025", href: "/rankings/biggest-arms-exporters-2026" },
+    { title: "The World's 10 Biggest Car-Producing Countries", href: "/rankings/biggest-car-producing-countries-2026" },
   ],
 };

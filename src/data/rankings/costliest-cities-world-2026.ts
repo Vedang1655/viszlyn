@@ -219,5 +219,6 @@ export const costliestCitiesWorld2026: RankingArticle = {
       title: "The 10 Richest People in the World",
       href: "/rankings/richest-people-2026",
     },
+    { title: "The 20 Tallest Buildings in the World", href: "/rankings/tallest-buildings-world-2026" },
   ],
 };

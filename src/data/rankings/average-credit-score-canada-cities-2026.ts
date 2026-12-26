@@ -219,5 +219,6 @@ export const averageCreditScoreCanadaCities2026: RankingArticle = {
     { title: "The 10 Highest-Paying Jobs in Canada Among Occupations Reviewed in 2026", href: "/rankings/highest-paying-jobs-canada-2026" },
     { title: "The 10 Costliest Cities in the World in 2026", href: "/rankings/costliest-cities-world-2026" },
     { title: "The 6 Countries Where Rent Takes the Biggest Share of Income", href: "/rankings/highest-rent-burden-countries-2026" },
+    { title: "Ontario's 10 Fastest-Growing Cities", href: "/rankings/ontario-fastest-growing-cities-2026" },
   ],
 };

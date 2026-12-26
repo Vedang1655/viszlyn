@@ -236,5 +236,6 @@ export const highestEarningCreators2026: RankingArticle = {
     { title: "The World's Most Valuable Companies", href: "/rankings/worlds-most-valuable-companies-2026" },
     { title: "Highest-Paid Athletes in 2026", href: "/rankings/highest-paid-athletes-2026" },
     { title: "Richest People in the World", href: "/rankings/richest-people-2026" },
+    { title: "The 10 Best-Selling Video Games of All Time", href: "/rankings/best-selling-video-games-2026" },
   ],
 };

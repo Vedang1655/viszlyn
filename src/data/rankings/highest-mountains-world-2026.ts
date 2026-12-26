@@ -246,5 +246,6 @@ export const highestMountainsWorld2026: RankingArticle = {
     { title: "The 10 Countries With the Most Time Zones", href: "/rankings/countries-with-most-time-zones-2026" },
     { title: "The 10 Countries With the Most Satellites in Orbit", href: "/rankings/countries-most-satellites-in-orbit-2026" },
     { title: "The 15 Most Populous Countries in the World in 2026", href: "/rankings/most-populous-countries-2026" },
+    { title: "The 20 Tallest Buildings in the World", href: "/rankings/tallest-buildings-world-2026" },
   ],
 };

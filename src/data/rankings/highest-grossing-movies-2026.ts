@@ -186,5 +186,6 @@ export const highestGrossingMovies2026: RankingArticle = {
 
   relatedLinks: [
     { title: "The 10 Biggest Entertainment Launches Ever", href: "/rankings/biggest-entertainment-launches-2026" },
+    { title: "The 10 Best-Selling Video Games of All Time", href: "/rankings/best-selling-video-games-2026" },
   ],
 };

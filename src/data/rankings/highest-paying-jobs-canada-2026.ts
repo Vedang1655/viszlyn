@@ -198,5 +198,6 @@ export const highestPayingJobsCanada2026: RankingArticle = {
     { title: "Canada's 20 Largest Cities by Population", href: "/rankings/canada-largest-cities-2026" },
     { title: "Canada's Minimum Wage by Province and Territory in 2026", href: "/rankings/canada-minimum-wage-by-province-2026" },
     { title: "The 10 Highest-Paid CEOs in 2026", href: "/rankings/highest-paid-ceos-2026" },
+    { title: "Ontario's 10 Fastest-Growing Cities", href: "/rankings/ontario-fastest-growing-cities-2026" },
   ],
 };
