@@ -248,5 +248,6 @@ export const mostStreamedArtistsSpotify2026: RankingArticle = {
     { title: "The 10 Biggest Entertainment Launches Ever", href: "/rankings/biggest-entertainment-launches-2026" },
     { title: "The 10 Highest-Earning Creators in 2026", href: "/rankings/highest-earning-creators-2026" },
     { title: "The 10 Best-Selling Video Games in the US (2026 So Far)", href: "/rankings/best-selling-video-games-of-2026" },
+    { title: "The 10 Best-Selling Video Games of All Time", href: "/rankings/best-selling-video-games-2026" },
   ],
 };

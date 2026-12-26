@@ -233,5 +233,6 @@ export const mostInfluentialCitiesWorld2026: RankingArticle = {
     { title: "The 10 Costliest Cities in the World in 2026", href: "/rankings/costliest-cities-world-2026" },
     { title: "Canada's 20 Largest Cities by Population", href: "/rankings/canada-largest-cities-2026" },
     { title: "The 10 Busiest Airports in the World in 2026", href: "/rankings/busiest-airports-world-2026" },
+    { title: "The 20 Tallest Buildings in the World", href: "/rankings/tallest-buildings-world-2026" },
   ],
 };

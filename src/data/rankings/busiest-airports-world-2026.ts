@@ -223,5 +223,6 @@ export const busiestAirportsWorld2026: RankingArticle = {
     { title: "The 10 Most Visited Countries in the World", href: "/rankings/most-visited-countries-2026" },
     { title: "The World's Most Powerful Passports in 2026", href: "/rankings/most-powerful-passports-2026" },
     { title: "The 10 Largest Economies in the World in 2026", href: "/rankings/largest-economies-world-2026" },
+    { title: "The 20 Tallest Buildings in the World", href: "/rankings/tallest-buildings-world-2026" },
   ],
 };

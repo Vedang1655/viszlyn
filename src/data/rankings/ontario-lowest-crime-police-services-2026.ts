@@ -210,5 +210,6 @@ export const ontarioLowestCrimePoliceServices2026: RankingArticle = {
     { title: "The 10 Canadian Cities With the Highest Average Credit Scores in 2026", href: "/rankings/average-credit-score-canada-cities-2026" },
     { title: "Canada's Minimum Wage by Province and Territory in 2026", href: "/rankings/canada-minimum-wage-by-province-2026" },
     { title: "The 10 Highest-Paying Jobs in Canada Among Occupations Reviewed in 2026", href: "/rankings/highest-paying-jobs-canada-2026" },
+    { title: "Ontario's 10 Fastest-Growing Cities", href: "/rankings/ontario-fastest-growing-cities-2026" },
   ],
 };

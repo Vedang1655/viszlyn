@@ -198,5 +198,6 @@ export const indiaMostPopulousCities2026: RankingArticle = {
       title: "The 10 Richest People in the World",
       href: "/rankings/richest-people-2026",
     },
+    { title: "The 10 Indian States With the Highest Debt (2025-26)", href: "/rankings/indian-states-highest-debt-2025-26" },
   ],
 };

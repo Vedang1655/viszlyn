@@ -230,5 +230,6 @@ export const mostExpensiveNewCars2026: RankingArticle = {
     { title: "The World's 10 Biggest Oil Producers in 2025", href: "/rankings/biggest-oil-producers-2026" },
     { title: "Who Owns America's Debt? The 10 Biggest Foreign Holders of US Treasuries", href: "/rankings/foreign-holders-us-treasuries-2026" },
     { title: "The 10 Cities With the Most Billionaires in 2026", href: "/rankings/cities-with-most-billionaires-2026" },
+    { title: "The World's 10 Biggest Car-Producing Countries", href: "/rankings/biggest-car-producing-countries-2026" },
   ],
 };

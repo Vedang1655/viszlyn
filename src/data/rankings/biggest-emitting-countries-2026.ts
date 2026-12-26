@@ -220,5 +220,6 @@ export const biggestEmittingCountries2026: RankingArticle = {
     { title: "The 10 Largest Economies in the World in 2026", href: "/rankings/largest-economies-world-2026" },
     { title: "The World's 10 Biggest Military Spenders in 2025", href: "/rankings/biggest-military-spenders-2026" },
     { title: "The 20 Countries with the Highest GDP Per Capita in 2026", href: "/rankings/richest-countries-gdp-per-capita-2026" },
+    { title: "The World's 10 Biggest Car-Producing Countries", href: "/rankings/biggest-car-producing-countries-2026" },
   ],
 };
