@@ -261,6 +261,7 @@ export const canadaFastestGrowingCities2026: RankingArticle = {
   ],
 
   relatedLinks: [
+    { title: "Where New-Home Prices Fell the Most in Canada", href: "/rankings/new-home-prices-canada-cities-2026" },
     { title: "Canada's 20 Largest Cities by Population", href: "/rankings/canada-largest-cities-2026" },
     { title: "Ontario's 10 Fastest-Growing Cities by Population Growth", href: "/rankings/ontario-fastest-growing-cities-2026" },
     { title: "Canada's Minimum Wage by Province and Territory in 2026", href: "/rankings/canada-minimum-wage-by-province-2026" },
