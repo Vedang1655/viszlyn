@@ -456,6 +456,7 @@ export const salaryNeededToBuyAHomeCanada2026: RankingArticle = {
     },
   ],
   relatedLinks: [
+    { title: "Where New-Home Prices Fell the Most in Canada", href: "/rankings/new-home-prices-canada-cities-2026" },
     {
       title: "Average Weekly Earnings by Province and Territory in Canada (October 2026)",
       href: "/rankings/canada-average-weekly-earnings-2026",

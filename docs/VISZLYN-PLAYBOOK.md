@@ -38,6 +38,8 @@ Don't build when Vedang only *shows* something (a brief, a plan, a reference). B
   3. Second-hand copies (Visual Capitalist, other infographic pages, blogs, social posts, news summaries): ideas only, never the source.
 - Never-changing rule: take numbers from the original source itself, never from VC's or another page's copy.
 - Guards: never mix tiers inside one ranking without labelling each figure; if a Tier 2 source contradicts itself (e.g. different same-day figures), use one dated snapshot and say so, or wait.
+- **Check the licence before building.** CREA's terms (checked Dec 27, 2026) don't allow publishing its MLS HPI prices without written consent: don't use CREA prices in new work unless consent arrives. OK to publish with credit: Statistics Canada (Open Licence) and CMHC (credit line + "does not constitute an endorsement").
+- **Show real prices, not only % changes.** In price rankings, give readers the amount before and now where a source allows it. Label estimates.
 - One source and one year per comparison; never round or invent figures; credit every source with a link. Label calculations as "Viszlyn calculation".
 - If the reviewer cites a newer edition of a source, verify it exists before switching.
 - Disputed territories: follow the source's own footnotes, check which figure a footnote is attached to (e.g. population vs area), word it neutrally.
