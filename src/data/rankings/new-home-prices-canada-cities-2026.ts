@@ -2,14 +2,14 @@ import { RankingArticle } from "./types";
 
 export const newHomePricesCanadaCities2026: RankingArticle = {
   slug: "new-home-prices-canada-cities-2026",
-  metaTitle: "Where New-Home Prices Fell the Most in Canada (2026): 27 Cities Ranked | Viszlyn",
+  metaTitle: "Canadian Cities Where New-Home Prices Fell Most (2026): 27 Areas Ranked | Viszlyn",
   metaDescription: "New-home prices fell 5.0% in Toronto in the year to November 2026, and 4.1% in Oshawa and Hamilton. They rose 3.2% in Sherbrooke. All 27 areas Statistics Canada tracks, ranked.",
   ogTitle: "Toronto New-Home Prices Fell 5.0% in a Year. Sherbrooke's Rose 3.2%",
   ogDescription: "Prices of new houses fell in 17 of the 27 areas Statistics Canada tracks. See where they dropped most, and the eight places where they went up.",
   twitterTitle: "Toronto New-Home Prices Fell 5.0% in a Year. Sherbrooke's Rose 3.2%",
   twitterDescription: "Prices of new houses fell in 17 of the 27 areas Statistics Canada tracks. See where they dropped most, and the eight places where they went up.",
   eyebrow: "Money",
-  title: "Toronto New-Home Prices Fell 5.0% in a Year. Here Are 27 Cities, Ranked",
+  title: "Toronto New-Home Prices Fell 5.0% in a Year. Here Are 27 Areas, Ranked",
   dek: "Across Canada, builders' prices for new houses were 2.0% lower in November 2026 than a year earlier. They fell in 17 of the 27 areas Statistics Canada tracks, and rose in eight.",
   publishedDate: "December 27, 2026",
   lastUpdated: "December 27, 2026",
