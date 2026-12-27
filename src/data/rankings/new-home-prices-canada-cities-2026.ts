@@ -9,7 +9,7 @@ export const newHomePricesCanadaCities2026: RankingArticle = {
   twitterTitle: "Toronto New-Home Prices Fell 5.0% in a Year. Sherbrooke's Rose 3.2%",
   twitterDescription: "Prices of new houses fell in 17 of the 27 areas Statistics Canada tracks. See where they dropped most, and the eight places where they went up.",
   eyebrow: "Money",
-  title: "Toronto New-Home Prices Fell 5.0% in a Year. Here's Every City, Ranked",
+  title: "Toronto New-Home Prices Fell 5.0% in a Year. Here Are 27 Cities, Ranked",
   dek: "Across Canada, builders' prices for new houses were 2.0% lower in November 2026 than a year earlier. They fell in 17 of the 27 areas Statistics Canada tracks, and rose in eight.",
   publishedDate: "December 27, 2026",
   lastUpdated: "December 27, 2026",
