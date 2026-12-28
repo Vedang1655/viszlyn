@@ -316,6 +316,7 @@ export const salaryNeededToBuyAHomeCanada2026: RankingArticle = {
   extraTable: {
     title: "How many average salaries does a typical home take?",
     intro: "The salary needed divided by the average salary in the same province. The order changes a little from the main ranking, because pay is different too.",
+    nameLabel: "Province",
     valueLabel: "Average salaries needed",
     secondaryLabel: "Average pay x 52 weeks",
     rows: [

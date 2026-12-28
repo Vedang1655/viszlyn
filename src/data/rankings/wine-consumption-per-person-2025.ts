@@ -432,6 +432,7 @@ export const wineConsumptionPerPerson2025: RankingArticle = {
   extraTable: {
     title: "The rest of the 20 biggest wine markets",
     intro: "These ten countries are among the biggest wine markets by total volume but rank lower per person. China drinks 4.8 million hectolitres in total, but only 0.4 litres per person.",
+    nameLabel: "Country",
     valueLabel: "Litres per person",
     secondaryLabel: "Total (million hL)",
     rows: [

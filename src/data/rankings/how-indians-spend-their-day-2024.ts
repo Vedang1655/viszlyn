@@ -162,6 +162,7 @@ export const howIndiansSpendTheirDay2024: RankingArticle = {
   extraTable: {
     title: "Share of the day, men and women (age 6+, 2024)",
     intro: "Percentage of the average 24-hour day spent on each activity, by sex. MoSPI's Table 3; each column adds up to 100%.",
+    nameLabel: "Activity",
     valueLabel: "Male",
     secondaryLabel: "Female",
     rows: [
