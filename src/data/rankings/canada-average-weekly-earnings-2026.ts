@@ -569,6 +569,7 @@ export const canadaAverageWeeklyEarnings2026: RankingArticle = {
     },
   ],
   relatedLinks: [
+    { title: "How Much TFSA Room Do You Have in 2027? By Birth Year", href: "/rankings/tfsa-contribution-room-2027-by-birth-year" },
     { title: "Where New-Home Prices Fell the Most in Canada", href: "/rankings/new-home-prices-canada-cities-2026" },
     { title: "The Salary You Need to Buy a Home in Every Canadian Province", href: "/rankings/salary-needed-to-buy-a-home-canada-2026" },
     {
