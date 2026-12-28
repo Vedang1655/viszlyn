@@ -19,11 +19,11 @@ export const tfsaContributionRoom2027ByBirthYear: RankingArticle = {
     ogSrc: "/heroes/tfsa-contribution-room-2027-by-birth-year-og.png",
     alt: "Birthday cake with one candle for each birth year. Candle height shows total TFSA room on January 1, 2027 for someone who has never contributed: 1991 or earlier $116,500, 1992 $111,500, 1993 $106,500, 1994 $101,500, 1995 $96,500, 1996 $91,000, 1997 $85,500, 1998 $75,500, 1999 $70,000, 2000 $64,500, 2001 $59,000, 2002 $53,000, 2003 $47,000, 2004 $41,000, 2005 $35,000, 2006 $28,500, 2007 $21,500, 2008 $14,500, 2009 $7,500. Source: Canada Revenue Agency limits, Viszlyn calculation.",
   },
-  quickAnswer: "If you were born in 1991 or earlier, have lived in Canada since 2009 and have never put money in a TFSA, your total room on January 1, 2027 is $116,500. If you were born in 2000, it is $64,500. If you were born in 2005, it is $35,000. The yearly limit for 2027 is $7,500, up from $7,000. If you moved to Canada as an adult, your room starts from the year you became a resident, not the year you turned 18.",
-  introParagraph: "A TFSA (Tax-Free Savings Account) lets you save or invest money without paying tax on what it earns. Each year the government adds a new limit, and the room you don't use carries forward. The numbers below add up every yearly limit since the year you turned 18. They are for people who have lived in Canada every year since then and have never put money in or taken it out. If you have, your own number will be different.",
+  quickAnswer: "If you were born in 1991 or earlier, have been a resident of Canada for tax purposes since 2009 and have never put money in a TFSA, your total room on January 1, 2027 is $116,500. If you were born in 2000, it is $64,500. If you were born in 2005, it is $35,000. The yearly limit for 2027 is $7,500, up from $7,000. If you moved to Canada as an adult, your room starts from the year you became a resident, not the year you turned 18.",
+  introParagraph: "A TFSA (Tax-Free Savings Account) lets you save or invest money without paying tax on what it earns. Each year the government adds a new limit, and the room you don't use carries forward. The numbers below add up every yearly limit since the year you turned 18. They are for people who have been residents of Canada for tax purposes every year since then and have never put money in or taken it out. If you have, your own number will be different.",
   calloutBox: {
     label: "How to get your own number",
-    body: "Start with the total for your birth year. Subtract everything you have ever put into any TFSA. Then add back everything you took out up to December 31, 2026. Money you take out during 2027 is added back on January 1, 2028, not right away. Your room is shared across all your TFSAs, not separate for each bank.",
+    body: "Start with the total for your birth year. Subtract everything you have ever put into any TFSA. Then add back everything you took out up to December 31, 2026. Money you take out during 2027 is added back on January 1, 2028, not right away. Your room is shared across all your TFSAs, not separate for each bank. Money your investments make or lose inside the TFSA does not change your room.",
   },
   extraCallouts: [
     {
@@ -37,7 +37,7 @@ export const tfsaContributionRoom2027ByBirthYear: RankingArticle = {
   ],
   chartTitle: "Total TFSA room on January 1, 2027, by birth year (C$)",
   chartSource: "Viszlyn calculation from Canada Revenue Agency annual limits",
-  chartTapNote: "For people who have lived in Canada since they turned 18 and never contributed. Tap your birth year to see how it adds up.",
+  chartTapNote: "For people who have been residents of Canada for tax purposes since they turned 18 and never contributed. Tap your birth year to see how it adds up.",
   entryValueLabel: "Total room in 2027:",
   chartItems: [
     {
@@ -330,13 +330,13 @@ export const tfsaContributionRoom2027ByBirthYear: RankingArticle = {
   ],
   extraTable: {
     title: "New to Canada? Find your room by the year you arrived",
-    intro: "If you became a resident of Canada for tax purposes at 18 or older, your room starts in that year. You don't get room for the years before. Total room on January 1, 2027, if you have never contributed:",
+    intro: "If you became a resident of Canada for tax purposes at 18 or older, your room starts in that year. You don't get room for the years before. These totals are for January 1, 2027, if you have been a resident every year since you arrived and have never contributed. If you arrive during 2027, your room starts on the day you become a resident:",
     valueLabel: "Total room",
     secondaryLabel: "Limit that year",
     rows: [
       {
         rank: "1",
-        name: "Became a resident in 2027",
+        name: "Became a resident during 2027 (starts that day)",
         value: "$7,500",
         secondary: "$7,500",
       },
@@ -449,7 +449,7 @@ export const tfsaContributionRoom2027ByBirthYear: RankingArticle = {
         secondary: "$5,000",
       },
     ],
-    note: "You get the full limit for the year you arrive, even if you came late in the year. If you arrive during 2027, your $7,500 starts on the day you become a resident. If you turned 18 after you arrived, use the birth-year list instead.",
+    note: "You get the full limit for the year you arrive, even if you came late in the year. If you turned 18 after you arrived, use the birth-year list instead.",
   },
   keyTakeaway: {
     stat: "$116,500",
@@ -501,7 +501,7 @@ export const tfsaContributionRoom2027ByBirthYear: RankingArticle = {
     },
     {
       question: "How much TFSA room do I have if I have never contributed?",
-      answer: "Up to $116,500 if you were born in 1991 or earlier and have lived in Canada since 2009. If you are younger or moved to Canada later, it is less. Find your birth year or arrival year in the lists on this page.",
+      answer: "Up to $116,500 if you were born in 1991 or earlier and have been a resident of Canada for tax purposes since 2009. If you are younger or moved to Canada later, it is less. Find your birth year or arrival year in the lists on this page.",
     },
     {
       question: "I am new to Canada. When does my TFSA room start?",

@@ -26,7 +26,7 @@ function cake({ years, x0, gap, Y, K, w, vf, lf, sf, val, lab }) {
 const slug = "tfsa-contribution-room-2027-by-birth-year", logo = `<div class="logo">viszlyn.io</div>`;
 await renderHero({ slug: slug + "-full", css, body: `<div class="w">${cake({ years: Array.from({ length: 19 }, (_, i) => 1991 + i), x0: 62, gap: 59.8, Y: 512, K: 0.0033, w: 30, vf: 20, lf: 24, sf: 13, val: (v) => (v / 1000).toFixed(1), lab: (b) => "’" + String(b).slice(2) })}
 <h1 style="left:520px;top:20px;font-size:50px"><b style="display:block;font-size:92px;letter-spacing:-3px;line-height:.98;margin-left:-5px">CANADA</b>Your TFSA Room in 2027</h1><div class="sub" style="left:523px;top:167px;font-size:19px">By birth year, in thousands of dollars,<br>if you never put money in</div>
-<div class="src">Lived in Canada since turning 18. Viszlyn calculation from Canada Revenue Agency limits</div>${logo}</div>` });
+<div class="src">Assumes a tax resident of Canada since turning 18 (or since 2009). Viszlyn calculation from CRA limits</div>${logo}</div>` });
 await renderHero({ slug, css, body: `<div class="w">${cake({ years: [1991, 1995, 1998, 2000, 2003, 2006, 2009], x0: 108, gap: 164, Y: 498, K: 0.00262, w: 58, vf: 42, lf: 40, sf: 21, val: (v) => "$" + (v / 1000).toFixed(1).replace(".0", "") + "K", lab: (b) => b })}
 <h1 style="left:520px;top:14px;font-size:58px"><b style="display:block;font-size:122px;letter-spacing:-5px;line-height:.98;margin-left:-7px">CANADA</b>TFSA Room in 2027</h1><div class="sub" style="left:862px;top:206px;font-size:28px">By birth year, if you<br>never put money in</div>
 <div class="src">Viszlyn calculation from Canada Revenue Agency limits</div>${logo}</div>` });
