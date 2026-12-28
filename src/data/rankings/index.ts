@@ -85,6 +85,7 @@ import { canadaAverageWeeklyEarnings2026 } from "./canada-average-weekly-earning
 import { wineConsumptionPerPerson2025 } from "./wine-consumption-per-person-2025";
 import { salaryNeededToBuyAHomeCanada2026 } from "./salary-needed-to-buy-a-home-canada-2026";
 import { newHomePricesCanadaCities2026 } from "./new-home-prices-canada-cities-2026";
+import { fastestGrowingEconomies2027 } from "./fastest-growing-economies-2027";
 import { RankingArticle } from "./types";
 import { highestMinimumWageByCountry2026 } from "./highest-minimum-wage-by-country-2026";
 import { bigMacIndexMostExpensiveCountries2026 } from "./big-mac-index-most-expensive-countries-2026";
@@ -105,6 +106,7 @@ import { richestCountriesGdpPerCapita2026 } from "./richest-countries-gdp-per-ca
 import { highestRentBurdenCountries2026 } from "./highest-rent-burden-countries-2026";
 
 export const ALL_RANKING_ARTICLES: RankingArticle[] = [
+  fastestGrowingEconomies2027,
   newHomePricesCanadaCities2026,
   salaryNeededToBuyAHomeCanada2026,
   canadaAverageWeeklyEarnings2026,
