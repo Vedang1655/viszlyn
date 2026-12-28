@@ -1,4 +1,5 @@
 import { streamflationCanadaStreamingPrices2026 } from "./streamflation-canada-streaming-prices-2026";
+import { fastestGrowingEconomies2027 } from "./fastest-growing-economies-2027";
 import { bestWorkLifeBalanceCountriesOecd } from "./best-work-life-balance-countries-oecd";
 import { biggestEntertainmentLaunches2026 } from "./biggest-entertainment-launches-2026";
 import { highestMountainsWorld2026 } from "./highest-mountains-world-2026";
@@ -111,6 +112,7 @@ export const ALL_RANKING_ARTICLES: RankingArticle[] = [
   salaryNeededToBuyAHomeCanada2026,
   canadaAverageWeeklyEarnings2026,
   wineConsumptionPerPerson2025,
+  fastestGrowingEconomies2027,
   citiesMostMichelinStarredRestaurants2026,
   howIndiansSpendTheirDay2024,
   mostValuableSportsTeams2026,

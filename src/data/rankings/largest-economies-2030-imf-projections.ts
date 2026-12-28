@@ -331,6 +331,7 @@ export const largestEconomies2030ImfProjections: RankingArticle = {
   ],
 
   relatedLinks: [
+    { title: "The World's Fastest-Growing Economies in 2027", href: "/rankings/fastest-growing-economies-2027" },
     { title: "The 25 Largest Economies in the World in 2026", href: "/rankings/largest-economies-world-2026" },
     { title: "The 10 Fastest-Growing Economies in 2026", href: "/rankings/fastest-growing-economies-2026" },
     { title: "The 20 Countries with the Highest GDP Per Capita in 2026", href: "/rankings/richest-countries-gdp-per-capita-2026" },
