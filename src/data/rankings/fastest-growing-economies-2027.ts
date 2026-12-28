@@ -2,15 +2,15 @@ import { RankingArticle } from "./types";
 
 export const fastestGrowingEconomies2027: RankingArticle = {
   slug: "fastest-growing-economies-2027",
-  metaTitle: "Fastest-Growing Economies in 2027: GDP Growth by Country (IMF) | Viszlyn",
+  metaTitle: "Fastest-Growing Economies in 2027: IMF GDP Growth Forecasts | Viszlyn",
   metaDescription: "Iraq is forecast to grow 19.0% in 2027 after shrinking 16.0% in 2026. See the 16 fastest-growing economies, plus India, the US, China and Canada (IMF).",
-  ogTitle: "The World's Fastest-Growing Economies in 2027: Iraq Leads at 19%, but It's Only Catching Up",
+  ogTitle: "The World's Fastest-Growing Economies in 2027: Iraq Is Forecast to Lead at 19%, but It's Only Catching Up",
   ogDescription: "Iraq is forecast to grow 19.0% in 2027 after shrinking 16.0% in 2026. See the 16 fastest-growing economies, plus India, the US, China and Canada (IMF).",
-  twitterTitle: "The World's Fastest-Growing Economies in 2027: Iraq Leads at 19%, but It's Only Catching Up",
+  twitterTitle: "The World's Fastest-Growing Economies in 2027: Iraq Is Forecast to Lead at 19%, but It's Only Catching Up",
   twitterDescription: "Iraq is forecast to grow 19.0% in 2027 after shrinking 16.0% in 2026. See the 16 fastest-growing economies, plus India, the US, China and Canada (IMF).",
   eyebrow: "World",
-  title: "The World's Fastest-Growing Economies in 2027: Iraq Leads at 19%, but It's Only Catching Up",
-  dek: "Four of the top six are Gulf economies bouncing back from a deep fall in 2026. Guyana is the fastest grower that isn't recovering from one.",
+  title: "The World's Fastest-Growing Economies in 2027: Iraq Is Forecast to Lead at 19%, but It's Only Catching Up",
+  dek: "Four of the top six are Gulf economies forecast to bounce back from a deep fall in 2026. Guyana is the fastest grower that isn't recovering from one.",
   publishedDate: "December 28, 2026",
   lastUpdated: "December 28, 2026",
   dataPeriod: "2027 forecasts, IMF World Economic Outlook (October 2026)",
@@ -19,8 +19,8 @@ export const fastestGrowingEconomies2027: RankingArticle = {
     ogSrc: "/heroes/fastest-growing-economies-2027-og.png",
     alt: "Rockets rising to each economy's forecast growth in 2027, with pits below ground showing how much it shrank in 2026: Iraq 19.0% (after −16.0%), Qatar 18.8% (after −15.6%), Kuwait 17.1% (after −16.7%), Guyana 16.8%, Sudan 15.0%, Bahrain 13.9% (after −11.3%), Uganda 9.9%, Saudi Arabia 7.9% (after −3.3%), Ethiopia 7.8%, Guinea 7.8%, United Arab Emirates 7.7% (after −3.9%), Vietnam 7.5%, Rwanda 7.2%, Venezuela 7.0%, Kyrgyzstan 7.0%, India 7.0%. Source: IMF, October 2026.",
   },
-  quickAnswer: "Iraq is forecast to be the world's fastest-growing economy in 2027, at 19.0%, according to the IMF's October 2026 World Economic Outlook. Qatar (18.8%), Kuwait (17.1%), Guyana (16.8%) and Sudan (15.0%) follow. But Iraq, Qatar and Kuwait are recovering from falls of about 16% in 2026, so they mostly return to where they were in 2025. The IMF expects the world economy to grow 3.4% in 2027.",
-  introParagraph: "This ranking uses real GDP growth: how much more an economy produces than the year before, after removing inflation. It covers the 190 economies with a 2027 forecast. Six of the 16 economies shown are expected to shrink in 2026 and then rebound. That is why we show both years. A big growth number after a big fall can simply mean getting back to normal.",
+  quickAnswer: "Iraq is forecast to be the world's fastest-growing economy in 2027, at 19.0%, according to the IMF's October 2026 World Economic Outlook. Qatar (18.8%), Kuwait (17.1%), Guyana (16.8%) and Sudan (15.0%) follow. But Iraq, Qatar and Kuwait are recovering from falls of about 16% in 2026, so they mostly return to where they were in 2025. The IMF expects the world economy to grow 3.4% in 2027. The Gulf forecasts assume that the Strait of Hormuz starts to reopen in March 2027.",
+  introParagraph: "This ranking uses real GDP growth: how much more an economy produces than the year before, after removing inflation. It covers the 191 economies with a 2027 forecast. Six of the 16 economies shown are expected to shrink in 2026 and then rebound. That is why we show both years. A big growth number after a big fall can simply mean getting back to normal.",
   calloutBox: {
     label: "Why 19% growth can mean no progress",
     body: "If an economy of 100 shrinks 16.0%, it drops to 84. Growing 19.0% from there brings it back to about 100. That is Iraq's forecast. Compared with 2025, by the end of 2027 Iraq would be about 0.1% smaller, Kuwait 2.5% smaller, Qatar 0.2% bigger, Bahrain 1.1% bigger, the UAE 3.5% bigger and Saudi Arabia 4.4% bigger. Guyana would be about 43% bigger. These are Viszlyn calculations from the IMF's figures.",
@@ -32,7 +32,7 @@ export const fastestGrowingEconomies2027: RankingArticle = {
     },
     {
       label: "Where Canada and the biggest economies rank",
-      body: "Canada is forecast to grow 1.7% in 2027, up from 1.1% in 2026. That ties it for 162nd of 190 economies. The United States is forecast at 2.3% and China at 4.0%. Among the world's 20 largest economies, Saudi Arabia and India are the only two expected to grow 7% or more.",
+      body: "Canada is forecast to grow 1.7% in 2027, up from 1.1% in 2026. That ties it for 162nd of 191 economies. The United States is forecast at 2.3% and China at 4.0%. Among the world's 20 largest economies, Saudi Arabia and India are the only two expected to grow 7% or more.",
     },
   ],
   chartTitle: "Forecast real GDP growth, 2027 (%)",
@@ -446,7 +446,7 @@ export const fastestGrowingEconomies2027: RankingArticle = {
         },
       ],
       blurb: "Sudan is forecast to grow 15.0% in 2027, up from 7.0% in 2026. It starts from a very low point: the IMF shows its economy shrinking 19.3% in 2024.",
-      standoutFact: "Treat this one with extra care. The IMF gives Sudan rounded figures and no growth number at all for 2025.",
+      standoutFact: "Treat this one with extra care. The IMF gives Sudan rounded figures, and shows its economy not growing at all (0.0%) in 2025.",
       sourceTag: "IMF World Economic Outlook, October 2026",
       image: {
         src: "/rankings/fastest-growing-economies-2027/sudan-port-sudan.webp",
@@ -566,10 +566,10 @@ export const fastestGrowingEconomies2027: RankingArticle = {
     },
   ],
   extraTable: {
-    title: "The 20 largest economies, ranked by growth in 2027",
+    title: "The 20 largest economies, ranked by 2027 growth forecast",
     intro: "Most of the world's biggest economies grow slowly. The 20 largest by 2026 GDP, from fastest to slowest:",
-    valueLabel: "Growth 2027",
-    secondaryLabel: "Growth 2026",
+    valueLabel: "Forecast growth 2027",
+    secondaryLabel: "Forecast growth 2026",
     rows: [
       {
         rank: "1",
@@ -705,7 +705,7 @@ export const fastestGrowingEconomies2027: RankingArticle = {
     dataPeriod: "2026 and 2027 forecasts, IMF World Economic Outlook, October 2026",
     lastUpdated: "December 28, 2026",
     sources: "International Monetary Fund, World Economic Outlook database, October 2026 edition (published October 13, 2026): real GDP growth and GDP in current US dollars. IMF country statements on Guyana, Uganda, Guinea, Qatar and the United Arab Emirates. Khaleej Times for shipping conditions in December 2026",
-    methodology: "Economies are ranked by the IMF's forecast for real GDP growth in 2027, rounded to one decimal. Economies with the same rounded figure share a rank, so the ranking shows 16 economies. All 190 economies with a 2027 forecast were compared. The IMF gives no 2027 forecast for some countries, including Afghanistan, Lebanon, Senegal and Yemen. Changes compared with 2025 combine the 2026 and 2027 growth rates and are Viszlyn calculations. All figures come from one edition, so newer IMF country statements, such as the one for the UAE in November 2026, are mentioned but not used in the ranking. These are forecasts, not results. Taiwan and other economies are included as in the IMF data.",
+    methodology: "Economies are ranked by the IMF's forecast for real GDP growth in 2027, rounded to one decimal. Economies with the same rounded figure share a rank, so the ranking shows 16 economies. All 191 economies with a 2027 forecast were compared. The IMF gives no 2027 forecast for some countries, including Afghanistan, Lebanon and Senegal. Changes compared with 2025 combine the 2026 and 2027 growth rates and are Viszlyn calculations. They use the IMF's unrounded figures, so using the rounded rates shown here can give a slightly different answer. All figures come from one edition, so newer IMF country statements, such as the one for the UAE in November 2026, are mentioned but not used in the ranking. These are forecasts, not results. Taiwan and other economies are included as in the IMF data.",
     sourceLinks: [
       {
         label: "IMF World Economic Outlook database, October 2026",
@@ -764,7 +764,7 @@ export const fastestGrowingEconomies2027: RankingArticle = {
     },
     {
       question: "How fast will Canada's economy grow in 2027?",
-      answer: "The IMF forecasts 1.7%, up from 1.1% in 2026. That ties Canada for 162nd of the 190 economies with a forecast.",
+      answer: "The IMF forecasts 1.7%, up from 1.1% in 2026. That ties Canada for 162nd of the 191 economies with a forecast.",
     },
     {
       question: "Why are Gulf economies growing so fast in 2027?",
