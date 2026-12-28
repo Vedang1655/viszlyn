@@ -283,7 +283,7 @@ export default async function RankingArticlePage({ params }: PageProps) {
                   <thead className="bg-ink/[0.03] text-left text-stone">
                     <tr>
                       <th className="px-3 py-2 font-semibold">Rank</th>
-                      <th className="px-3 py-2 font-semibold">Economy</th>
+                      <th className="px-3 py-2 font-semibold">{article.extraTable.nameLabel ?? "Economy"}</th>
                       <th className="px-3 py-2 font-semibold text-right">{article.extraTable.valueLabel}</th>
                       {article.extraTable.secondaryLabel && (
                         <th className="px-3 py-2 font-semibold text-right">{article.extraTable.secondaryLabel}</th>

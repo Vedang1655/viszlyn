@@ -331,6 +331,7 @@ export const tfsaContributionRoom2027ByBirthYear: RankingArticle = {
   extraTable: {
     title: "New to Canada? Find your room by the year you arrived",
     intro: "If you became a resident of Canada for tax purposes at 18 or older, your room starts in that year. You don't get room for the years before. These totals are for January 1, 2027, if you have been a resident every year since you arrived and have never contributed. If you arrive during 2027, your room starts on the day you become a resident:",
+    nameLabel: "Year you arrived",
     valueLabel: "Total room",
     secondaryLabel: "Limit that year",
     rows: [

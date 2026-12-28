@@ -324,6 +324,7 @@ export const newHomePricesCanadaCities2026: RankingArticle = {
   extraTable: {
     title: "The other 17 areas, including where prices rose",
     intro: "From smaller falls to the biggest rises. Charlottetown and Regina did not change at all in one year.",
+    nameLabel: "Area",
     valueLabel: "One-year change",
     secondaryLabel: "Average new house: a year ago → now",
     rows: [

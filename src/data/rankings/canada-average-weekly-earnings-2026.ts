@@ -393,6 +393,7 @@ export const canadaAverageWeeklyEarnings2026: RankingArticle = {
   extraTable: {
     title: "Average weekly earnings by sector in Canada, October 2026",
     intro: "The gap between industries is much bigger than the gap between provinces. Mining, quarrying, and oil and gas pays 4.7 times as much per week as accommodation and food services (Viszlyn calculation). All 20 sectors, for Canada as a whole:",
+    nameLabel: "Sector",
     valueLabel: "Weekly earnings",
     secondaryLabel: "Change in a year",
     rows: [

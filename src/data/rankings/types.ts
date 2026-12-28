@@ -72,6 +72,8 @@ export type CalloutBox = {
 export type ExtraTable = {
   title: string;
   intro: string;
+  /** Heading of the name column, e.g. "City". Defaults to "Economy". */
+  nameLabel?: string;
   valueLabel: string;
   secondaryLabel?: string;
   rows: { rank: string; name: string; value: string; secondary?: string }[];

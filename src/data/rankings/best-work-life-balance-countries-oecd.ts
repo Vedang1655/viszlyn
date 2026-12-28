@@ -187,6 +187,7 @@ export const bestWorkLifeBalanceCountriesOecd: RankingArticle = {
   extraTable: {
     title: "How the other 28 OECD countries rank",
     intro: "Work-life balance scores for the rest of the OECD. Countries marked * have no survey data for either indicator in the OECD's file, so their scores rest on OECD estimates.",
+    nameLabel: "Country",
     valueLabel: "Score",
     rows: [
       { rank: "11", name: "Japan", value: "6.37" },

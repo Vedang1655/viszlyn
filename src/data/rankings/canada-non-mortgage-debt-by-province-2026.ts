@@ -188,6 +188,7 @@ export const canadaNonMortgageDebtByProvince2026: RankingArticle = {
   extraTable: {
     title: "Average non-mortgage debt in major cities",
     intro: "Equifax also reports nine major cities. Fort McMurray is far above every province, while Montreal is the lowest.",
+    nameLabel: "City",
     valueLabel: "Average debt",
     secondaryLabel: "Change",
     rows: [

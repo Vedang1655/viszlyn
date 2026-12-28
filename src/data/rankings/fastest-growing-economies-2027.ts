@@ -341,7 +341,7 @@ export const fastestGrowingEconomies2027: RankingArticle = {
         },
       ],
       blurb: "Ethiopia is forecast to grow 7.8% in 2027, level with Guinea. That is slower than the 9.2% expected for 2026.",
-      standoutFact: "Ethiopia ranks fourth for growth in 2026, when most of the Gulf economies above it are shrinking.",
+      standoutFact: "Ethiopia ranks fourth in the world for growth in 2026, when most of the Gulf economies above it are shrinking.",
       sourceTag: "IMF World Economic Outlook, October 2026",
       rankLabel: "=9",
       image: {

@@ -186,6 +186,7 @@ export const indianStatesHighestDebt202526: RankingArticle = {
   extraTable: {
     title: "States with the largest total debt (₹ crore)",
     intro: "Ranked by total outstanding liabilities instead, the list changes completely: large states with big economies lead, several with below-average debt ratios.",
+    nameLabel: "State",
     valueLabel: "Total debt (₹ crore)",
     secondaryLabel: "% of GSDP",
     rows: [
