@@ -254,6 +254,7 @@ export const canadaNonMortgageDebtByProvince2026: RankingArticle = {
   ],
 
   relatedLinks: [
+    { title: "How Much TFSA Room Do You Have in 2027? By Birth Year", href: "/rankings/tfsa-contribution-room-2027-by-birth-year" },
     { title: "The Salary You Need to Buy a Home in Every Canadian Province", href: "/rankings/salary-needed-to-buy-a-home-canada-2026" },
     { title: "The Countries With the Most Government Debt Per Person in 2026", href: "/rankings/government-debt-per-person-2026" },
     { title: "The 10 Canadian Cities With the Highest Average Credit Scores in 2026", href: "/rankings/average-credit-score-canada-cities-2026" },
