@@ -30,10 +30,9 @@ for (const e of a.detailedEntries) {
   if (e.image) p(`  Photo: ${e.image.author}, ${e.image.license}, ${e.image.sourceUrl}`);
   p();
 }
-if (a.extraTable) {
-  const t = a.extraTable;
+for (const t of [...(a.extraTable ? [a.extraTable] : []), ...(a.extraTables ?? [])]) {
   p(t.title.toUpperCase()); p(t.intro);
-  for (const r of t.rows) p(`  ${r.rank}. ${r.name} — ${r.value}${r.secondary ? ` (${t.secondaryLabel}: ${r.secondary})` : ""}`);
+  for (const r of t.rows) p(`  ${t.hideRank ? "-" : `${r.rank}.`} ${r.name} — ${t.valueLabel}: ${r.value}${r.secondary ? ` (${t.secondaryLabel}: ${r.secondary})` : ""}`);
   if (t.note) p(t.note);
   p();
 }

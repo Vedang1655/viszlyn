@@ -487,6 +487,7 @@ export const newHomePricesCanadaCities2026: RankingArticle = {
     },
   ],
   relatedLinks: [
+    { title: "How Much Can Your Rent Go Up in 2027? Every Province", href: "/rankings/rent-increase-limits-canada-2027" },
     {
       title: "The Salary You Need to Buy a Home in Every Canadian Province",
       href: "/rankings/salary-needed-to-buy-a-home-canada-2026",

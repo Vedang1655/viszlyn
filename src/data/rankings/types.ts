@@ -74,6 +74,8 @@ export type ExtraTable = {
   intro: string;
   /** Heading of the name column, e.g. "City". Defaults to "Economy". */
   nameLabel?: string;
+  /** Hide the Rank column, for lists that are not a ranking. */
+  hideRank?: boolean;
   valueLabel: string;
   secondaryLabel?: string;
   rows: { rank: string; name: string; value: string; secondary?: string }[];
@@ -155,6 +157,8 @@ export type RankingArticle = {
 
   /** Optional short secondary table shown after the detailed entries. */
   extraTable?: ExtraTable;
+  /** Optional further tables, shown right after `extraTable`. */
+  extraTables?: ExtraTable[];
 
   keyTakeaway: KeyTakeawayData;
   sourceNote: SourceNoteData;

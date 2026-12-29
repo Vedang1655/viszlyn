@@ -275,28 +275,28 @@ export default async function RankingArticlePage({ params }: PageProps) {
             />
           </ArticleSection>
 
-          {article.extraTable && (
-            <ArticleSection title={article.extraTable.title}>
-              <p>{article.extraTable.intro}</p>
+          {[...(article.extraTable ? [article.extraTable] : []), ...(article.extraTables ?? [])].map((table) => (
+            <ArticleSection key={table.title} title={table.title}>
+              <p>{table.intro}</p>
               <div className="overflow-x-auto mt-4 border border-stone-light rounded-lg">
                 <table className="w-full font-body text-sm">
                   <thead className="bg-ink/[0.03] text-left text-stone">
                     <tr>
-                      <th className="px-3 py-2 font-semibold">Rank</th>
-                      <th className="px-3 py-2 font-semibold">{article.extraTable.nameLabel ?? "Economy"}</th>
-                      <th className="px-3 py-2 font-semibold text-right">{article.extraTable.valueLabel}</th>
-                      {article.extraTable.secondaryLabel && (
-                        <th className="px-3 py-2 font-semibold text-right">{article.extraTable.secondaryLabel}</th>
+                      {!table.hideRank && <th className="px-3 py-2 font-semibold">Rank</th>}
+                      <th className="px-3 py-2 font-semibold">{table.nameLabel ?? "Economy"}</th>
+                      <th className="px-3 py-2 font-semibold text-right">{table.valueLabel}</th>
+                      {table.secondaryLabel && (
+                        <th className="px-3 py-2 font-semibold text-right">{table.secondaryLabel}</th>
                       )}
                     </tr>
                   </thead>
                   <tbody>
-                    {article.extraTable.rows.map((row) => (
+                    {table.rows.map((row) => (
                       <tr key={row.name} className="border-t border-stone-light">
-                        <td className="px-3 py-2 text-stone">{row.rank}</td>
+                        {!table.hideRank && <td className="px-3 py-2 text-stone">{row.rank}</td>}
                         <td className="px-3 py-2 font-semibold text-ink">{row.name}</td>
                         <td className="px-3 py-2 text-right tabular-nums">{row.value}</td>
-                        {article.extraTable?.secondaryLabel && (
+                        {table.secondaryLabel && (
                           <td className="px-3 py-2 text-right tabular-nums">{row.secondary}</td>
                         )}
                       </tr>
@@ -304,11 +304,11 @@ export default async function RankingArticlePage({ params }: PageProps) {
                   </tbody>
                 </table>
               </div>
-              {article.extraTable.note && (
-                <p className="font-body text-xs text-stone mt-3">{article.extraTable.note}</p>
+              {table.note && (
+                <p className="font-body text-xs text-stone mt-3">{table.note}</p>
               )}
             </ArticleSection>
-          )}
+          ))}
 
           <ArticleSection title="What the numbers tell us">
             <KeyTakeaway
