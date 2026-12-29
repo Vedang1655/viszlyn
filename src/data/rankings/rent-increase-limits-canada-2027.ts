@@ -22,7 +22,8 @@ export const rentIncreaseLimitsCanada2027: RankingArticle = {
     ogSrc: "/heroes/rent-increase-limits-canada-2027-og.png",
     alt: "The most your rent can go up in 2027 in the six provinces with a set limit: Nova Scotia 5%, Manitoba 3%, New Brunswick 3%, British Columbia 2.2%, Prince Edward Island 2.1% and Ontario 1.9%. On a $1,800 rent that is $90, $54, $54, $39.60, $37.80 and $34.20 more a month (Viszlyn calculation). Quebec has no fixed limit. Alberta, Saskatchewan, Newfoundland and Labrador, Yukon, the Northwest Territories and Nunavut have no percentage limit.",
   },
-  quickAnswer: "In 2027, the most a landlord can usually raise the rent of a tenant who stays is 1.9% in Ontario, 2.1% in Prince Edward Island, 2.2% in British Columbia, 3% in Manitoba, 3% in New Brunswick and 5% in Nova Scotia. On a $1,800 rent, that is between $34.20 and $90 more a month. Quebec has no fixed limit, and its 2027 percentages were not published when we checked on December 29, 2026. Alberta, Saskatchewan, Newfoundland and Labrador, Yukon, the Northwest Territories and Nunavut have no percentage limit. Some homes are not covered, even in provinces with a limit.",
+  quickAnswer: "In 2027, rent can usually go up by at most 1.9% in Ontario, 2.1% in P.E.I., 2.2% in B.C., 3% in Manitoba and New Brunswick, and 5% in Nova Scotia. The other provinces and the territories have no fixed limit.",
+  keyNote: "Some homes are not covered, such as new Ontario buildings first lived in after November 15, 2018. This is general information, not legal advice.",
   rentCalculator: {
     title: "Rent increase calculator for 2027",
     defaultPlace: "Ontario",

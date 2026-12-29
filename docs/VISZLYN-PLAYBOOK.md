@@ -32,6 +32,8 @@ Don't build when Vedang only *shows* something (a brief, a plan, a reference). B
 
 ## Content rules
 
+- **Answer the title within 5 seconds (Dec 29, 2026).** Page order: hero, quick answer, calculator (if any), chart, then details. `quickAnswer` is at most about 40 words and says exactly what the title promises. Put the one caveat readers must see in `keyNote` (one or two short sentences). Everything else goes in the intro and callouts, which now show below the chart. Never write "chart below" there. Use at most two callouts, and cut anything that doesn't help answer the title.
+
 - Sources, in three tiers (adopted Dec 21, 2026):
   1. Official/primary (preferred): statistics offices, OECD/IMF/UN, company filings.
   2. Established publishers of their own data (Forbes, Kearney, Tax Foundation, Michelin, Box Office Mojo, Numbeo...): usable, but credit by name, state the date, and label the type ("estimate", "crowdsourced").
@@ -39,6 +41,7 @@ Don't build when Vedang only *shows* something (a brief, a plan, a reference). B
 - Never-changing rule: take numbers from the original source itself, never from VC's or another page's copy.
 - Guards: never mix tiers inside one ranking without labelling each figure; if a Tier 2 source contradicts itself (e.g. different same-day figures), use one dated snapshot and say so, or wait.
 - **Check the licence before building.** CREA's terms (checked Dec 27, 2026) don't allow publishing its MLS HPI prices without written consent: don't use CREA prices in new work unless consent arrives. OK to publish with credit: Statistics Canada (Open Licence) and CMHC (credit line + "does not constitute an endorsement").
+- **IMF permission (email of Dec 28, 2026):** IMF data may be used, with ads, as long as the site stays free to read (no fee or paywall) and the IMF is credited.
 - **Show real prices, not only % changes.** In price rankings, give readers the amount before and now where a source allows it. Label estimates.
 - One source and one year per comparison; never round or invent figures; credit every source with a link. Label calculations as "Viszlyn calculation".
 - If the reviewer cites a newer edition of a source, verify it exists before switching.
@@ -58,6 +61,7 @@ Don't build when Vedang only *shows* something (a brief, a plan, a reference). B
 ## Hero rules (Visual Capitalist style)
 
 - The picture IS the chart: the full ranking drawn as one topic-shaped visual (map, squares, hulls, chip, bars, timeline), values printed on the shapes, flags for countries, big bold title. No company logos.
+- Canada-only articles: the word CANADA big and bold at the top.
 - Each article gets its own distinct design; never reuse a layout for a different topic.
 - **Phone readability (Discover shows ~400px wide):** few, big items. If the full ranking is too dense, make TWO versions from one script: detailed for the article (`heroImage.src`, e.g. `<slug>-full.webp`) and a simple big one for sharing/Discover (`heroImage.ogSrc`, `<slug>-og.png`). Example: `scripts/hero-images/largest-economies-world-2026.mjs`.
 - Keep key content away from the edges (Discover crops). Use `box-sizing:border-box` for boxed panels.
