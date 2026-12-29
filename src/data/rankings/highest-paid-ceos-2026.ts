@@ -20,8 +20,8 @@ export const highestPaidCeos2026: RankingArticle = {
   lastUpdated: "October 24, 2026",
   dataPeriod: "Most recent fiscal years ending in 2025 to January 2026, per SEC proxy filings",
 
-  quickAnswer:
-    "Figma CEO Dylan Field has the largest disclosed CEO pay package at a US public company after Elon Musk, at $864.4 million for 2025, ahead of Welltower's Shankh Mitra at $821.1 million and Opendoor's Kaz Nejatian at $741.1 million. Those three account for 61.1% of this top 10's $3.97 billion combined total. Almost all of each package is stock awards valued when granted, not cash paid in 2025. Elon Musk is deliberately excluded from this ranked list; see below for why.",
+  quickAnswer: "Figma's Dylan Field is the highest-paid CEO on this list, at $864.4 million for 2025. Welltower's Shankh Mitra is second at $821.1 million, and Opendoor's Kaz Nejatian is third at $741.1 million.",
+  keyNote: "Almost all of each package is stock awards, not cash. Elon Musk's Tesla award is larger, but it is not ranked. We explain why below.",
   introParagraph:
     "CEO pay at US public companies is reported in SEC proxy statements, and the headline totals are dominated by equity awards, which SEC rules value on the day they are granted. A large multi-year award therefore shows up entirely in the year it was granted — which is how a CEO with a salary under $1 million can appear here with a total in the hundreds of millions. This ranking uses each CEO's total from the Summary Compensation Table for the most recent fiscal year ending between early 2025 and January 2026, cross-checked against Equilar and The New York Times, The Wall Street Journal and the AFL-CIO Executive Paywatch database.",
   calloutBox: {

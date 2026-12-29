@@ -27,8 +27,8 @@ export const biggestCarProducingCountries2026: RankingArticle = {
     alt: "Gold car outline with China ranked first at 34.53 million motor vehicles built in 2025, followed by the United States 10.24 million, Japan 8.41 million, India 6.49 million, Germany 4.15 million (passenger cars only), South Korea 4.10 million, Mexico 4.09 million, Brazil 2.64 million, Spain 2.27 million and France 1.46 million. Source: OICA.",
   },
 
-  quickAnswer:
-    "China was the world's biggest vehicle producer in 2025, building 34,530,738 motor vehicles, 35.8% of the world total, according to OICA, the international carmakers' association. The United States was second with 10,243,844 and Japan third with 8,410,232. India, Germany, South Korea, Mexico, Brazil, Spain and France complete the top 10. France replaced Thailand in the top 10.",
+  quickAnswer: "China makes the most cars and other motor vehicles: 34,530,738 in 2025, or 35.8% of the world total. The United States is second with 10,243,844 and Japan is third with 8,410,232.",
+  keyNote: "These OICA figures count all motor vehicles, including vans, trucks and buses.",
   introParagraph:
     "This ranking uses production statistics from OICA, the International Organization of Motor Vehicle Manufacturers, which collects figures from national carmakers' associations. It counts all motor vehicles: passenger cars plus commercial vehicles such as vans, pickups, trucks and buses. World production rose 3.9% in 2025, from 92,723,280 to 96,383,650 vehicles. China alone added 3,249,146 vehicles, most of the world's growth.",
   calloutBox: {

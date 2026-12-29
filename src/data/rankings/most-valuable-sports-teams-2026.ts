@@ -29,8 +29,8 @@ export const mostValuableSportsTeams2026: RankingArticle = {
     alt: "Ten columns on a football field, one per team, as tall as each team's estimated value: Dallas Cowboys $17B, Golden State Warriors and Los Angeles Rams $13.5B each, New York Knicks $12.6B, Los Angeles Lakers $12.5B, New York Giants $12B, New England Patriots $10.6B, San Francisco 49ers $10.5B, Miami Dolphins $10.4B, New York Jets $10.35B. NFL teams in green, NBA teams in orange.",
   },
 
-  quickAnswer:
-    "The Dallas Cowboys are the most valuable sports team in the world in 2026, worth an estimated $17 billion according to Forbes, up 31% in a year. The Golden State Warriors (NBA) and Los Angeles Rams (NFL) are tied for second at $13.5 billion each, followed by the New York Knicks ($12.6 billion) and Los Angeles Lakers ($12.5 billion). Seven of the top 10 are NFL teams and three are NBA teams.",
+  quickAnswer: "The Dallas Cowboys are the most valuable sports team in the world in 2026, worth an estimated $17 billion. The Golden State Warriors and Los Angeles Rams are tied for second at $13.5 billion each.",
+  keyNote: "These are Forbes estimates of what each team is worth, not sale prices.",
   introParagraph:
     "Forbes values sports teams every year and combines its latest Formula 1, MLB, NBA, NFL and soccer valuations into one global ranking of the 50 most valuable teams. The figures are Forbes' estimates of each team's enterprise value (equity plus net debt), not sale prices. Together, the top 50 are worth $458 billion, up 30% from $353 billion in 2025, and every team on the list is worth at least $6.4 billion. All 32 NFL teams make the top 50. Besides the Cowboys, a dozen other teams are now valued at $10 billion or more.",
   calloutBox: {

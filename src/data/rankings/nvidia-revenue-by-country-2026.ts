@@ -33,8 +33,8 @@ export const nvidiaRevenueByCountry2026: RankingArticle = {
     alt: "A computer chip divided into blocks sized by Nvidia's fiscal 2026 revenue by customer headquarters: United States $149.6 billion (69.3%), Taiwan $42.3 billion (19.6%), China including Hong Kong $19.7 billion (9.1%) and Other $4.3 billion (2.0%). A side panel shows China's share falling from 19.2% in fiscal 2025 to 9.1% in fiscal 2026.",
   },
 
-  quickAnswer:
-    "Most of Nvidia's revenue comes from customers headquartered in the United States: $149.6 billion of its $215.9 billion total in fiscal 2026 (the year ended January 25, 2026), or 69%. Taiwan-headquartered customers brought in $42.3 billion (20%), China including Hong Kong $19.7 billion (9%) and all other locations $4.3 billion (2%), according to Nvidia's annual report.",
+  quickAnswer: "Most of Nvidia's money comes from US-based customers: $149.6 billion, or 69% of its revenue in fiscal 2026. Taiwan is second with $42.3 billion (20%), and China, including Hong Kong, is third with $19.7 billion (9%).",
+  keyNote: "This shows where customers have their headquarters, not where the chips end up. Fiscal 2026 ended on January 25, 2026.",
   introParagraph:
     "Nvidia sorts its revenue by where its direct customers have their headquarters, such as cloud providers, server makers and distributors. That is not always where the chips end up: Nvidia estimates that 76% of its data-center revenue from Taiwan-headquartered customers in fiscal 2026 was for end customers in the United States and Europe. With US export rules on AI chips to China under close scrutiny in Washington, the figures below come straight from Nvidia's SEC filings.",
   calloutBox: {

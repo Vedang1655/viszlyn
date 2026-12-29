@@ -27,8 +27,8 @@ export const tallestBuildingsWorld2026: RankingArticle = {
     alt: "The world's 10 tallest completed buildings drawn to scale, led by Burj Khalifa at 828 metres, with Jeddah Tower shown as a dashed outline at its planned height of over 1,000 metres. Source: CTBUH.",
   },
 
-  quickAnswer:
-    "The tallest building in the world is Burj Khalifa in Dubai, at 828 metres, a title it has held since 2010. Second is Menara Merdeka Maybank (Merdeka 118) in Kuala Lumpur at 678.9 metres, and third is Shanghai Tower at 632 metres. Jeddah Tower in Saudi Arabia, under construction and planned at over 1,000 metres, is set to overtake Burj Khalifa, with its developer targeting completion in late 2028.",
+  quickAnswer: "Burj Khalifa in Dubai is the tallest building in the world, at 828 metres. Merdeka 118 in Kuala Lumpur is second at 678.9 metres, and Shanghai Tower is third at 632 metres.",
+  keyNote: "Only completed buildings are ranked. Jeddah Tower, planned at over 1,000 metres, is still being built.",
   introParagraph:
     "This ranking uses the official heights of the Council on Tall Buildings and Urban Habitat (CTBUH), the body whose height standards are used to decide the world's tallest buildings. Heights are measured to the architectural top, which includes spires that are part of the design but not antennas or flagpoles. Only completed buildings are ranked. Two pairs of buildings share the same height, so the top 20 places include 21 buildings.",
   calloutBox: {

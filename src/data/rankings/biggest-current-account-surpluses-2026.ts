@@ -20,8 +20,8 @@ export const biggestCurrentAccountSurpluses2026: RankingArticle = {
   dataPeriod: "IMF World Economic Outlook, October 2026 (full-year 2026 projections)",
   dek:
     "China is projected to run the world's largest current account surplus in 2026, at US$863.205 billion — just over twice South Korea's US$421.946 billion. And in second-quarter actual data, South Korea's surplus was bigger than Germany's and Japan's put together, the first time that has happened since comparable records began in 1996.",
-  quickAnswer:
-    "China has the biggest current account surplus in 2026, projected at US$863.205 billion by the IMF, followed by South Korea (US$421.946 billion), Germany (US$244.796 billion), Taiwan (US$224.687 billion) and Japan (US$199.407 billion). South Korea's projected surplus equals 18.8% of its GDP. In Q2 2026 IMF data published in the Bank of Korea's statistics system, South Korea's US$116.63 billion surplus topped Germany and Japan combined (US$102.89 billion).",
+  quickAnswer: "China has the biggest current account surplus in 2026, projected at US$863.205 billion. South Korea is second (US$421.946 billion) and Germany is third (US$244.796 billion).",
+  keyNote: "These are IMF projections from October 2026. A surplus means an economy earns more from the rest of the world than it spends abroad.",
   introParagraph:
     "A current account surplus means an economy earns more from the rest of the world — through exports of goods and services, investment income and transfers — than it spends abroad. This ranking uses the International Monetary Fund's World Economic Outlook (October 2026), which projects full-year 2026 current account balances for 190 economies. The surplus table is dominated by export powerhouses: China alone accounts for more than a third of the top 10's combined total, and the standout story is South Korea, whose projected surplus is the world's second largest and — in actual second-quarter 2026 data — exceeded the surpluses of Germany and Japan combined.",
   calloutBox: {

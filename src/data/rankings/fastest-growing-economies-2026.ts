@@ -20,8 +20,8 @@ export const fastestGrowingEconomies2026: RankingArticle = {
   lastUpdated: "December 13, 2026",
   dataPeriod: "2026 projections, IMF World Economic Outlook (October 2026)",
 
-  quickAnswer:
-    "Guyana is the world's fastest-growing economy in 2026, with projected real GDP growth of 22.3%, according to the IMF's October 2026 World Economic Outlook. That is more than double second-place Taiwan (10.7%), followed by South Sudan (10.5%), Ethiopia (9.2%) and Kyrgyzstan (9.0%). Georgia and Guinea tie for 10th at 7.2%, so the top 10 contains 11 economies. For comparison, the IMF projects 3.1% growth for the world and 2.3% for the United States.",
+  quickAnswer: "Guyana is the world's fastest-growing economy in 2026, with projected GDP growth of 22.3%. Taiwan is second at 10.7% and South Sudan is third at 10.5%. The world as a whole is projected to grow 3.1%.",
+  keyNote: "These are IMF projections from October 2026, after inflation.",
   introParagraph:
     "This ranking uses real GDP growth, the annual percentage change in an economy's output after adjusting for inflation. Figures are the IMF's projections for 2026 from its October 2026 World Economic Outlook, including every economy for which the IMF publishes a 2026 projection. Fast growth often comes from a small base or a single industry, so a high rate doesn't mean an economy is large or rich. Several economies on this list are small, and the ranking reflects how quickly they are projected to expand, not their size.",
   calloutBox: {
