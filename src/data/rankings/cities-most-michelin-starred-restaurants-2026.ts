@@ -37,8 +37,8 @@ export const citiesMostMichelinStarredRestaurants2026: RankingArticle = {
     alt: "Ten dinner plates sized by each city's number of Michelin-starred restaurants: Tokyo 160, Paris 127, Kyoto 98, London 88, Osaka 81, Hong Kong 77, New York 73, Shanghai 51, Taipei 47 and Bangkok 46.",
   },
 
-  quickAnswer:
-    "Tokyo has the most Michelin-starred restaurants of any city: 160 in the MICHELIN Guide Tokyo 2026 (12 with three stars, 26 with two and 122 with one). Paris is second with 127 and Kyoto third with 98, followed by London (88), Osaka (81), Hong Kong (77), New York (73), Shanghai (51), Taipei (47) and Bangkok (46). The count is restaurants holding at least one MICHELIN Star, not the total number of stars.",
+  quickAnswer: "Tokyo is the city with the most Michelin-starred restaurants, both in Asia and in the world: 160 in the 2026 guide. Paris is second with 127 and Kyoto is third with 98.",
+  keyNote: "This counts restaurants with at least one star, not the total number of stars.",
   introParagraph:
     "The MICHELIN Guide awards one, two or three stars to restaurants its anonymous inspectors rate for the quality of the cooking. Each city's selection is revealed once a year, on different dates, so this ranking uses the latest edition for each city: Tokyo's from September 2025, New York's from December 2026, and others in between. It counts restaurants with at least one star; Bib Gourmand restaurants, Green Star-only restaurants and other recommended restaurants are not counted. A restaurant with three stars counts once, the same as a restaurant with one. Where Michelin announces a figure for the city, that figure is used. For Paris, Michelin's list mixes the city with its suburbs, so Viszlyn counted the restaurants with a Paris address. For Taipei and Bangkok, Michelin publishes only national totals for Taiwan and Thailand, so the figures are the number of starred restaurants in Michelin's own city listing on December 20, 2026.",
   calloutBox: {

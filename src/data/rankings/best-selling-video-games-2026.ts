@@ -33,8 +33,8 @@ export const bestSellingVideoGames2026: RankingArticle = {
     linkText: "See the 2026 top 10 (US, so far)",
     href: "/rankings/best-selling-video-games-of-2026",
   },
-  quickAnswer:
-    "Minecraft is the best-selling video game of all time, with over 425 million units sold according to Microsoft (October 2026). Grand Theft Auto V is second with over 230 million units sold-in, meaning shipped to retailers plus digital sales (Take-Two, November 2026), and Red Dead Redemption 2 third with more than 85 million. Wii Sports (82.79 million, including copies bundled with the Wii) and PUBG: Battlegrounds (more than 75 million paid copies) complete the top five.",
+  quickAnswer: "Minecraft is the best-selling video game of all time, with over 425 million copies sold. Grand Theft Auto V is second with over 230 million, and Red Dead Redemption 2 is third with more than 85 million.",
+  keyNote: "Each figure comes from the game's own publisher. Some, like GTA V's, count copies shipped to stores plus digital sales.",
   introParagraph:
     "There is no single official league table for game sales, so this ranking uses the latest lifetime unit figure each publisher or platform holder has published for one game, in that company's own scope. Publishers count differently, and we label it on every entry. Take-Two reports \"sold-in\" units, meaning copies shipped to retailers plus digital sales, not copies bought by players. Nintendo's figures include digital copies and copies bundled with hardware. Most others simply say \"sold\". Where a publisher gives a threshold such as \"over 65 million\", we keep that wording, so close ranks should be read as approximate. Series and brand totals, player counts and free downloads are not counted.",
   calloutBox: {

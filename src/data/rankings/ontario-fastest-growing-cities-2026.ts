@@ -25,8 +25,8 @@ export const ontarioFastestGrowingCities2026: RankingArticle = {
     alt: "Ten towers sized by each Ontario metro area's population growth from July 2024 to July 2025: Ottawa (Ontario part) 2.64%, Oshawa 2.33%, Barrie 2.14%, St. Catharines - Niagara 2.02%, Brantford 1.67%, Belleville - Quinte West 1.01%, Hamilton 0.98%, London 0.97%, Peterborough 0.88% and Windsor 0.83%. Source: Statistics Canada.",
   },
 
-  quickAnswer:
-    "The Ontario part of Ottawa - Gatineau was Ontario's fastest-growing metro area between July 1, 2024 and July 1, 2025, growing 2.64% to 1,325,788 people, according to Statistics Canada estimates. Oshawa (2.33%) and Barrie (2.14%) were next, followed by St. Catharines - Niagara (2.02%) and Brantford (1.67%). Toronto was the only one of Ontario's 16 metro areas to shrink, by 992 people.",
+  quickAnswer: "Ottawa was Ontario's fastest-growing metro area, up 2.64% to 1,325,788 people in the year to July 1, 2025. Oshawa (2.33%) and Barrie (2.14%) were next. Toronto was the only one of 16 to shrink, by 992 people.",
+  keyNote: "These are Statistics Canada estimates. The Ottawa figure covers only the Ontario part of Ottawa - Gatineau.",
   introParagraph:
     "This ranking covers all 16 of Statistics Canada's census metropolitan areas (CMAs) in Ontario: urban regions centred on a core city and including surrounding communities closely tied to it by commuting. Growth is the change in population between July 1, 2024 and July 1, 2025, using Statistics Canada's estimates released January 14, 2026. Ottawa - Gatineau spans Ontario and Quebec, so this ranking uses its Ontario portion. Ontario as a whole grew 0.70%, from 16,144,797 to 16,258,260 people.",
   calloutBox: {
