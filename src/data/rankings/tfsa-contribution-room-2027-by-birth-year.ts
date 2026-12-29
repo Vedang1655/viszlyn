@@ -2,8 +2,8 @@ import { RankingArticle } from "./types";
 
 export const tfsaContributionRoom2027ByBirthYear: RankingArticle = {
   slug: "tfsa-contribution-room-2027-by-birth-year",
-  metaTitle: "TFSA Contribution Room 2027 by Birth Year: How Much Can You Put In? | Viszlyn",
-  metaDescription: "The TFSA limit rises to $7,500 on January 1, 2027. Find your total TFSA room by birth year, from $7,500 up to $116,500, or by the year you moved to Canada.",
+  metaTitle: "TFSA Contribution Room Calculator 2027: Find It by Birth Year | Viszlyn",
+  metaDescription: "The TFSA limit rises to $7,500 on January 1, 2027. Use the free calculator to find your own TFSA room by birth year or the year you moved to Canada.",
   ogTitle: "Born in 2000? Your TFSA Room Could Be $64,500 in 2027. Find Your Birth Year",
   ogDescription: "The TFSA limit rises to $7,500 on January 1, 2027. Find your total TFSA room by birth year, from $7,500 up to $116,500, or by the year you moved to Canada.",
   twitterTitle: "Born in 2000? Your TFSA Room Could Be $64,500 in 2027. Find Your Birth Year",
@@ -21,6 +21,13 @@ export const tfsaContributionRoom2027ByBirthYear: RankingArticle = {
   },
   quickAnswer: "If you were born in 2000 and have never put money in a TFSA, your total room on January 1, 2027 is $64,500. If you were born in 1991 or earlier, it is $116,500. The 2027 limit adds $7,500.",
   keyNote: "These totals are for people who have been residents of Canada for tax purposes since they turned 18 (or since 2009). If you moved to Canada later, your room starts from the year you became a resident.",
+  tfsaCalculator: {
+    title: "TFSA room calculator for 2027",
+    limits: [5000, 5000, 5000, 5000, 5500, 5500, 10000, 5500, 5500, 5500, 6000, 6000, 6000, 6000, 6500, 7000, 7000, 7000, 7500],
+    defaultBirthYear: 2000,
+    officialHref: "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/calculate-room.html",
+    footnote: "Viszlyn calculation from Canada Revenue Agency limits. Count all your TFSAs together, and don't count transfers made directly between them. If you lived outside Canada for a full year or more after you became a resident, your room is lower. General information, not financial advice. What you type stays on your device.",
+  },
   introParagraph: "A TFSA (Tax-Free Savings Account) lets you save or invest money without paying tax on what it earns. Each year the government adds a new limit, and the room you don't use carries forward. The totals on this page add up every yearly limit since the year you turned 18. They are for people who have been residents of Canada for tax purposes every year since then and have never put money in or taken it out. If you have, your own number will be different.",
   calloutBox: {
     label: "How to get your own number",
