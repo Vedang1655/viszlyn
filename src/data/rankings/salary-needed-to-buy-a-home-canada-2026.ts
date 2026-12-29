@@ -457,6 +457,7 @@ export const salaryNeededToBuyAHomeCanada2026: RankingArticle = {
     },
   ],
   relatedLinks: [
+    { title: "How Much Can Your Rent Go Up in 2027? Every Province", href: "/rankings/rent-increase-limits-canada-2027" },
     { title: "How Much TFSA Room Do You Have in 2027? By Birth Year", href: "/rankings/tfsa-contribution-room-2027-by-birth-year" },
     { title: "Where New-Home Prices Fell the Most in Canada", href: "/rankings/new-home-prices-canada-cities-2026" },
     {

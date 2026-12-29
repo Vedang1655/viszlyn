@@ -269,6 +269,7 @@ export const canadaMinimumWageByProvince2026: RankingArticle = {
   ],
 
   relatedLinks: [
+    { title: "How Much Can Your Rent Go Up in 2027? Every Province", href: "/rankings/rent-increase-limits-canada-2027" },
     { title: "How Much TFSA Room Do You Have in 2027? By Birth Year", href: "/rankings/tfsa-contribution-room-2027-by-birth-year" },
     { title: "Average Weekly Earnings by Province and Territory in Canada (October 2026)", href: "/rankings/canada-average-weekly-earnings-2026" },
     { title: "Canada's 15 Fastest-Growing Cities by Population Growth", href: "/rankings/canada-fastest-growing-cities-2026" },
