@@ -128,6 +128,15 @@ export type RentCalculatorData = {
   footnote: string;
 };
 
+export type TfsaCalculatorData = {
+  title: string;
+  /** Yearly TFSA limits in dollars, one per year, starting with 2009. The last one is the year shown. */
+  limits: number[];
+  defaultBirthYear: number;
+  officialHref: string;
+  footnote: string;
+};
+
 export type RankingArticle = {
   slug: string;
 
@@ -157,6 +166,8 @@ export type RankingArticle = {
   calloutBox?: CalloutBox;
   /** Optional interactive rent-increase calculator, shown right after the quick answer. */
   rentCalculator?: RentCalculatorData;
+  /** Optional interactive TFSA room calculator, shown in the same place. */
+  tfsaCalculator?: TfsaCalculatorData;
   /** Optional further callout boxes, shown right after `calloutBox`. */
   extraCallouts?: CalloutBox[];
 
