@@ -16,7 +16,7 @@ export default function MethodologyPage() {
     <LegalPage
       title="Editorial Standards and Methodology"
       intro="How Viszlyn chooses sources, builds rankings and handles corrections."
-      updated="December 21, 2026"
+      updated="December 29, 2026"
     >
       <LegalHeading>Sources</LegalHeading>
       <ul className="list-disc pl-6 flex flex-col gap-2">
@@ -66,6 +66,15 @@ export default function MethodologyPage() {
           specific edition and data period used (for example, April 2026), and
           later editions may show different values.
         </li>
+        <li>
+          Some figures are our own calculations or estimates. We label them and
+          explain the inputs in the article.
+        </li>
+        <li>
+          AI tools help with research, drafting and charts. Figures are checked
+          against the original source, and a person reviews each article before
+          it is published.
+        </li>
       </ul>
 
       <LegalHeading>Editorial independence</LegalHeading>
@@ -94,7 +103,7 @@ export default function MethodologyPage() {
 
       <LegalHeading>Advertising</LegalHeading>
       <p>
-        Viszlyn displays advertising through Google AdSense. Advertising does
+        Viszlyn may show advertising through Google AdSense. Advertising does
         not determine what is ranked or how. See our{" "}
         <Link href="/privacy" className={linkClass}>
           Privacy Policy

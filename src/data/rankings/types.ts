@@ -104,6 +104,30 @@ export type SourceNoteData = {
   sourceLinks?: SourceLink[];
 };
 
+export type RentCalculatorPlace = {
+  name: string;
+  /** Limit in percent. Leave out where there is no fixed limit. */
+  limit?: number;
+  /** Shown instead of a result when there is no `limit`. */
+  noLimitTitle?: string;
+  /** Checkbox text; when ticked, the home is treated as not covered. */
+  exemptQuestion?: string;
+  /** Homes at or above this monthly rent are not covered. */
+  exemptFromRent?: number;
+  exemptRentText?: string;
+  note: string;
+  /** Official page. */
+  href: string;
+};
+
+export type RentCalculatorData = {
+  title: string;
+  defaultPlace: string;
+  defaultRent: number;
+  places: RentCalculatorPlace[];
+  footnote: string;
+};
+
 export type RankingArticle = {
   slug: string;
 
@@ -128,6 +152,8 @@ export type RankingArticle = {
   introParagraph: string;
   /** Optional highlighted callout box shown after the intro (e.g. an exclusion explanation). */
   calloutBox?: CalloutBox;
+  /** Optional interactive rent-increase calculator, shown right after the quick answer. */
+  rentCalculator?: RentCalculatorData;
   /** Optional further callout boxes, shown right after `calloutBox`. */
   extraCallouts?: CalloutBox[];
 

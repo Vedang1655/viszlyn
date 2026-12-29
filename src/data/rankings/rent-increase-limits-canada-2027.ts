@@ -5,8 +5,8 @@ const CHECKED = "checked December 29, 2026";
 
 export const rentIncreaseLimitsCanada2027: RankingArticle = {
   slug: "rent-increase-limits-canada-2027",
-  metaTitle: "Rent Increase Limits 2027: Every Province and Territory in Canada | Viszlyn",
-  metaDescription: "How much can your rent go up in 2027? Ontario 1.9%, P.E.I. 2.1%, B.C. 2.2%, Manitoba and New Brunswick 3%, Nova Scotia 5%. See it in dollars, plus the places with no limit.",
+  metaTitle: "Rent Increase Calculator 2027: Limits in Every Province | Viszlyn",
+  metaDescription: "How much can your rent go up in 2027? Ontario 1.9%, P.E.I. 2.1%, B.C. 2.2%, Manitoba and New Brunswick 3%, Nova Scotia 5%. Use the free calculator to see it in dollars.",
   ogTitle: "How Much Can Your Rent Go Up in 2027? Every Province",
   ogDescription: "On a $1,800 rent, the most it can go up is $34.20 a month in Ontario and $90 a month in Nova Scotia. Some places have no limit at all.",
   twitterTitle: "How Much Can Your Rent Go Up in 2027? Every Province",
@@ -23,6 +23,27 @@ export const rentIncreaseLimitsCanada2027: RankingArticle = {
     alt: "The most your rent can go up in 2027 in the six provinces with a set limit: Nova Scotia 5%, Manitoba 3%, New Brunswick 3%, British Columbia 2.2%, Prince Edward Island 2.1% and Ontario 1.9%. On a $1,800 rent that is $90, $54, $54, $39.60, $37.80 and $34.20 more a month (Viszlyn calculation). Quebec has no fixed limit. Alberta, Saskatchewan, Newfoundland and Labrador, Yukon, the Northwest Territories and Nunavut have no percentage limit.",
   },
   quickAnswer: "In 2027, the most a landlord can usually raise the rent of a tenant who stays is 1.9% in Ontario, 2.1% in Prince Edward Island, 2.2% in British Columbia, 3% in Manitoba, 3% in New Brunswick and 5% in Nova Scotia. On a $1,800 rent, that is between $34.20 and $90 more a month. Quebec has no fixed limit, and its 2027 percentages were not published when we checked on December 29, 2026. Alberta, Saskatchewan, Newfoundland and Labrador, Yukon, the Northwest Territories and Nunavut have no percentage limit. Some homes are not covered, even in provinces with a limit.",
+  rentCalculator: {
+    title: "Rent increase calculator for 2027",
+    defaultPlace: "Ontario",
+    defaultRent: 1800,
+    places: [
+      { name: "Alberta", noLimitTitle: "Alberta has no limit on the amount.", note: "Your landlord must give 3 full months' notice for a monthly rental, or 90 days for other rentals without an end date. Rent can go up once every 365 days, and not during a fixed term.", href: "https://www.alberta.ca/during-a-tenancy" },
+      { name: "British Columbia", limit: 2.2, note: "Notice: at least 3 full months. Rent can go up once every 12 months.", href: "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/rent-rtb/rent-increases" },
+      { name: "Manitoba", limit: 3, exemptFromRent: 2000, exemptRentText: "In Manitoba, homes renting for $2,000 or more a month are not covered in 2027.", exemptQuestion: "My building was first lived in less than 20 years ago.", note: "Notice: at least 3 months. Rent can usually go up once every 12 months.", href: "https://www.gov.mb.ca/cca/rtb/rentincreaseguideline/currentrentguideline.html" },
+      { name: "New Brunswick", limit: 3, note: "Notice: 6 months. Rent can go up once every 12 months. It can't go up in the first 12 months.", href: "https://www.gnb.ca/en/topic/family-home-community/housing-property/increase.html" },
+      { name: "Newfoundland and Labrador", noLimitTitle: "Newfoundland and Labrador has no limit on the amount.", note: "Notice: 6 months for monthly rentals. Rent can go up once every 12 months. It can't go up in the first 12 months.", href: "https://www.gov.nl.ca/gs/files/landlord-guide-for-landlords-tenants.pdf" },
+      { name: "Northwest Territories", noLimitTitle: "The Northwest Territories has no limit on the amount.", note: "Notice: 3 months. Rent on a unit can go up once a year, even with a new tenant.", href: "https://www.justice.gov.nt.ca/en/rental-agreements/page/4/" },
+      { name: "Nova Scotia", limit: 5, note: "Notice: 4 months for monthly and yearly leases. Rent can go up once every 12 months. It can't go up in the first 12 months.", href: "https://www.novascotia.ca/sites/default/files/documents/1-4301/residential-tenancies-program-temporary-rent-cap-and-rent-increases-en.pdf" },
+      { name: "Nunavut", noLimitTitle: "We found no percentage limit for Nunavut.", note: "Notice: 3 months. Rent can go up once every 12 months. Confirm the rules with the Nunavut Rental Office.", href: "https://www.gov.nu.ca/en/justice-and-individual-protection/nunavut-rental-office" },
+      { name: "Ontario", limit: 1.9, exemptQuestion: "My home was first lived in after November 15, 2018.", note: "Notice: at least 90 days. Rent can go up once every 12 months. These two rules apply even when the limit does not.", href: "https://www.ontario.ca/page/residential-rent-increases" },
+      { name: "Prince Edward Island", limit: 2.1, note: "Notice: 3 months. Rent can go up once every 12 months.", href: "https://peirentaloffice.ca/2027-maximum-annual-allowable-rent-increase/" },
+      { name: "Quebec", noLimitTitle: "Quebec has no fixed limit.", note: "The 2027 percentages were not published when we checked on December 29, 2026. You can usually refuse an increase within one month and stay in your home. Your landlord can then ask the housing tribunal to set the rent.", href: "https://www.tal.gouv.qc.ca/en/renewal-of-the-lease-and-fixing-of-rent/applicable-percentages-to-the-criteria-for-the-fixing-of-rent" },
+      { name: "Saskatchewan", noLimitTitle: "Saskatchewan's official page states no percentage limit.", note: "For rentals without an end date, notice is 12 months, or 6 months if the landlord is in an approved association.", href: "https://www.saskatchewan.ca/residents/housing-and-renting/renting-and-leasing/rent-increases" },
+      { name: "Yukon", noLimitTitle: "Yukon has no percentage limit since December 1, 2026.", note: "Notice: 6 months. Rent can go up once a year. The old 2.6% cap still applies to notices served before December 1, 2026.", href: "https://yukon.ca/en/residential-tenancies-act" },
+    ],
+    footnote: "Viszlyn calculation, rounded down to the cent, for increases that start in 2027. Limits checked December 29, 2026. Some other homes are not covered either, and a landlord may get approval for more in some provinces. General information, not legal advice. What you type stays on your device.",
+  },
   introParagraph: "Each province and territory makes its own rent rules. Some set a new limit every year, some keep the same one, and some have none. This page ranks the six provinces with a set 2027 limit, from highest to lowest, and shows each one in dollars. Places without a fixed limit are listed separately, because they can't be ranked. The limits are for tenants who stay in the same home. This is general information, not legal advice.",
   calloutBox: {
     label: "Yukon ended its rent cap on December 1, 2026",
