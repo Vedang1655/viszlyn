@@ -148,7 +148,10 @@ export type RankingArticle = {
   dataPeriod: string;
 
   // Body content
+  /** Answers the title in 1-3 short sentences, about 40 words. */
   quickAnswer: string;
+  /** Optional one-line caveat shown right under the quick answer (who is not covered, what is an estimate). */
+  keyNote?: string;
   introParagraph: string;
   /** Optional highlighted callout box shown after the intro (e.g. an exclusion explanation). */
   calloutBox?: CalloutBox;

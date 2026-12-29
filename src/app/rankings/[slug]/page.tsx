@@ -231,6 +231,11 @@ export default async function RankingArticlePage({ params }: PageProps) {
 
           <ArticleSection title="Quick Answer">
             <p>{article.quickAnswer}</p>
+            {article.keyNote && (
+              <p className="mt-3 text-sm text-stone">
+                <strong className="text-ink">Good to know:</strong> {article.keyNote}
+              </p>
+            )}
           </ArticleSection>
 
           {article.rentCalculator && (
@@ -240,6 +245,14 @@ export default async function RankingArticlePage({ params }: PageProps) {
           )}
 
           <ArticleSection>
+            <div className="bg-ink/[0.02] border border-stone-light rounded-lg p-5 md:p-8">
+              <ChartHeader title={article.chartTitle} source={article.chartSource} />
+              <RankChart items={article.chartItems} comparisonLabel={article.comparisonLabel} />
+              <p className="font-body text-xs text-stone mt-4">{article.chartTapNote}</p>
+            </div>
+          </ArticleSection>
+
+          <ArticleSection title="What to know">
             <p>{article.introParagraph}</p>
           </ArticleSection>
 
@@ -261,14 +274,6 @@ export default async function RankingArticlePage({ params }: PageProps) {
               <VideoEmbed video={article.video} />
             </ArticleSection>
           )}
-
-          <ArticleSection>
-            <div className="bg-ink/[0.02] border border-stone-light rounded-lg p-5 md:p-8">
-              <ChartHeader title={article.chartTitle} source={article.chartSource} />
-              <RankChart items={article.chartItems} comparisonLabel={article.comparisonLabel} />
-              <p className="font-body text-xs text-stone mt-4">{article.chartTapNote}</p>
-            </div>
-          </ArticleSection>
 
           <ArticleSection
             title={
