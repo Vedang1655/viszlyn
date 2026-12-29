@@ -18,6 +18,7 @@ import {
 import { FAQ } from "@/components/FAQ";
 import { RelatedRankings } from "@/components/RelatedRankings";
 import { ReadNext } from "@/components/ReadNext";
+import { RentCalculator } from "@/components/RentCalculator";
 import { VideoEmbed } from "@/components/VideoEmbed";
 import { ALL_RANKING_ARTICLES, getAllRankingSlugs, getRankingArticle } from "@/data/rankings";
 import { SITE_NAME, SITE_URL, toIsoDate } from "@/lib/seo";
@@ -231,6 +232,12 @@ export default async function RankingArticlePage({ params }: PageProps) {
           <ArticleSection title="Quick Answer">
             <p>{article.quickAnswer}</p>
           </ArticleSection>
+
+          {article.rentCalculator && (
+            <ArticleSection title={article.rentCalculator.title}>
+              <RentCalculator data={article.rentCalculator} />
+            </ArticleSection>
+          )}
 
           <ArticleSection>
             <p>{article.introParagraph}</p>
