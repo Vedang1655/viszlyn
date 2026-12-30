@@ -137,6 +137,14 @@ export type TfsaCalculatorData = {
   footnote: string;
 };
 
+export type FhsaCalculatorData = {
+  title: string;
+  /** The year the room is shown for. */
+  year: number;
+  officialHref: string;
+  footnote: string;
+};
+
 export type RankingArticle = {
   slug: string;
 
@@ -168,6 +176,8 @@ export type RankingArticle = {
   rentCalculator?: RentCalculatorData;
   /** Optional interactive TFSA room calculator, shown in the same place. */
   tfsaCalculator?: TfsaCalculatorData;
+  /** Optional interactive FHSA room calculator, shown in the same place. */
+  fhsaCalculator?: FhsaCalculatorData;
   /** Optional further callout boxes, shown right after `calloutBox`. */
   extraCallouts?: CalloutBox[];
 

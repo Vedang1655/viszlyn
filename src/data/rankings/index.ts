@@ -88,6 +88,7 @@ import { salaryNeededToBuyAHomeCanada2026 } from "./salary-needed-to-buy-a-home-
 import { newHomePricesCanadaCities2026 } from "./new-home-prices-canada-cities-2026";
 import { tfsaContributionRoom2027ByBirthYear } from "./tfsa-contribution-room-2027-by-birth-year";
 import { rentIncreaseLimitsCanada2027 } from "./rent-increase-limits-canada-2027";
+import { fhsaRoom2027Calculator } from "./fhsa-room-2027-calculator";
 import { RankingArticle } from "./types";
 import { highestMinimumWageByCountry2026 } from "./highest-minimum-wage-by-country-2026";
 import { bigMacIndexMostExpensiveCountries2026 } from "./big-mac-index-most-expensive-countries-2026";
@@ -108,6 +109,7 @@ import { richestCountriesGdpPerCapita2026 } from "./richest-countries-gdp-per-ca
 import { highestRentBurdenCountries2026 } from "./highest-rent-burden-countries-2026";
 
 export const ALL_RANKING_ARTICLES: RankingArticle[] = [
+  fhsaRoom2027Calculator,
   rentIncreaseLimitsCanada2027,
   tfsaContributionRoom2027ByBirthYear,
   newHomePricesCanadaCities2026,
