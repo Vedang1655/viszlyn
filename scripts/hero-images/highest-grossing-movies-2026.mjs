@@ -3,7 +3,7 @@
 // Two versions from one script:
 //   - FULL (all 10) -> public/heroes/highest-grossing-movies-2026-full.webp (inside the article)
 //   - SHARE (top 5, big) -> public/heroes/highest-grossing-movies-2026-og.png (Discover / social)
-// Data: Box Office Mojo, worldwide gross of 2026 releases as of Dec 11, 2026 (labels rounded to US$0.01 billion).
+// Data: Box Office Mojo, worldwide gross of 2026 releases as of Dec 30, 2026 (labels rounded to US$0.01 billion).
 // Run: node scripts/hero-images/highest-grossing-movies-2026.mjs
 import { rename, rm } from "node:fs/promises";
 import path from "node:path";
@@ -12,9 +12,16 @@ import { renderHero } from "./render.mjs";
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "../..");
 const SLUG = "highest-grossing-movies-2026";
 const DATA = [
-  [1, "Spider-Man: Brand New Day", 2534726208], [2, "The Odyssey", 1806999435], [3, "Toy Story 5", 1149341937],
-  [4, "Michael", 1028703388], [5, "The Super Mario Galaxy Movie", 1012633975], [6, "The Devil Wears Prada 2", 693492689],
-  [7, "Project Hail Mary", 685257354], [8, "Pegasus 3", 662279307], [9, "Minions & Monsters", 531203491], [10, "Obsession", 524630039],
+  [1, "Spider-Man: Brand New Day", 2540481468],
+  [2, "The Odyssey", 1812772097],
+  [3, "Avengers: Doomsday", 1591808266],
+  [4, "Toy Story 5", 1149382073],
+  [5, "Michael", 1028703388],
+  [6, "The Super Mario Galaxy Movie", 1012633975],
+  [7, "The Devil Wears Prada 2", 693492689],
+  [8, "Project Hail Mary", 685581051],
+  [9, "Pegasus 3", 662279307],
+  [10, "The Hunger Games: Sunrise on the Reaping", 597353000],
 ];
 const bn = (v) => `$${(v / 1e9).toFixed(2)}B`;
 
@@ -56,10 +63,10 @@ async function build(c) {
       <div class="t" style="font-size:${Math.round(t)}px">${d.t}</div></div>`;
   }).join("");
   const sub = c.sub
-    ? `<div class="sub">Worldwide box office of 2026 releases, as of Dec 11 · tile area = worldwide gross</div>`
-    : `<div class="sub big">Top 5 movies of 2026 by worldwide gross (as of Dec 11)</div>`;
+    ? `<div class="sub">Worldwide box office of 2026 releases, as of Dec 30 · tile area = worldwide gross</div>`
+    : `<div class="sub big">Top 5 movies of 2026 by worldwide gross (as of Dec 30)</div>`;
   const foot = c.sub
-    ? `<div class="foot"><span>Figures as reported by Box Office Mojo (studio-reported), rounded here to US$0.01 billion. Spider-Man: Brand New Day is still in cinemas.</span><span class="site">viszlyn.io</span></div>`
+    ? `<div class="foot"><span>Figures as reported by Box Office Mojo (studio-reported), rounded here to US$0.01 billion. Avengers: Doomsday is still in cinemas.</span><span class="site">viszlyn.io</span></div>`
     : `<div class="foot"><span>Data: Box Office Mojo (as reported)</span><span class="site">viszlyn.io</span></div>`;
   const body = `<div class="wrap">
     <div class="head"><div class="eyebrow"><span class="vv">V</span>Ranked · Box office · 2026</div>
