@@ -3,7 +3,7 @@ import { RankingArticle } from "./types";
 export const fhsaRoom2027Calculator: RankingArticle = {
   slug: "fhsa-room-2027-calculator",
   metaTitle: "FHSA Room Calculator 2027: How Much Can You Put In? | Viszlyn",
-  metaDescription: "You can put up to $16,000 in your FHSA in 2027 if you opened it by the end of 2026 and have unused room, or $8,000 if you open it in 2027. Find your own number.",
+  metaDescription: "You can put up to $16,000 in your FHSA in 2027 if you opened it by the end of 2026 and never used it, or $8,000 if you open it in 2027. Find your own number.",
   ogTitle: "How Much Can You Put in Your FHSA in 2027? Up to $16,000",
   ogDescription: "Opened by the end of 2026 and never used it? $16,000. Opened in 2027? $8,000. Find your own First Home Savings Account room with the free calculator.",
   twitterTitle: "How Much Can You Put in Your FHSA in 2027? Up to $16,000",
@@ -20,7 +20,7 @@ export const fhsaRoom2027Calculator: RankingArticle = {
     alt: "Five savings jars showing the most you can put in a First Home Savings Account in Canada in 2027 if you have never put money in, by the year you opened it: 2023 $16,000, 2024 $16,000, 2025 $16,000, 2026 $16,000 and 2027 $8,000.",
   },
   quickAnswer: "If you opened your first FHSA by December 31, 2026 and have put nothing in, you can put in $16,000 in 2027. If you open it in 2027, you can put in $8,000. Money you already put in can lower your room.",
-  keyNote: "Only $8,000 of unused room carries over, no matter how long you have had the account. This is general information, not financial advice.",
+  keyNote: "At most $8,000 of unused room carries over, no matter how long you have had the account. If you have taken money out of an FHSA, special rules can apply. This is general information, not financial advice.",
   fhsaCalculator: {
     title: "FHSA room calculator for 2027",
     year: 2027,
@@ -30,7 +30,7 @@ export const fhsaRoom2027Calculator: RankingArticle = {
   introParagraph: "A First Home Savings Account (FHSA) helps you save for a first home in Canada. What you put in can usually lower your taxable income, and taking the money out for a qualifying home is tax-free. You get $8,000 of room a year, up to $40,000 in your lifetime. Your room starts only when you open your first FHSA, not when you turn 18 as with a TFSA.",
   calloutBox: {
     label: "Waiting does not build up more room",
-    body: "You might expect an FHSA opened in 2023 to have $40,000 of room by 2027. It doesn't. Unused room carries over, but never more than $8,000. So the most anyone can put in during 2027 is $16,000. The room you didn't use is not gone for good: your $40,000 lifetime limit stays the same, and you can still reach it over later years.",
+    body: "You might expect an FHSA opened in 2023 to have $40,000 of room by 2027. It doesn't. Unused participation room carries over, but never more than $8,000. So unless you have taken money out before, the most you can put in during 2027 is $16,000. The room you didn't use is not gone for good: the standard lifetime limit is still $40,000, and you can reach it over later years.",
   },
   extraCallouts: [
     {
@@ -133,10 +133,10 @@ export const fhsaRoom2027Calculator: RankingArticle = {
   ],
   keyTakeaway: {
     stat: "$16,000",
-    label: "The most anyone can put in an FHSA during 2027",
+    label: "The most you can put in during 2027, if you have made no withdrawals",
     comparisonStat: "$8,000",
     comparisonLabel: "Room if you open your first FHSA in 2027",
-    note: "The lifetime limit is $40,000 for everyone, however early the account was opened.",
+    note: "The standard lifetime limit is $40,000, however early the account was opened.",
   },
   extraTable: {
     title: "What if you already put money in?",
@@ -188,7 +188,7 @@ export const fhsaRoom2027Calculator: RankingArticle = {
     dataPeriod: "FHSA rules for 2023 to 2027",
     lastUpdated: "December 30, 2026",
     sources: "Canada Revenue Agency (CRA): FHSA participation room, eligibility, tax deduction and excess amount rules. Room figures are Viszlyn calculations. This page is not produced or endorsed by the CRA",
-    methodology: "In the year a person opens a first FHSA, their room is $8,000. For each later year, we add $8,000 to the unused room carried over from the year before, which can't be more than $8,000. We also make sure the total put in never passes the $40,000 lifetime limit. Money moved from an RRSP counts the same as money put in. The figures assume no withdrawals, no closed accounts and no extra amounts above the limit. This page is general information, not financial or tax advice. For your own situation, check your CRA account and your records.",
+    methodology: "In the year a person opens a first FHSA, their room is $8,000. For each later year, we add $8,000 to the unused participation room carried over from the year before, which can't be more than $8,000. We also keep the total put in within the standard $40,000 lifetime limit. The CRA has special re-participation room rules after some taxable withdrawals, and this page does not cover them. Money moved from an RRSP counts the same as money put in. The figures assume no withdrawals, no closed accounts and no extra amounts above the limit. This page is general information, not financial or tax advice. For your own situation, check your CRA account and your records.",
     sourceLinks: [
       {
         label: "CRA: FHSA participation room",
@@ -215,7 +215,7 @@ export const fhsaRoom2027Calculator: RankingArticle = {
   faqItems: [
     {
       question: "Who can open an FHSA?",
-      answer: "You must be at least 18 (19 in some provinces and territories), not older than 71 at the end of the year, a resident of Canada and a first-time home buyer. For opening an account, that generally means you have not lived in a home that you, or your spouse or common-law partner, owned this year or in the four calendar years before.",
+      answer: "You must be at least 18 (19 in some provinces and territories), not older than 71 at the end of the year, a resident of Canada and a first-time home buyer. For opening an account, this generally means you have not lived, as your main home, in a home that you owned or co-owned, or that your current spouse or common-law partner owned or co-owned. The CRA looks at this calendar year up to the day you open the account, and at the four calendar years before it.",
     },
     {
       question: "Do I get more FHSA room if I open the account earlier?",
@@ -223,7 +223,7 @@ export const fhsaRoom2027Calculator: RankingArticle = {
     },
     {
       question: "Can I use the first 60 days of the year, like with an RRSP?",
-      answer: "No. Money you put in an FHSA in January or February 2027 can't be deducted on your 2026 tax return. It counts for 2027 or a later year.",
+      answer: "No. Money you put in an FHSA during the first 60 days of 2027 (up to March 1) can't be deducted on your 2026 tax return. You can deduct it for 2027 or a later year.",
     },
     {
       question: "Do I have to tell the CRA if I open an FHSA but put nothing in?",
