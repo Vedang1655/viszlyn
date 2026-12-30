@@ -18,6 +18,7 @@ import {
 import { FAQ } from "@/components/FAQ";
 import { RelatedRankings } from "@/components/RelatedRankings";
 import { ReadNext } from "@/components/ReadNext";
+import { FhsaCalculator } from "@/components/FhsaCalculator";
 import { RentCalculator } from "@/components/RentCalculator";
 import { TfsaCalculator } from "@/components/TfsaCalculator";
 import { VideoEmbed } from "@/components/VideoEmbed";
@@ -248,6 +249,12 @@ export default async function RankingArticlePage({ params }: PageProps) {
           {article.tfsaCalculator && (
             <ArticleSection title={article.tfsaCalculator.title}>
               <TfsaCalculator data={article.tfsaCalculator} />
+            </ArticleSection>
+          )}
+
+          {article.fhsaCalculator && (
+            <ArticleSection title={article.fhsaCalculator.title}>
+              <FhsaCalculator data={article.fhsaCalculator} />
             </ArticleSection>
           )}
 

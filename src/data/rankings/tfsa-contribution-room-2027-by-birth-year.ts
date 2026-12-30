@@ -531,6 +531,10 @@ export const tfsaContributionRoom2027ByBirthYear: RankingArticle = {
   ],
   relatedLinks: [
     {
+      title: "FHSA Room Calculator 2027: How Much Can You Put In?",
+      href: "/rankings/fhsa-room-2027-calculator",
+    },
+    {
       title: "Salary Needed to Buy a Home in Every Province (2026)",
       href: "/rankings/salary-needed-to-buy-a-home-canada-2026",
     },
