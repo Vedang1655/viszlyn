@@ -1,6 +1,6 @@
 import { RankingArticle } from "./types";
 
-const BOM = "Box Office Mojo, List of highest-grossing openings for films (studio-reported grosses)";
+const BOM = "Box Office Mojo, top opening weekends (studio-reported grosses)";
 const DISNEY = "The Walt Disney Company, \"Avengers: Doomsday\" opening weekend (December 2026)";
 const SLUG = "biggest-entertainment-launches-2026";
 
@@ -172,14 +172,15 @@ export const biggestEntertainmentLaunches2026: RankingArticle = {
     dataPeriod: "Launches from 2013 to 2026; figures as published through December 30, 2026",
     lastUpdated: "December 30, 2026",
     sources:
-      "Films: Box Office Mojo, List of highest-grossing openings for films (studio-reported worldwide grosses); The Walt Disney Company for Avengers: Doomsday's worldwide opening, and Box Office Mojo for its US and Canada opening; Screen Daily for the initial Spider-Man: Brand New Day estimate. Video games: Take-Two Interactive (Grand Theft Auto V, Red Dead Redemption 2, Grand Theft Auto VI day one, SEC Form 8-K Exhibit 99.1, November 20, 2026); Activision (Call of Duty titles, via GamesBeat and Activision's blog). Guinness World Records for GTA V's precise day-one figures. Sensor Tower, via Reuters, Deadline and GameSpot, for the third-party GTA VI estimate.",
+      "Films: Box Office Mojo, top opening weekends (studio-reported grosses), with worldwide totals cross-checked against Wikipedia's list of film openings; The Walt Disney Company for Avengers: Doomsday's worldwide opening, and Box Office Mojo for its US and Canada opening; Screen Daily for the initial Spider-Man: Brand New Day estimate. Video games: Take-Two Interactive (Grand Theft Auto V, Red Dead Redemption 2, Grand Theft Auto VI day one, SEC Form 8-K Exhibit 99.1, November 20, 2026); Activision (Call of Duty titles, via GamesBeat and Activision's blog). Guinness World Records for GTA V's precise day-one figures. Sensor Tower, via Reuters, Deadline and GameSpot, for the third-party GTA VI estimate.",
     methodology:
       "Launches are ranked by the money earned worldwide in the first three days: for games, the publisher's announced worldwide sell-through (digital and physical combined); for films, the worldwide opening weekend as compiled by Box Office Mojo, except Avengers: Doomsday, where we use the US$977.2 million reported by Disney because Box Office Mojo showed no worldwide opening on December 30, 2026. Both are gross consumer spending, not company revenue. Most game figures are publisher estimates, and several are published only as thresholds (\"more than\"), entered here at the threshold value, so their true totals could be higher and close ranks should be read as approximate. Spider-Man: No Way Home and Call of Duty: Modern Warfare (2019) are shown as tied because Activision never published an exact total. Film openings are not a strict 72 hours: Avengers: Endgame, Avengers: Doomsday, Zootopia 2 and Spider-Man: Brand New Day opened in some markets or frames earlier than their US release, so their windows run to four or five days. Figures are nominal US dollars with no inflation adjustment, so older launches are not scaled to today's prices. Launches that published only units, only a day-one figure or only shipments to retailers are excluded, as are albums and tours, which do not report a worldwide first-three-days revenue figure. GTA VI is shown separately because only a day-one figure exists.",
     sourceLinks: [
       { label: "Take-Two: GTA VI day-one retail sales (SEC Form 8-K, Exhibit 99.1)", href: "https://www.sec.gov/Archives/edgar/data/946581/000162828026075217/exhibit9918k.htm" },
-      { label: "Box Office Mojo / Wikipedia: Highest-grossing openings for films", href: "https://en.wikipedia.org/wiki/List_of_highest-grossing_openings_for_films" },
       { label: "The Walt Disney Company: Avengers: Doomsday opening weekend", href: "https://thewaltdisneycompany.com/news/avengers-doomsday-record-box-office-opening/" },
       { label: "Box Office Mojo: Top opening weekends (US and Canada)", href: "https://www.boxofficemojo.com/chart/top_opening_weekend/" },
+      { label: "Box Office Mojo: Top opening weekends (international)", href: "https://www.boxofficemojo.com/chart/top_opening_weekend/?area=XNDOM" },
+      { label: "Wikipedia: Worldwide film openings (cross-check)", href: "https://en.wikipedia.org/wiki/List_of_highest-grossing_openings_for_films" },
       { label: "Screen Daily: Spider-Man: Brand New Day debut", href: "https://www.screendaily.com/news/spider-man-brand-new-day-swings-to-stunning-927m-debut-at-global-box-office-second-biggest-opening-of-all-time/5219050.article" },
       { label: "Take-Two Interactive: GTA V release figures", href: "https://ir.take2games.com/static-files/89147540-5f6a-4c86-bdd6-caeae6ea799a" },
       { label: "Take-Two Interactive: Red Dead Redemption 2", href: "https://ir.take2games.com/node/26401/pdf" },
