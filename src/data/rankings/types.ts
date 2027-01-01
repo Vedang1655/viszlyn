@@ -145,6 +145,15 @@ export type FhsaCalculatorData = {
   footnote: string;
 };
 
+export type CppCalculatorData = {
+  title: string;
+  /** Monthly CPP retirement pension at 65, in cents. */
+  averageCents: number;
+  maximumCents: number;
+  officialHref: string;
+  footnote: string;
+};
+
 export type IndiaSpendingCalculatorData = {
   title: string;
   defaultPlace: string;
@@ -189,6 +198,10 @@ export type RankingArticle = {
   fhsaCalculator?: FhsaCalculatorData;
   /** Optional compare-your-spending calculator for Indian states, shown in the same place. */
   indiaSpendingCalculator?: IndiaSpendingCalculatorData;
+  /** Optional CPP-by-starting-age calculator, shown in the same place. */
+  cppCalculator?: CppCalculatorData;
+  /** Optional heading for the entries list, for lists that are not a ranking. */
+  entriesTitle?: string;
   /** Optional further callout boxes, shown right after `calloutBox`. */
   extraCallouts?: CalloutBox[];
 

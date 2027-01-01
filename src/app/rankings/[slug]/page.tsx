@@ -19,6 +19,7 @@ import { FAQ } from "@/components/FAQ";
 import { RelatedRankings } from "@/components/RelatedRankings";
 import { ReadNext } from "@/components/ReadNext";
 import { FhsaCalculator } from "@/components/FhsaCalculator";
+import { CppCalculator } from "@/components/CppCalculator";
 import { IndiaSpendingCalculator } from "@/components/IndiaSpendingCalculator";
 import { RentCalculator } from "@/components/RentCalculator";
 import { TfsaCalculator } from "@/components/TfsaCalculator";
@@ -259,6 +260,12 @@ export default async function RankingArticlePage({ params }: PageProps) {
             </ArticleSection>
           )}
 
+          {article.cppCalculator && (
+            <ArticleSection title={article.cppCalculator.title}>
+              <CppCalculator data={article.cppCalculator} />
+            </ArticleSection>
+          )}
+
           {article.indiaSpendingCalculator && (
             <ArticleSection title={article.indiaSpendingCalculator.title}>
               <IndiaSpendingCalculator data={article.indiaSpendingCalculator} />
@@ -298,9 +305,10 @@ export default async function RankingArticlePage({ params }: PageProps) {
 
           <ArticleSection
             title={
-              article.detailedEntries[0].rank < article.detailedEntries[article.detailedEntries.length - 1].rank
+              article.entriesTitle ??
+              (article.detailedEntries[0].rank < article.detailedEntries[article.detailedEntries.length - 1].rank
                 ? `Ranked No. 1 to No. ${Math.max(...article.detailedEntries.map((entry) => entry.rank))}`
-                : `Ranked No. ${Math.max(...article.detailedEntries.map((entry) => entry.rank))} to No. 1`
+                : `Ranked No. ${Math.max(...article.detailedEntries.map((entry) => entry.rank))} to No. 1`)
             }
           >
             <RankEntryList

@@ -240,6 +240,7 @@ export const highestFutureRetirementAge2026: RankingArticle = {
   ],
 
   relatedLinks: [
+    { title: "How Much CPP Will You Get at 60, 65 or 70 in 2027?", href: "/rankings/cpp-amount-by-age-2027" },
     { title: "The 10 Best Countries to Retire In (2026)", href: "/rankings/best-countries-to-retire-2026" },
     { title: "The 15 Countries Where People Live the Longest", href: "/rankings/longest-life-expectancy-countries-2026" },
     { title: "The 10 Highest Average Salaries by Country (2026)", href: "/rankings/highest-average-salaries-by-country-2026" },
