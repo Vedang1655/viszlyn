@@ -8,9 +8,9 @@ const rupees = (n: number) => `₹${Math.round(n).toLocaleString("en-IN")}`;
 /** Whole rupees typed by the reader; undefined when empty or not an amount. */
 function toAmount(text: string): number | undefined {
   const clean = text.replace(/[₹,\s]/g, "");
-  if (clean === "") return undefined;
+  if (!/^\d+$/.test(clean)) return undefined;
   const n = Number(clean);
-  return Number.isFinite(n) && n > 0 && n <= 100_000_000 ? n : undefined;
+  return n > 0 && n <= 100_000_000 ? n : undefined;
 }
 
 export function IndiaSpendingCalculator({ data }: { data: IndiaSpendingCalculatorData }) {
@@ -87,7 +87,7 @@ export function IndiaSpendingCalculator({ data }: { data: IndiaSpendingCalculato
         <p className="mt-1 font-body text-sm text-ink-soft">
           per person each month. India average: {rupees(india)}.
         </p>
-        {invalid && <p className="mt-3 font-body text-base text-ink">Enter an amount in rupees, for example 40000.</p>}
+        {invalid && <p className="mt-3 font-body text-base text-ink">Enter a whole amount in rupees, for example 40000.</p>}
         {perPerson !== undefined && (
           <p className="mt-3 font-body text-base text-ink">
             Your home spends <strong>{rupees(perPerson)}</strong> per person.{" "}
