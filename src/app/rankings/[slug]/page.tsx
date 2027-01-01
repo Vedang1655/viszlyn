@@ -19,6 +19,7 @@ import { FAQ } from "@/components/FAQ";
 import { RelatedRankings } from "@/components/RelatedRankings";
 import { ReadNext } from "@/components/ReadNext";
 import { FhsaCalculator } from "@/components/FhsaCalculator";
+import { IndiaSpendingCalculator } from "@/components/IndiaSpendingCalculator";
 import { RentCalculator } from "@/components/RentCalculator";
 import { TfsaCalculator } from "@/components/TfsaCalculator";
 import { VideoEmbed } from "@/components/VideoEmbed";
@@ -255,6 +256,12 @@ export default async function RankingArticlePage({ params }: PageProps) {
           {article.fhsaCalculator && (
             <ArticleSection title={article.fhsaCalculator.title}>
               <FhsaCalculator data={article.fhsaCalculator} />
+            </ArticleSection>
+          )}
+
+          {article.indiaSpendingCalculator && (
+            <ArticleSection title={article.indiaSpendingCalculator.title}>
+              <IndiaSpendingCalculator data={article.indiaSpendingCalculator} />
             </ArticleSection>
           )}
 

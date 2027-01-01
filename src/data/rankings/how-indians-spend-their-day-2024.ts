@@ -234,6 +234,7 @@ export const howIndiansSpendTheirDay2024: RankingArticle = {
   ],
 
   relatedLinks: [
+    { title: "How Much Do People Spend Every Month in Each Indian State?", href: "/rankings/monthly-spending-by-indian-state-2023-24" },
     { title: "The 10 Countries With the Best Work-Life Balance (OECD Better Life Index)", href: "/rankings/best-work-life-balance-countries-oecd" },
     { title: "The 10 Most Populous Cities in India", href: "/rankings/india-most-populous-cities-2026" },
     { title: "The 10 Indian States With the Highest Debt (2025-26)", href: "/rankings/indian-states-highest-debt-2025-26" },
