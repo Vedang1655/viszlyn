@@ -90,6 +90,7 @@ import { tfsaContributionRoom2027ByBirthYear } from "./tfsa-contribution-room-20
 import { rentIncreaseLimitsCanada2027 } from "./rent-increase-limits-canada-2027";
 import { fhsaRoom2027Calculator } from "./fhsa-room-2027-calculator";
 import { monthlySpendingByIndianState202324 } from "./monthly-spending-by-indian-state-2023-24";
+import { cppAmountByAge2027 } from "./cpp-amount-by-age-2027";
 import { RankingArticle } from "./types";
 import { highestMinimumWageByCountry2026 } from "./highest-minimum-wage-by-country-2026";
 import { bigMacIndexMostExpensiveCountries2026 } from "./big-mac-index-most-expensive-countries-2026";
@@ -110,6 +111,7 @@ import { richestCountriesGdpPerCapita2026 } from "./richest-countries-gdp-per-ca
 import { highestRentBurdenCountries2026 } from "./highest-rent-burden-countries-2026";
 
 export const ALL_RANKING_ARTICLES: RankingArticle[] = [
+  cppAmountByAge2027,
   monthlySpendingByIndianState202324,
   fhsaRoom2027Calculator,
   rentIncreaseLimitsCanada2027,

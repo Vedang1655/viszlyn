@@ -530,6 +530,7 @@ export const tfsaContributionRoom2027ByBirthYear: RankingArticle = {
     },
   ],
   relatedLinks: [
+    { title: "How Much CPP Will You Get at 60, 65 or 70 in 2027?", href: "/rankings/cpp-amount-by-age-2027" },
     {
       title: "FHSA Room Calculator 2027: How Much Can You Put In?",
       href: "/rankings/fhsa-room-2027-calculator",
