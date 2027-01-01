@@ -255,6 +255,7 @@ export const indianStatesHighestDebt202526: RankingArticle = {
   ],
 
   relatedLinks: [
+    { title: "How Much Do People Spend Every Month in Each Indian State?", href: "/rankings/monthly-spending-by-indian-state-2023-24" },
     { title: "The Countries With the Most Government Debt Per Person in 2026", href: "/rankings/government-debt-per-person-2026" },
     { title: "Average Non-Mortgage Debt by Province in Canada (2026)", href: "/rankings/canada-non-mortgage-debt-by-province-2026" },
     { title: "The 10 Countries with the Highest Government Debt Relative to GDP in 2026", href: "/rankings/highest-national-debt-to-gdp-2026" },

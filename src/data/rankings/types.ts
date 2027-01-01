@@ -145,6 +145,15 @@ export type FhsaCalculatorData = {
   footnote: string;
 };
 
+export type IndiaSpendingCalculatorData = {
+  title: string;
+  defaultPlace: string;
+  /** Average monthly spending per person in rupees, towns and cities vs villages. */
+  places: { name: string; city: number; village: number }[];
+  india: { city: number; village: number };
+  footnote: string;
+};
+
 export type RankingArticle = {
   slug: string;
 
@@ -178,6 +187,8 @@ export type RankingArticle = {
   tfsaCalculator?: TfsaCalculatorData;
   /** Optional interactive FHSA room calculator, shown in the same place. */
   fhsaCalculator?: FhsaCalculatorData;
+  /** Optional compare-your-spending calculator for Indian states, shown in the same place. */
+  indiaSpendingCalculator?: IndiaSpendingCalculatorData;
   /** Optional further callout boxes, shown right after `calloutBox`. */
   extraCallouts?: CalloutBox[];
 
