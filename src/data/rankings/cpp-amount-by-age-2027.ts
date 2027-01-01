@@ -32,18 +32,18 @@ export const cppAmountByAge2027: RankingArticle = {
     maximumCents: 157842,
     officialHref: "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
     footnote:
-      "Viszlyn calculation from Canada.ca rules, before tax and future cost-of-living increases. It does not include extra benefits for working while you get CPP, or sharing with a spouse. General information, not financial advice. What you type stays on your device.",
+      "Viszlyn calculation from January 2027 amounts and Canada.ca rules, before tax. The maximum goes up a little every month, so pensions starting later in 2027 can have a slightly higher one. It does not include future cost-of-living increases, extra benefits for working while you get CPP, or sharing with a spouse. General information, not financial advice. What you type stays on your device.",
   },
   introParagraph:
-    "The Canada Pension Plan (CPP) retirement pension is a monthly payment for life. The standard age to start is 65, but you can start any month from 60 to 70. Starting before 65 cuts the payment by 0.6% for every month. Starting after 65 adds 0.7% for every month. So the same person can get 2.2 times as much each month at 70 as at 60. Your own amount depends on how much you paid in, for how long, and what you earned.",
+    "The Canada Pension Plan (CPP) retirement pension is a monthly payment for life. The standard age to start is 65, but you can start any month from 60 to 70. Starting before 65 cuts the payment by 0.6% for every month. Starting after 65 adds 0.7% for every month. So the maximum at 70 is about 2.2 times the maximum at 60. Your own amount depends on how much you paid in, for how long, and what you earned.",
   calloutBox: {
     label: "When does waiting catch up?",
-    body: "Starting early gives you smaller payments, but more of them. If two people have the same pension at 65, the one who waits until 65 passes the one who started at 60 at about age 74. Waiting until 70 instead of 65 catches up at about age 82. These are simple Viszlyn calculations in today's dollars. They leave out tax, other benefits and anything you could earn by saving the money.",
+    body: "Starting early gives you smaller payments, but for more years. If two people have the same pension at 65, the one who waits until 65 catches up with the one who started at 60 at about age 74. Waiting until 70 instead of 65 catches up at about age 82. These are simple Viszlyn calculations in today's dollars. They leave out tax, other benefits and anything you could earn by saving the money.",
   },
   extraCallouts: [
     {
       label: "Why most people don't get the maximum",
-      body: "The average new pension at 65 was $871.84 a month in October 2026, 55% of the new maximum. Your pension depends on how much you paid in, for how long, and your average earnings, so years with low pay or no work can lower it. Your own estimate is in your My Service Canada Account.",
+      body: "The average new pension at 65 was $871.84 a month in October 2026, about 55% of the January 2027 maximum. Your pension depends on how much you paid in, for how long, and your average earnings, so years with low pay or no work can lower it. Your own estimate is in your My Service Canada Account.",
     },
   ],
   chartTitle: "Maximum CPP pension a month by the age you start, 2027 (C$)",
@@ -179,7 +179,7 @@ export const cppAmountByAge2027: RankingArticle = {
   ],
   extraTable: {
     title: "Maximum and average CPP by age",
-    intro: "Monthly amounts before tax. The second column shows what the average new pension at 65 would become at each age.",
+    intro: "Monthly amounts before tax, using the maximum for pensions starting in January 2027. The second column shows what the average new pension at 65 would become at each age.",
     nameLabel: "Age you start",
     hideRank: true,
     valueLabel: "Maximum",
@@ -227,7 +227,7 @@ export const cppAmountByAge2027: RankingArticle = {
     sources:
       "Service Canada and Employment and Social Development Canada: CPP monthly amounts for 2027 and rules for starting before or after 65. Amounts for ages other than 65 are Viszlyn calculations. This page is not produced or endorsed by the Government of Canada",
     methodology:
-      "We start with the two amounts Service Canada publishes for age 65: the maximum for pensions starting in January 2027 ($1,578.42) and the average for new pensions in October 2026 ($871.84). For each month before 65 we take off 0.6%, up to 36% at 60. For each month after 65 we add 0.7%, up to 42% at 70. Results are rounded to the cent. The average column is not the real average of people who start at that age, which Service Canada does not show on its amounts page. It shows what the average pension at 65 would become. Working longer, or stopping earlier, can also change your pension itself, and the CPP maximum usually changes each year, so someone who is 60 now will not get exactly these amounts at 70. To find when waiting catches up, we add up the monthly payments from each starting age without tax, cost-of-living increases or interest. This page is general information, not financial advice.",
+      "We start with the two amounts Service Canada publishes for age 65: the maximum for pensions starting in January 2027 ($1,578.42) and the average for new pensions in October 2026 ($871.84). For each month before 65 we take off 0.6%, up to 36% at 60. For each month after 65 we add 0.7%, up to 42% at 70. Results are rounded to the cent. The average column is not the real average of people who start at that age, which Service Canada does not show on its amounts page. It shows what the average pension at 65 would become. Working longer, or stopping earlier, can also change your pension itself, and the CPP maximum goes up every month as the 2019 CPP enhancement builds up, so someone who is 60 now will not get exactly these amounts at 70. To find when waiting catches up, we add up the monthly payments from each starting age without tax, cost-of-living increases or interest. This page is general information, not financial advice.",
     sourceLinks: [
       { label: "Canada.ca: CPP monthly amounts (primary source)", href: "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html" },
       { label: "Canada.ca: When to start your retirement pension", href: "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html" },
@@ -250,7 +250,7 @@ export const cppAmountByAge2027: RankingArticle = {
       answer: "36% less than at 65, for life. That is up to $1,010.19 a month, or $557.98 if you would get the average at 65.",
     },
     {
-      question: "Is it better to take CPP at 60, 65 or 70?",
+      question: "Should I take CPP at 60, 65 or 70?",
       answer: "It depends on your health, your other income and whether you need the money now. Canada.ca says starting early can help if you need money now, and starting late can suit people who are healthy, expect to live long and have other income.",
     },
     {

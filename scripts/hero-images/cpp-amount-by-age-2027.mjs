@@ -48,7 +48,7 @@ function full() {
     <h1 style="left:40px;top:26px;font-size:104px;letter-spacing:-5px;color:#4A2358">CANADA</h1>
     <h1 style="left:44px;top:138px;font-size:45px;letter-spacing:-1.6px;line-height:1.05">Maximum CPP a Month<br>by the Age You Start, 2027</h1>
     <div class="t" style="left:46px;top:246px;font-size:21px;font-weight:800">Before tax. Most people get less.</div>
-    <div class="t" style="left:44px;bottom:16px;font-size:14px;font-weight:700;color:#F3CFE3">Age 65: Service Canada, January 2027. Other ages: Viszlyn calculation from Canada.ca rules</div>
+    <div class="t" style="left:44px;bottom:16px;font-size:14px;font-weight:700;color:#F3CFE3">Age 65: Service Canada, January 2027. Other ages: Viszlyn calculation from Canada.ca rules. Rounded to the dollar</div>
     <div class="t" style="right:44px;bottom:15px;font-size:19px;color:#fff">viszlyn.io</div></div>`;
 }
 
@@ -66,7 +66,7 @@ function simple() {
     <h1 style="left:38px;top:40px;font-size:98px;letter-spacing:-5px;color:#4A2358">CANADA</h1>
     <h1 style="left:42px;top:168px;font-size:76px;letter-spacing:-3px;line-height:1.02">Maximum<br>CPP in<br>2027</h1>
     <div class="t" style="left:44px;top:424px;font-size:32px;font-weight:800;line-height:1.2">A month, by the<br>age you start</div>
-    <div class="t" style="left:44px;bottom:16px;font-size:14px;font-weight:700;color:#FFE9F2">Service Canada rules, before tax</div>
+    <div class="t" style="left:44px;bottom:16px;font-size:14px;font-weight:700;color:#FFE9F2">Service Canada rules, before tax, rounded</div>
     <div class="t" style="right:40px;bottom:12px;font-size:19px;color:#fff">viszlyn.io</div></div>`;
 }
 

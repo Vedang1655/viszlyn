@@ -83,7 +83,7 @@ export function CppCalculator({ data }: { data: CppCalculatorData }) {
           </select>
         </div>
         <div>
-          <label htmlFor={`${id}-months`} className={label}>Plus months</label>
+          <label htmlFor={`${id}-months`} className={label}>Months after that age</label>
           <select
             id={`${id}-months`}
             value={age === 70 ? 0 : extra}
